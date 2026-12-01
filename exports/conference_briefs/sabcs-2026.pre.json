@@ -1,0 +1,146 @@
+{
+  "conference": "SABCS 2026",
+  "series": "sabcs",
+  "phase": "pre",
+  "generated_on": "2026-12-01",
+  "brief": {
+    "significant": true,
+    "why_now": [
+      "First full data for SERENA-4, already disclosed as a miss, test AstraZeneca's camizestrant as first-line therapy months after its accelerated approval for ESR1-mutated disease",
+      "First phase 3 results for Kelun-Biotech and Merck's TROP2-targeted drug as first-line treatment for triple-negative breast cancer, plus final survival data for Lilly's Inluriyo",
+      "Record of more than 2,300 abstracts submitted; specialist focus is on doing less treatment, next-generation antibody-drug conjugates, and tumor-DNA blood tests"
+    ],
+    "watch": [
+      {
+        "title": "SERENA-4, camizestrant plus palbociclib vs anastrozole plus palbociclib, first-line ER-positive HER2-negative advanced breast cancer (AstraZeneca; palbociclib from Pfizer)",
+        "tickers": [
+          "AZN",
+          "PFE"
+        ],
+        "when": "Fri Dec 11, General Session 3, 9:15-11:45 AM CST, abstract GS3-2",
+        "lines": [
+          "Phase 3; primary endpoint progression-free survival not statistically significant per released abstract; hazard ratio and n figures not reported",
+          "Follows camizestrant accelerated approval with a CDK4/6 inhibitor in ESR1-mutated disease; 1 key question: is benefit limited to ESR1 mutations",
+          "Specialists already read it with persevERA as confining oral estrogen-receptor blockers to ESR1-mutated patients; effect size figures not reported"
+        ],
+        "url": "https://www.oncologynewscentral.com/breast-cancer/what-experts-are-watching-at-the-2026-san-antonio-breast-cancer-symposium"
+      },
+      {
+        "title": "OptiTROP-Breast03, sacituzumab tirumotecan vs chemotherapy, first-line metastatic triple-negative breast cancer (Kelun-Biotech; Merck holds rights outside China)",
+        "tickers": [
+          "6990.HK",
+          "MRK"
+        ],
+        "when": "Wed Dec 9, General Session 1, 9:30-11:45 AM CST, abstract GS1-8",
+        "lines": [
+          "Phase 3 primary results; patients with PD-L1 combined positive score below 10 or prior PD-1 or PD-L1 drug exposure; effect size and n figures not reported",
+          "Head-to-head against chemotherapy in a setting where Gilead's rival antibody-drug conjugate competes; figures not reported"
+        ],
+        "url": "https://www.oncologynewscentral.com/breast-cancer/what-experts-are-watching-at-the-2026-san-antonio-breast-cancer-symposium"
+      },
+      {
+        "title": "Keytruda (pembrolizumab): SWOG S1418/NRG BR006 adjuvant trial in residual triple-negative disease and KEYNOTE-B49 in HR-positive metastatic disease (Merck)",
+        "tickers": [
+          "MRK"
+        ],
+        "when": "S1418: Wed Dec 9, General Session 1, abstract GS1-4",
+        "lines": [
+          "S1418: phase 3 efficacy results, pembrolizumab after surgery vs observation following chemotherapy without immunotherapy; hazard ratio and n figures not reported",
+          "KEYNOTE-B49: phase 3 results, pembrolizumab plus chemotherapy vs placebo plus chemotherapy in HR-positive metastatic disease; figures not reported"
+        ],
+        "url": "https://kolpulse.com/kol-pulse-sabcs26-conference"
+      },
+      {
+        "title": "EMBER-3 final overall survival, Inluriyo (imlunestrant) in ER-positive advanced breast cancer (Eli Lilly)",
+        "tickers": [
+          "LLY"
+        ],
+        "when": "",
+        "lines": [
+          "Phase 3 late-breaking oral presentation; final overall survival for imlunestrant alone; hazard ratio and n figures not reported"
+        ],
+        "url": "https://www.prnewswire.com/news-releases/lilly-highlights-strength-of-breast-cancer-portfolio-with-new-data-across-validated-drivers-of-hormone-receptor-positive-disease-at-the-2026-san-antonio-breast-cancer-symposium-302948353.html"
+      },
+      {
+        "title": "AFFIRM-205, afuresertib (LAE002) plus fulvestrant in HR-positive HER2-negative advanced breast cancer (Laekna)",
+        "tickers": [
+          "2105.HK"
+        ],
+        "when": "",
+        "lines": [
+          "Phase 3 met its primary endpoint, progression-free survival, described as statistically significant; hazard ratio, p-value and n figures not reported",
+          "Selected for oral presentation; first full phase 3 dataset"
+        ],
+        "url": "https://www.minichart.com.sg/2026/11/26/laeknas-lae002-phase-iii-affirm-205-results-selected-for-oral-presentation-at-sabcs-2026/"
+      },
+      {
+        "title": "RAE346 (formerly SNV4818) first data in people and long-term Kisqali data (Novartis)",
+        "tickers": [
+          "NVS"
+        ],
+        "when": "",
+        "lines": [
+          "2 late-breaking abstracts; RAE346 phase 1/2 first clinical data; response rate and n figures not reported",
+          "Long-term Kisqali (ribociclib) follow-up data; figures not reported"
+        ],
+        "url": "https://www.curetoday.com/view/5-things-to-watch-at-sabcs-2026"
+      },
+      {
+        "title": "Gedatolisib triplet indirect comparison vs giredestrant plus everolimus in HR-positive HER2-negative advanced breast cancer (Celcuity)",
+        "tickers": [
+          "CELC"
+        ],
+        "when": "Thu Dec 10; poster P4-15-18 at 5:00-6:30 PM",
+        "lines": [
+          "4 abstracts, including a Poster Spotlight matching-adjusted indirect comparison presented by Sara Tolaney; cross-trial, not head-to-head; figures not reported"
+        ],
+        "url": "https://www.globenewswire.com/news-release/2026/11/30/3411918/0/en/celcuity-announces-multiple-presentations-at-the-2026-san-antonio-breast-cancer-symposium.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Oncology News Central preview: SERENA-4 and OptiTROP-Breast03",
+        "url": "https://www.oncologynewscentral.com/breast-cancer/what-experts-are-watching-at-the-2026-san-antonio-breast-cancer-symposium"
+      },
+      {
+        "label": "KOL Pulse SABCS 2026 specialist watch lists",
+        "url": "https://kolpulse.com/kol-pulse-sabcs26-conference"
+      },
+      {
+        "label": "Lilly SABCS 2026 press release",
+        "url": "https://www.prnewswire.com/news-releases/lilly-highlights-strength-of-breast-cancer-portfolio-with-new-data-across-validated-drivers-of-hormone-receptor-positive-disease-at-the-2026-san-antonio-breast-cancer-symposium-302948353.html"
+      },
+      {
+        "label": "Laekna AFFIRM-205 oral presentation",
+        "url": "https://www.minichart.com.sg/2026/11/26/laeknas-lae002-phase-iii-affirm-205-results-selected-for-oral-presentation-at-sabcs-2026/"
+      },
+      {
+        "label": "CURE: 5 Things to Watch at SABCS 2026",
+        "url": "https://www.curetoday.com/view/5-things-to-watch-at-sabcs-2026"
+      },
+      {
+        "label": "Celcuity SABCS 2026 press release",
+        "url": "https://www.globenewswire.com/news-release/2026/11/30/3411918/0/en/celcuity-announces-multiple-presentations-at-the-2026-san-antonio-breast-cancer-symposium.html"
+      },
+      {
+        "label": "SABCS General Session 3 schedule",
+        "url": "https://sabcs.org/events/2026/general-session-3-2/"
+      },
+      {
+        "label": "OncologyTube SABCS 2026 top 10 and session times",
+        "url": "https://oncologytube.com/sabcs-2026-top-10-breast-cancer-studies/"
+      }
+    ],
+    "caveat": "The search tool hit its usage limit before I could open the abstracts, so hazard ratios, confidence intervals, p-values and patient counts for SERENA-4, OptiTROP-Breast03, S1418, EMBER-3 and AFFIRM-205 are unverified, as are exact times for the Lilly, Novartis and Laekna presentations and the sponsor of HORIZON-Breast07."
+  },
+  "model": "claude-opus-5-5",
+  "searches": 10,
+  "usage": {
+    "input_tokens": 34,
+    "output_tokens": 10799,
+    "cache_read_input_tokens": 343152,
+    "cache_creation_input_tokens": 35593
+  },
+  "posted_ts": "1796101979.102029",
+  "posted_on": "2026-12-01"
+}
