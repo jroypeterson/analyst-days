@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "source": "analyst-days",
-  "generated_at": "2026-12-03T00:26:31Z",
+  "generated_at": "2026-12-03T00:27:33Z",
   "window": {
     "start": "2026-12-03",
     "end": "2027-02-01"
   },
   "counts": {
-    "events": 19
+    "events": 17
   },
   "events": [
     {
@@ -36,15 +36,6 @@
       "end_date": null,
       "multi_day": false,
       "status": "confirmed"
-    },
-    {
-      "ticker": "LLY",
-      "company_name": "Eli Lilly And Co",
-      "event_type": "rd_day",
-      "start_date": "2026-12-07",
-      "end_date": null,
-      "multi_day": false,
-      "status": "day_of"
     },
     {
       "ticker": "LLY",
@@ -117,15 +108,6 @@
       "end_date": null,
       "multi_day": false,
       "status": "confirmed"
-    },
-    {
-      "ticker": "TAK",
-      "company_name": "Takeda Pharmaceutical Co Ltd",
-      "event_type": "capital_markets_day",
-      "start_date": "2026-12-11",
-      "end_date": null,
-      "multi_day": false,
-      "status": "reminded_7"
     },
     {
       "ticker": "INCY",
