@@ -381,3 +381,118 @@ def test_recompute_never_revives_retired_event(tmp_path):
     recompute_statuses(conn)
     row = find_event(conn, "AAPL", "analyst_day", "2026-09-15")
     assert row["status"] == "cancelled"
+
+
+# ---------------------------------------------------------------------------
+# One marquee day per company per date (2026-12-02). LLY's Innovation Day was
+# stored as an R&D Day and again as an Investor Day; TAK's Capital Markets Day
+# was stored on 10 December (New York) and 11 December (Tokyo). Each pair was
+# two Calendar entries, two TickTick tasks and two sets of reminders.
+# ---------------------------------------------------------------------------
+
+def _count(conn):
+    return conn.execute("SELECT COUNT(*) FROM events").fetchone()[0]
+
+
+def test_same_day_under_another_marquee_type_merges(tmp_path):
+    conn = init_db(tmp_path / "events.db")
+    first, _, _ = upsert_event(conn, _candidate(event_type="rd_day"))
+    second, status, is_new = upsert_event(conn, _candidate(
+        event_type="investor_day",
+        sources=[CandidateSource(source_type="IR_PAGE", source_url="https://ir.example/day")]))
+    assert (second, is_new) == (first, False)
+    assert _count(conn) == 1
+    row = conn.execute("SELECT * FROM events").fetchone()
+    assert row["event_type"] == "rd_day", "the stored row keeps its own type"
+    assert "investor_day 2026-09-15" in row["notes"]
+    assert conn.execute("SELECT COUNT(*) FROM event_sources").fetchone()[0] == 2
+
+
+@pytest.mark.parametrize("other", ["2026-09-14", "2026-09-16"])
+def test_one_day_off_merges_and_records_the_other_date(tmp_path, other):
+    conn = init_db(tmp_path / "events.db")
+    first, _, _ = upsert_event(conn, _candidate(event_type="capital_markets_day"))
+    second, _, is_new = upsert_event(conn, _candidate(
+        event_type="capital_markets_day", start_date=other))
+    assert (second, is_new) == (first, False)
+    row = conn.execute("SELECT * FROM events").fetchone()
+    assert _count(conn) == 1 and row["start_date"] == "2026-09-15"
+    assert other in row["notes"], "the differing date must stay visible"
+    # the same source again next week must not stack a second note
+    upsert_event(conn, _candidate(event_type="capital_markets_day", start_date=other))
+    notes = conn.execute("SELECT notes FROM events").fetchone()[0]
+    assert notes.count("merged:") == 1
+
+
+def test_two_days_off_is_a_separate_event(tmp_path):
+    conn = init_db(tmp_path / "events.db")
+    upsert_event(conn, _candidate())
+    _, _, is_new = upsert_event(conn, _candidate(start_date="2026-09-17"))
+    assert is_new and _count(conn) == 2
+
+
+def test_another_ticker_on_the_same_day_is_a_separate_event(tmp_path):
+    conn = init_db(tmp_path / "events.db")
+    upsert_event(conn, _candidate())
+    _, _, is_new = upsert_event(conn, _candidate(ticker="MSFT", company_name="Microsoft"))
+    assert is_new and _count(conn) == 2
+
+
+def test_a_conference_never_merges_with_a_marquee_day(tmp_path):
+    conn = init_db(tmp_path / "events.db")
+    upsert_event(conn, _candidate())
+    _, _, new_conf = upsert_event(conn, _candidate(event_type="conference"))
+    assert new_conf
+    conn2 = init_db(tmp_path / "events2.db")
+    upsert_event(conn2, _candidate(event_type="conference"))
+    _, _, new_day = upsert_event(conn2, _candidate())
+    assert new_day
+
+
+@pytest.mark.parametrize("dead", ["cancelled", "superseded", "historical"])
+def test_a_retired_or_historical_row_is_not_a_merge_target(tmp_path, dead):
+    conn = init_db(tmp_path / "events.db")
+    eid, _, _ = upsert_event(conn, _candidate(event_type="rd_day"))
+    conn.execute("UPDATE events SET status = ? WHERE id = ?", (dead, eid))
+    conn.commit()
+    new_id, _, is_new = upsert_event(conn, _candidate(event_type="investor_day"))
+    assert is_new and new_id != eid
+
+
+def test_a_retired_duplicate_stays_retired_when_its_source_returns(tmp_path):
+    """The cleanup case: TAK 11 December is retired, 10 December is live, and the
+    press release that says 11 December is found again the next week."""
+    conn = init_db(tmp_path / "events.db")
+    keep, _, _ = upsert_event(conn, _candidate(start_date="2026-09-15"))
+    conn.execute(
+        "INSERT INTO events (ticker, event_type, start_date, status, confidence, "
+        "first_seen_at, last_seen_at) VALUES ('AAPL', 'analyst_day', '2026-09-16', "
+        "'superseded', 0.9, 'x', 'x')")
+    conn.commit()
+    eid, status, is_new = upsert_event(conn, _candidate(start_date="2026-09-16"))
+    assert not is_new and eid != keep and status == "superseded"
+    assert _count(conn) == 2
+
+
+def test_the_past_events_backfill_does_not_use_the_sibling_merge(tmp_path):
+    conn = init_db(tmp_path / "events.db")
+    upsert_event(conn, _candidate(event_type="rd_day"), today_iso="2026-01-01")
+    _, _, is_new = upsert_event(conn, _candidate(event_type="investor_day"),
+                                today_iso="2026-10-01", historical=True)
+    assert is_new
+
+
+def test_the_same_day_is_preferred_over_an_adjacent_day(tmp_path):
+    """Legacy pair in the DB (day N-1 first, then day N); a new type on day N
+    must join the day-N row, not the older adjacent one."""
+    conn = init_db(tmp_path / "events.db")
+    for d in ("2026-09-14", "2026-09-15"):
+        conn.execute(
+            "INSERT INTO events (ticker, event_type, start_date, status, confidence, "
+            "first_seen_at, last_seen_at) VALUES ('AAPL', 'rd_day', ?, 'confirmed', "
+            "0.9, 'x', 'x')", (d,))
+    conn.commit()
+    eid, _, is_new = upsert_event(conn, _candidate(event_type="investor_day"))
+    assert not is_new
+    assert conn.execute("SELECT start_date FROM events WHERE id = ?",
+                        (eid,)).fetchone()[0] == "2026-09-15"

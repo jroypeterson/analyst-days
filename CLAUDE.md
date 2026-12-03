@@ -491,6 +491,28 @@ discovered → tentative   (imprecise date, Slack/email mention only)
 - **Reminders** fire from `confirmed` only. Each transition is one-shot — once `reminded_30` is set it never re-pings.
 - **Retiring an event.** To fix a wrong-date confirm or record a called-off event, use `--retire` → a terminal `cancelled` (called off) or `superseded` (replaced by a corrected row) status. `recompute_statuses` never reconsiders these, and `export_upcoming_events.py` hides them, so the row drops off calendar/digests while preserving provenance. Prefer this over deleting the row.
 
+### One marquee day per company per date, and how to retire in production (2026-12-02)
+
+Two pairs were on JP's calendar at once: LLY's "Innovation Day" on 2026-12-07 as an R&D Day
+(found 2026-10-26) and again as an Investor Day (2026-11-09), and TAK's Capital Markets Day on
+2026-12-10 (Takeda's events page, 6:30 PM EST) and 2026-12-11 (the press release, Tokyo date).
+The dedup key was `(ticker, event_type, start_date)`, so a second type or a date one day off
+made a second row, Calendar entry, TickTick task and set of reminders.
+
+- **`upsert_event` now merges** a marquee candidate with no exact row into a live marquee row
+  for the same ticker on that date or one day either side (`find_sibling_event`). The stored
+  row keeps its type and date; what the new source said is appended to `events.notes` once.
+  Not applied to conferences, to retired or `historical` rows, or in `historical=True` mode.
+- **A one-day merge is reported, every run** (`_date_conflict` -> heartbeat `partial`, "date
+  differs by one day between sources"). It is usually a time zone. It is also what a moved
+  date looks like, and then the calendar holds the old date, so it is never silent.
+- **`--retire` on a laptop cannot reach production**: the real DB is the Actions artifact.
+  Retire with the Monday workflow instead: Actions -> Monday weekly -> Run workflow ->
+  `retire` = `LLY rd_day 2026-12-07; TAK capital_markets_day 2026-12-11` (set `dry_run=true`
+  first to see what it would do). Nothing else runs on that dispatch; the export and the DB
+  save do. `scripts/retire_events.py` checks every listed event exists before retiring any.
+- Pairs created before 2026-12-02 are not cleaned up automatically. Retire them by hand.
+
 ## Output formatting
 
 | Channel | Title format | Behavior |

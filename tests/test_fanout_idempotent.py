@@ -235,7 +235,16 @@ def test_legacy_match_never_adopts_a_sibling_rows_task(tmp_path, world):
     # strip the marker to make it look legacy
     world.tt.tasks[first_task]["content"] = "CI Inc"
     nxt = (date.fromisoformat(START) + timedelta(days=1)).isoformat()
-    _event(conn, start=nxt)
+    # Written directly: since 2026-12-02 upsert_event merges a marquee row one
+    # day off into the stored one, but pairs created before that are still in
+    # the production DB and this is the state they are in.
+    conn.execute(
+        "INSERT INTO events (ticker, company_name, event_type, start_date, multi_day, "
+        "date_imprecise, status, confidence, date_grounded, first_seen_at, last_seen_at, "
+        "confirmed_at) SELECT ticker, company_name, event_type, ?, multi_day, "
+        "date_imprecise, status, confidence, date_grounded, first_seen_at, last_seen_at, "
+        "confirmed_at FROM events WHERE ticker = 'CI'", (nxt,))
+    conn.commit()
     cli_mod._fan_out_confirmed(conn, _args())
     ids = [r[0] for r in conn.execute("SELECT ticktick_task_id FROM events ORDER BY start_date")]
     assert ids[0] == first_task and ids[1] not in (None, first_task)
@@ -440,3 +449,35 @@ def test_find_existing_event_uses_show_deleted(world):
     found = gcal_out.find_existing_event(cal, row)
     assert found is not None and found["status"] == "cancelled"
     assert gcal_out.find_existing_by_event_key(cal, row) is None  # the shim only returns LIVE ids
+
+
+# ------------------------------------------------- merged rows one day apart
+
+def test_a_merge_across_one_day_is_named_and_a_same_day_merge_is_not(tmp_path):
+    conn = init_db(tmp_path / "e.db")
+    _event(conn, start=START, etype="capital_markets_day")
+    eid = _row(conn)["id"]
+    nxt = (date.fromisoformat(START) + timedelta(days=1)).isoformat()
+    off = CandidateEvent(ticker="CI", company_name="CI Inc",
+                         event_type="capital_markets_day", start_date=nxt)
+    same = CandidateEvent(ticker="CI", company_name="CI Inc",
+                          event_type="investor_day", start_date=START)
+    msg = cli_mod._date_conflict(conn, eid, off)
+    assert msg and nxt in msg and START in msg and "CI" in msg
+    assert cli_mod._date_conflict(conn, eid, same) is None
+
+
+def test_weekly_heartbeat_names_a_one_day_date_conflict(monkeypatch):
+    posted: list = []
+    monkeypatch.setattr(cli_mod.health_mod, "post_health", posted.append)
+    line = "TAK: a source gives 2026-12-10, stored as 2026-12-11"
+    args = argparse.Namespace(
+        health_discover={"tickers_scanned": 22, "date_conflicts": [line, line]},
+        health_remind={}, health_digest={}, health_phase_errors=[], health_phase_rcs={},
+        health_db_bootstrap=False)
+    from datetime import datetime, timezone
+    cli_mod._post_weekly_health(args, datetime.now(timezone.utc))
+    hb = posted[0]
+    assert hb.status == "partial"
+    hits = [w for w in hb.warnings if "differs by one day" in w]
+    assert len(hits) == 1 and hits[0].count(line) == 1

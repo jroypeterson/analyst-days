@@ -26,6 +26,21 @@ on:
         required: false
         default: "false"
         type: string
+      retire:
+        description: 'RETIRE ONLY: take event(s) off the Calendar, TickTick and digests and do nothing else (no discovery, reminders or digest). Format "TICKER event_type YYYY-MM-DD"; separate several with ";". Example: LLY rd_day 2026-12-07; TAK capital_markets_day 2026-12-11'
+        required: false
+        default: ""
+        type: string
+      retire_as:
+        description: "Status for the retired event(s): superseded (a duplicate or a corrected row replaces it) or cancelled (the company called it off)"
+        required: false
+        default: "superseded"
+        type: string
+      retire_reason:
+        description: "Why, recorded on the retired row(s)"
+        required: false
+        default: ""
+        type: string
 
 # Serialize with the Friday radar so a long Monday run can't race the DB.
 concurrency:
@@ -104,8 +119,29 @@ jobs:
       - name: Write Google credentials
         run: echo '${{ secrets.GOOGLE_CREDENTIALS_JSON }}' > credentials.json
 
+      # The production database exists only as this workflow's artifact, so
+      # `python -m src.cli --retire` on a laptop cannot reach it. This is the
+      # way to retire a production event (2026-12-02: LLY and TAK each stored
+      # twice). When `retire` is set the weekly run and its heartbeat are
+      # skipped; the export and the DB save below still run, so the retirement
+      # is the state the next scheduled run restores. The inputs reach the shell
+      # as environment variables, never interpolated into the script.
+      - name: Retire event(s) only
+        id: retire_only
+        if: github.event.inputs.retire
+        env:
+          RETIRE: ${{ github.event.inputs.retire }}
+          RETIRE_AS: ${{ github.event.inputs.retire_as }}
+          RETIRE_REASON: ${{ github.event.inputs.retire_reason }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+          GOOGLE_CALENDAR_ID: ${{ secrets.GOOGLE_CALENDAR_ID }}
+          GOOGLE_CREDENTIALS_PATH: credentials.json
+          TICKTICK_ACCESS_TOKEN: ${{ secrets.TICKTICK_ACCESS_TOKEN }}
+        run: python scripts/retire_events.py
+
       - name: Run weekly (discover -> remind -> Monday digest)
         id: run_weekly
+        if: ${{ !github.event.inputs.retire }}
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
@@ -150,7 +186,7 @@ jobs:
       # top-level handler writes .health/crash.txt; we tail it here. Its ABSENCE
       # is itself the third diagnostic: we died before that handler existed.
       - name: Health heartbeat fallback
-        if: always() && github.event.inputs.dry_run != 'true'
+        if: always() && github.event.inputs.dry_run != 'true' && !github.event.inputs.retire
         env:
           SLACK_WEBHOOK_STATUS_REPORTS: ${{ secrets.SLACK_WEBHOOK_STATUS_REPORTS }}
           GH_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}

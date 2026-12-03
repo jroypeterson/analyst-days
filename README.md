@@ -15,7 +15,7 @@ A precise event date only auto-confirms (and fans out to the calendar) when it c
 2. **Date-grounding** — the extracted date must actually appear in the *raw* source text (8-K excerpt / Tavily snippet), not the model's rationale. Catches a real announcement whose date was transcribed wrong. (`src/discovery/date_grounding.py`)
 3. **Source-sensitivity** — a marquee event needs an *authoritative* source (8-K / IR page / press release); a generic web hit stays tentative until corroborated. Conferences are exempt.
 
-Anything that fails a gate stays `tentative` (radar-only, no calendar/TickTick) until a later source corroborates it. To retire a wrong/called-off confirm without deleting it: `python -m src.cli --retire TICKER EVENT_TYPE START_DATE [--retire-as superseded] [--reason "…"]`.
+Anything that fails a gate stays `tentative` (radar-only, no calendar/TickTick) until a later source corroborates it. To retire a wrong/called-off confirm without deleting it: `python -m src.cli --retire TICKER EVENT_TYPE START_DATE [--retire-as superseded] [--reason "…"]`. That command only reaches a local database; for a production event, dispatch the Monday workflow with the `retire` input (see CLAUDE.md, "how to retire in production").
 
 ## Health reporting
 

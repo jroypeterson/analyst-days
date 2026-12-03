@@ -2,7 +2,8 @@
 Repository functions for events + event_sources.
 
 Dedup rule: a candidate event is a duplicate if (ticker, event_type, start_date)
-already exists. On duplicate, source rows are merged (ON CONFLICT DO NOTHING on
+already exists, or (marquee types, forward mode) if the same ticker already has
+a live marquee row on that date or one day either side -- see find_sibling_event. On duplicate, source rows are merged (ON CONFLICT DO NOTHING on
 (event_id, source_url)) and last_seen_at is bumped. Confidence is taken as the
 max of stored vs. incoming.
 
@@ -125,6 +126,37 @@ def find_event(
     ).fetchone()
 
 
+# Statuses a sibling match never merges into: the first two are retired rows,
+# the third belongs to the past-events backfill.
+_SIBLING_DEAD_STATUSES = ("cancelled", "superseded", "historical")
+
+
+def find_sibling_event(
+    conn: sqlite3.Connection,
+    ticker: str,
+    start_date: str,
+) -> Optional[sqlite3.Row]:
+    """A live marquee row for `ticker` on `start_date` or one day either side.
+
+    One company holds one marquee day at a time. Two rows that differ only in
+    type (LLY's "Innovation Day" filed as an R&D Day and again as an Investor
+    Day, 2026-12-07) or by one day (TAK's Capital Markets Day: 10 December in
+    New York, 11 December in Tokyo) are the same event, and each extra row is a
+    second Calendar entry, TickTick task and set of reminders. The same day is
+    preferred over an adjacent one, then the oldest row.
+    """
+    types = sorted(PUSHABLE_EVENT_TYPES)
+    return conn.execute(
+        "SELECT * FROM events WHERE ticker = ? "
+        f"AND event_type IN ({','.join('?' * len(types))}) "
+        f"AND status NOT IN ({','.join('?' * len(_SIBLING_DEAD_STATUSES))}) "
+        "AND start_date IS NOT NULL "
+        "AND start_date BETWEEN date(?, '-1 day') AND date(?, '+1 day') "
+        "ORDER BY (start_date != ?) ASC, id ASC LIMIT 1",
+        (ticker, *types, *_SIBLING_DEAD_STATUSES, start_date, start_date, start_date),
+    ).fetchone()
+
+
 def upsert_event(
     conn: sqlite3.Connection,
     candidate: CandidateEvent,
@@ -170,6 +202,26 @@ def upsert_event(
     existing = find_event(
         conn, candidate.ticker, candidate.event_type, candidate.start_date
     )
+    # No row under this exact (type, date): before inserting, look for the same
+    # marquee day already stored under another type or one day off, and merge
+    # into it. The stored row keeps its own type and date (it has already been
+    # fanned out); what the new source said goes into `notes`, because a one-day
+    # difference can also be a real date change and must stay visible.
+    sibling_note: Optional[str] = None
+    if (
+        existing is None
+        and not historical
+        and is_pushable(candidate.event_type)
+        and candidate.start_date
+        and not candidate.date_imprecise
+    ):
+        existing = find_sibling_event(conn, candidate.ticker, candidate.start_date)
+        if existing is not None:
+            sibling_note = (
+                f"merged: a source gives {candidate.event_type} "
+                f"{candidate.start_date}; kept as {existing['event_type']} "
+                f"{existing['start_date']}"
+            )
 
     # Past-date backstop: a precise date strictly in the past must never confirm.
     not_past = bool(candidate.start_date) and candidate.start_date >= today
@@ -238,6 +290,12 @@ def upsert_event(
         )
         event_id = int(existing["id"])
         is_new = False
+        if sibling_note and sibling_note not in (existing["notes"] or ""):
+            conn.execute(
+                "UPDATE events SET notes = TRIM(COALESCE(notes || char(10), '') || ?) "
+                "WHERE id = ?",
+                (f"[{now}] {sibling_note}", event_id),
+            )
     else:
         precise = not candidate.date_imprecise and bool(candidate.start_date)
         auth_ok = (not requires_auth) or cand_auth

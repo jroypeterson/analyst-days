@@ -342,6 +342,10 @@ def cmd_discover(args: argparse.Namespace) -> int:
                 summary["events_inserted"] += 1
             else:
                 summary["events_merged"] += 1
+                conflict = _date_conflict(conn, event_id, cand)
+                if conflict:
+                    summary.setdefault("date_conflicts", []).append(conflict)
+                    print(f"     ! {conflict} -> merged as one event; check the date")
             print(f"     -> DB event_id={event_id} status={status} "
                   f"{'(new)' if is_new else '(merged)'}")
         print()
@@ -388,6 +392,23 @@ def _fanout_candidates(conn, today_iso: str) -> list:
         "ORDER BY e.start_date ASC",
         (*CONFIRMED_STATUSES, *pushable_types, today_iso),
     ).fetchall()
+
+
+def _date_conflict(conn, event_id: int, cand) -> Optional[str]:
+    """A line for the heartbeat when `cand` was merged into a row with another date.
+
+    upsert_event merges a marquee candidate into a stored row one day either
+    side (events_repo.find_sibling_event). That is usually one event seen from
+    two time zones, but it is also what a moved date looks like, and then the
+    calendar holds the old one. So it is reported every run it happens.
+    """
+    kept = conn.execute(
+        "SELECT start_date FROM events WHERE id = ?", (event_id,)
+    ).fetchone()
+    if not cand.start_date or kept is None or kept["start_date"] == cand.start_date:
+        return None
+    return (f"{cand.ticker}: a source gives {cand.start_date}, "
+            f"stored as {kept['start_date']}")
 
 
 def _fan_out_confirmed(conn, args: argparse.Namespace) -> dict:
@@ -1075,6 +1096,13 @@ def _post_weekly_health(args: argparse.Namespace, start: datetime) -> None:
         status = "partial"
         warnings.append("auto-retired after a DB rebuild (a cancelled Calendar entry carries "
                         "their key; undo SQL in events.notes): " + ", ".join(retire_candidates[:6]))
+    date_conflicts = list(d.get("date_conflicts", []) or [])
+    if date_conflicts:
+        # Two sources one day apart were merged as one event. Usually a time
+        # zone; sometimes a moved date, which the calendar would now have wrong.
+        status = "partial"
+        warnings.append("date differs by one day between sources (merged as one event; "
+                        "check which is right): " + "; ".join(sorted(set(date_conflicts))[:6]))
     if g.get("email_failed"):
         status = "partial"
         warnings.append("Monday email digest failed (Slack digest posted)")
