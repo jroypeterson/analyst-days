@@ -1,141 +1,15 @@
 {
   "schema_version": 1,
   "source": "analyst-days",
-  "generated_at": "2026-12-01T01:53:58Z",
+  "generated_at": "2026-12-03T00:26:31Z",
   "window": {
-    "start": "2026-12-01",
-    "end": "2027-01-30"
+    "start": "2026-12-03",
+    "end": "2027-02-01"
   },
   "counts": {
-    "events": 33
+    "events": 19
   },
   "events": [
-    {
-      "ticker": "FRPT",
-      "company_name": "Freshpet, Inc.",
-      "event_type": "conference",
-      "start_date": "2026-12-01",
-      "end_date": null,
-      "multi_day": false,
-      "status": "confirmed"
-    },
-    {
-      "ticker": "FTRE",
-      "company_name": "Fortrea Holdings Inc",
-      "event_type": "conference",
-      "start_date": "2026-12-01",
-      "end_date": null,
-      "multi_day": false,
-      "status": "confirmed"
-    },
-    {
-      "ticker": "GKOS",
-      "company_name": "Glaukos Corporation",
-      "event_type": "conference",
-      "start_date": "2026-12-01",
-      "end_date": null,
-      "multi_day": false,
-      "status": "confirmed"
-    },
-    {
-      "ticker": "IONS",
-      "company_name": "Ionis Pharmaceuticals Inc",
-      "event_type": "conference",
-      "start_date": "2026-12-01",
-      "end_date": null,
-      "multi_day": false,
-      "status": "confirmed"
-    },
-    {
-      "ticker": "IQV",
-      "company_name": "IQVIA Holdings Inc.",
-      "event_type": "investor_day",
-      "start_date": "2026-12-01",
-      "end_date": null,
-      "multi_day": false,
-      "status": "day_of"
-    },
-    {
-      "ticker": "PCVX",
-      "company_name": "Vaxcyte Inc",
-      "event_type": "conference",
-      "start_date": "2026-12-01",
-      "end_date": null,
-      "multi_day": false,
-      "status": "confirmed"
-    },
-    {
-      "ticker": "REGN",
-      "company_name": "Regeneron Pharmaceuticals Inc",
-      "event_type": "conference",
-      "start_date": "2026-12-01",
-      "end_date": null,
-      "multi_day": false,
-      "status": "confirmed"
-    },
-    {
-      "ticker": "ADPT",
-      "company_name": "Adaptive Biotechnologies Corporation",
-      "event_type": "conference",
-      "start_date": "2026-12-02",
-      "end_date": null,
-      "multi_day": false,
-      "status": "confirmed"
-    },
-    {
-      "ticker": "ARE",
-      "company_name": "Alexandria Real Estate Equities Inc",
-      "event_type": "investor_day",
-      "start_date": "2026-12-02",
-      "end_date": null,
-      "multi_day": false,
-      "status": "day_of"
-    },
-    {
-      "ticker": "FTRE",
-      "company_name": "Fortrea Holdings Inc",
-      "event_type": "conference",
-      "start_date": "2026-12-02",
-      "end_date": null,
-      "multi_day": false,
-      "status": "confirmed"
-    },
-    {
-      "ticker": "GKOS",
-      "company_name": "Glaukos Corporation",
-      "event_type": "conference",
-      "start_date": "2026-12-02",
-      "end_date": null,
-      "multi_day": false,
-      "status": "confirmed"
-    },
-    {
-      "ticker": "IONS",
-      "company_name": "Ionis Pharmaceuticals Inc",
-      "event_type": "conference",
-      "start_date": "2026-12-02",
-      "end_date": null,
-      "multi_day": false,
-      "status": "confirmed"
-    },
-    {
-      "ticker": "KLRA",
-      "company_name": "Kailera Therapeutics, Inc.",
-      "event_type": "conference",
-      "start_date": "2026-12-02",
-      "end_date": null,
-      "multi_day": false,
-      "status": "confirmed"
-    },
-    {
-      "ticker": "REGN",
-      "company_name": "Regeneron Pharmaceuticals Inc",
-      "event_type": "conference",
-      "start_date": "2026-12-02",
-      "end_date": null,
-      "multi_day": false,
-      "status": "confirmed"
-    },
     {
       "ticker": "GSK",
       "company_name": "GSK plc",
