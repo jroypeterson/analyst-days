@@ -1,51 +1,15 @@
 {
   "schema_version": 1,
   "source": "analyst-days",
-  "generated_at": "2026-12-03T00:27:33Z",
+  "generated_at": "2026-12-08T01:55:25Z",
   "window": {
-    "start": "2026-12-03",
-    "end": "2027-02-01"
+    "start": "2026-12-08",
+    "end": "2027-02-06"
   },
   "counts": {
-    "events": 17
+    "events": 13
   },
   "events": [
-    {
-      "ticker": "GSK",
-      "company_name": "GSK plc",
-      "event_type": "conference",
-      "start_date": "2026-12-03",
-      "end_date": null,
-      "multi_day": false,
-      "status": "confirmed"
-    },
-    {
-      "ticker": "MMED",
-      "company_name": "MiniMed Group Inc",
-      "event_type": "conference",
-      "start_date": "2026-12-03",
-      "end_date": null,
-      "multi_day": false,
-      "status": "confirmed"
-    },
-    {
-      "ticker": "TNDM",
-      "company_name": "Tandem Diabetes Care, Inc.",
-      "event_type": "conference",
-      "start_date": "2026-12-03",
-      "end_date": null,
-      "multi_day": false,
-      "status": "confirmed"
-    },
-    {
-      "ticker": "LLY",
-      "company_name": "Eli Lilly And Co",
-      "event_type": "investor_day",
-      "start_date": "2026-12-07",
-      "end_date": null,
-      "multi_day": false,
-      "status": "day_of"
-    },
     {
       "ticker": "JNJ",
       "company_name": "Johnson & Johnson",
@@ -53,7 +17,7 @@
       "start_date": "2026-12-08",
       "end_date": null,
       "multi_day": false,
-      "status": "reminded_7"
+      "status": "day_of"
     },
     {
       "ticker": "ROIV",
@@ -62,7 +26,7 @@
       "start_date": "2026-12-09",
       "end_date": null,
       "multi_day": false,
-      "status": "reminded_7"
+      "status": "day_of"
     },
     {
       "ticker": "BDX",
@@ -71,7 +35,7 @@
       "start_date": "2026-12-10",
       "end_date": null,
       "multi_day": false,
-      "status": "reminded_7"
+      "status": "day_of"
     },
     {
       "ticker": "HUM",
@@ -80,7 +44,7 @@
       "start_date": "2026-12-10",
       "end_date": null,
       "multi_day": false,
-      "status": "reminded_7"
+      "status": "day_of"
     },
     {
       "ticker": "MDT",
@@ -89,7 +53,7 @@
       "start_date": "2026-12-10",
       "end_date": "2026-12-11",
       "multi_day": true,
-      "status": "reminded_7"
+      "status": "day_of"
     },
     {
       "ticker": "TAK",
@@ -98,7 +62,7 @@
       "start_date": "2026-12-10",
       "end_date": null,
       "multi_day": false,
-      "status": "reminded_7"
+      "status": "day_of"
     },
     {
       "ticker": "NSIS-B.CO",
