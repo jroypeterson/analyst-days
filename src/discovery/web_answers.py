@@ -9,9 +9,10 @@ wrote reaches the snippet:
 
   * the cited page is fetched here, by code;
   * the snippet is cut from that page's text, around the trigger phrases and the date;
-  * if the page cannot be read, the hit carries NO date at all (not in the title either:
+  * if the page cannot be read, its source text carries NO date (not in the title either:
     the grounding gate reads `title + snippet`, and an ISO date in a title written from
-    the model's answer would ground the model against itself).
+    the model's answer would ground the model against itself). The claimed date and
+    type survive as separate metadata for a tentative hint, never as source text.
 
 The 12-case test on 2026-11-13: Codex 12 of 12, Perplexity `sonar` 10 of 10 + 2 clean
 controls, Tavily 7 of 10.
@@ -224,14 +225,17 @@ def answer_to_hit(ticker: str, company: str, answer: Answer, *,
     """
     fetch = fetch or fetch_text
     label = (answer.event_type or "investor event").replace("_", " ")
+    claim = {"claimed_date": answer.date, "claimed_type": answer.event_type}
     try:
         title, text = fetch(answer.source_url)
     except FetchError as e:
-        return {"ticker": ticker, "title": f"{company} {label} - {UNREADABLE}",
+        return {**claim, "ticker": ticker, "title": f"{company} {label} - {UNREADABLE}",
                 "url": answer.source_url, "snippet": "", "score": 0.0,
+                "source_text": "",
                 "verified": False, "date_on_page": False, "fetch_error": str(e)[:200]}
     snippet = cut_snippet(text, answer.date)
-    return {"ticker": ticker, "title": (title or f"{company} {label}")[:200],
+    return {**claim, "ticker": ticker, "title": (title or f"{company} {label}")[:200],
             "url": answer.source_url, "snippet": snippet, "score": 1.0,
+            "source_text": f"{title} {snippet}",
             "verified": True,
             "date_on_page": bool(answer.date and date_grounded_in_text(answer.date, snippet))}

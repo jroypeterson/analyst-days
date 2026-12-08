@@ -365,6 +365,29 @@ def find_existing_by_event_key(service, event_row) -> Optional[str]:
     return found["id"]
 
 
+def rewrite_event_type(service, conn, old_row, new_row) -> None:
+    """Retype only an existing entry, looking up both keys for safe retries."""
+    found = [item for row in (old_row, new_row)
+             if (item := find_existing_event(service, row)) is not None
+             and item.get("status") != "cancelled"]
+    ids = {item["id"] for item in found}
+    if len(ids) > 1:
+        raise RuntimeError("Calendar has live entries under both retype keys; refusing")
+    if not found:
+        if old_row["calendar_event_id"]:
+            raise RuntimeError("stored Calendar entry not found under either retype key")
+        return  # retype never creates an entry, especially for a past event
+    from src.state.events_repo import ranked_sources
+    sources = ranked_sources(conn, new_row["id"])
+    src = sources[0] if sources else None
+    body = _build_event_body(new_row, src["source_url"] if src else None,
+                             src["source_excerpt"] if src else None)
+    event_id = found[0]["id"]
+    service.events().update(calendarId=_calendar_id(), eventId=event_id, body=body).execute()
+    conn.execute("UPDATE events SET calendar_event_id=? WHERE id=?", (event_id, new_row["id"]))
+    conn.commit()
+
+
 # ---------------------------------------------------------------------------
 # Sanity test
 # ---------------------------------------------------------------------------

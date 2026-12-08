@@ -1,0 +1,31 @@
+## Monday run 47966348331 (2026-12-08T01:53Z)
+ (Avantor, Inc.) ===
+ 0 hit(s)  Web: 1 hit(s)
+estor_day         start=2026-12-08  multi=False  imprecise=False  conf=0.85  grounded=True
+ntor's Q3 2026 earnings presentation explicitly announces Investor Day on December 8, 2026 at 9 AM ET, which matches today's date and is thus a current/upcom
+nly a generic web source -> held tentative (needs 8-K/IR corroboration)
+DB event_id=232 status=tentative (new)
+
+
+Edwards Lifesciences Corp) ===
+ 0 hit(s)  Web: 1 hit(s)
+estor_day         start=?           multi=False  imprecise=True  conf=0.45  grounded=False
+ards Lifesciences IR page references a 2026 Investor Conference but the snippet provides no date details to confirm it is future relative to 2026-12-08.
+DB event_id=119 status=superseded (merged)
+
+(FedEx Corp) ===
+tickers_scanned": 369,
+edgar_hits_total": 6,
+edgar_no_cik": 58,
+web_codex": 369,
+web_perplexity": 0,
+web_tavily": 0,
+web_unverified": 2,
+web_fallback_warning": "",
+fanout_slack": 0,
+fanout_gcal": 0,
+fanout_ticktick": 0,
+fanout_adopted": 0,
+fanout_retired_matches": [***,
+fanout_errors": 0,
+fanout_failures": [***

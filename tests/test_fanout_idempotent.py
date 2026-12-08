@@ -352,6 +352,7 @@ def test_ticktick_write_error_propagates_and_never_creates(tmp_path, world):
     conn = init_db(tmp_path / "e.db"); _event(conn)
     cli_mod._fan_out_confirmed(conn, _args())
     world.tt.fail_posts_with = 500
+    world.tt.tasks["t1"]["title"] = "[Investor Day] CI"  # requires format migration
     with pytest.raises(ticktick_out.TickTickError):
         ticktick_out.upsert_event_task(conn, _row(conn), "L1")
     assert len(world.tt.tasks) == 1
@@ -381,6 +382,7 @@ def test_stored_task_no_longer_open_is_left_alone_not_recreated(tmp_path, world)
 def test_stored_task_update_uses_the_listing_not_the_single_get(tmp_path, world):
     conn = init_db(tmp_path / "e.db"); _event(conn)
     cli_mod._fan_out_confirmed(conn, _args())
+    world.tt.tasks["t1"]["title"] = "[Investor Day] CI"  # requires format migration
     res = ticktick_out.upsert_event_task(conn, _row(conn), "L1")
     assert res.action == "updated"
     assert world.tt.single_gets == 0

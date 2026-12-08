@@ -36,6 +36,11 @@ on:
         required: false
         default: "superseded"
         type: string
+      retype:
+        description: 'RETYPE ONLY: "TICKER old_type YYYY-MM-DD new_type"; separate several with ";". Example: LLY investor_day 2026-12-07 rd_day. Mutually exclusive with retire.'
+        required: false
+        default: ""
+        type: string
       retire_reason:
         description: "Why, recorded on the retired row(s)"
         required: false
@@ -131,6 +136,7 @@ jobs:
         if: github.event.inputs.retire
         env:
           RETIRE: ${{ github.event.inputs.retire }}
+          RETYPE: ${{ github.event.inputs.retype }}
           RETIRE_AS: ${{ github.event.inputs.retire_as }}
           RETIRE_REASON: ${{ github.event.inputs.retire_reason }}
           DRY_RUN: ${{ github.event.inputs.dry_run }}
@@ -139,9 +145,23 @@ jobs:
           TICKTICK_ACCESS_TOKEN: ${{ secrets.TICKTICK_ACCESS_TOKEN }}
         run: python scripts/retire_events.py
 
+      - name: Retype event(s) only
+        id: retype_only
+        if: github.event.inputs.retype && !github.event.inputs.retire
+        env:
+          RETYPE: ${{ github.event.inputs.retype }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
+          GOOGLE_CALENDAR_ID: ${{ secrets.GOOGLE_CALENDAR_ID }}
+          GOOGLE_CREDENTIALS_PATH: credentials.json
+          TICKTICK_ACCESS_TOKEN: ${{ secrets.TICKTICK_ACCESS_TOKEN }}
+          COVERAGE_MANAGER_PATH: ${{ github.workspace }}/coverage-manager
+          SLACK_WEBHOOK_STATUS_REPORTS: ${{ secrets.SLACK_WEBHOOK_STATUS_REPORTS }}
+          GH_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: python scripts/retire_events.py
+
       - name: Run weekly (discover -> remind -> Monday digest)
         id: run_weekly
-        if: ${{ !github.event.inputs.retire }}
+        if: ${{ !github.event.inputs.retire && !github.event.inputs.retype }}
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
@@ -186,7 +206,7 @@ jobs:
       # top-level handler writes .health/crash.txt; we tail it here. Its ABSENCE
       # is itself the third diagnostic: we died before that handler existed.
       - name: Health heartbeat fallback
-        if: always() && github.event.inputs.dry_run != 'true' && !github.event.inputs.retire
+        if: always() && github.event.inputs.dry_run != 'true' && !github.event.inputs.retire && !github.event.inputs.retype
         env:
           SLACK_WEBHOOK_STATUS_REPORTS: ${{ secrets.SLACK_WEBHOOK_STATUS_REPORTS }}
           GH_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
@@ -234,7 +254,7 @@ jobs:
       # 'Note:' enrichment fetches it via raw.githubusercontent.com). Commit-
       # back so it's reachable from a public URL without GH artifact auth.
       - name: Export + commit upcoming_events.json
-        if: github.ref == 'refs/heads/master'
+        if: github.ref == 'refs/heads/master' && github.event.inputs.dry_run != 'true'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
@@ -242,7 +262,10 @@ jobs:
           python scripts/export_upcoming_events.py
           git config user.name "analyst-days-ci"
           git config user.email "analyst-days-ci@users.noreply.github.com"
-          git add exports/upcoming_events.json
+          # company_event_history.json: past investor days read from the companies' own
+          # calendars by discovery (the "last held" line). Committed, so it survives
+          # a lost DB artifact; the file always exists in the repo.
+          git add exports/upcoming_events.json exports/company_event_history.json
           if git diff --cached --quiet; then
             echo "no changes to upcoming_events.json"
             exit 0

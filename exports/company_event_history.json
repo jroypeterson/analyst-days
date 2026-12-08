@@ -1,0 +1,962 @@
+{
+ "schema_version": 1,
+ "source": "company investor-site events feeds",
+ "events": {
+  "A": [
+   {
+    "date": "2015-05-22",
+    "event_type": "investor_day",
+    "title": "Analyst & Investor Day 2015 Presentation",
+    "url": "https://investor.agilent.com/news-and-events/events/event-details/2015/Analyst--Investor-Day-2015-Presentation/default.aspx"
+   },
+   {
+    "date": "2016-05-25",
+    "event_type": "investor_day",
+    "title": "Analyst and Investor Day Presentation",
+    "url": "https://investor.agilent.com/news-and-events/events/event-details/2016/Analyst-and-Investor-Day-Presentation/default.aspx"
+   },
+   {
+    "date": "2018-06-06",
+    "event_type": "investor_day",
+    "title": "Analyst and Investor Day Presentation",
+    "url": "https://investor.agilent.com/news-and-events/events/event-details/2018/Agilent-Technologies-Inc-Analyst-and-Investor-Meeting/default.aspx"
+   },
+   {
+    "date": "2024-12-17",
+    "event_type": "investor_day",
+    "title": "2024 Agilent Technologies Analyst and Investor Day",
+    "url": "https://investor.agilent.com/news-and-events/events/event-details/2024/2024-Agilent-Technologies-Analyst-and-Investor-Day-2024-txGmVrgAp-/default.aspx"
+   }
+  ],
+  "AGL": [
+   {
+    "date": "2022-03-11",
+    "event_type": "investor_day",
+    "title": "agilon health 2022 Investor Day",
+    "url": "https://investors.agilonhealth.com/events-and-presentations/events/event-details/2022/Agilon-Health-2022-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2023-03-30",
+    "event_type": "investor_day",
+    "title": "agilon health 2023 Investor Day",
+    "url": "https://investors.agilonhealth.com/events-and-presentations/events/event-details/2023/agilon-health-2023-Investor-Day-2023-9bw-XVU7lj/default.aspx"
+   }
+  ],
+  "ALC": [
+   {
+    "date": "2018-11-27",
+    "event_type": "capital_markets_day",
+    "title": "Novartis AG Alcon Capital Markets Day - New York",
+    "url": "https://investor.alcon.com/news-and-events/events-and-presentations/event-details/2018/Novartis-AG-Alcon-Capital-Markets-Day-New-York/default.aspx"
+   },
+   {
+    "date": "2018-12-04",
+    "event_type": "capital_markets_day",
+    "title": "Novartis AG Alcon Capital Markets Day - London",
+    "url": "https://investor.alcon.com/news-and-events/events-and-presentations/event-details/2018/Novartis-AG-Alcon-Capital-Markets-Day---London/default.aspx"
+   },
+   {
+    "date": "2021-03-24",
+    "event_type": "capital_markets_day",
+    "title": "2021 Capital Markets Day",
+    "url": "https://investor.alcon.com/news-and-events/events-and-presentations/event-details/2021/2021-Capital-Markets-Day/default.aspx"
+   },
+   {
+    "date": "2023-03-30",
+    "event_type": "capital_markets_day",
+    "title": "2023 Capital Markets Day",
+    "url": "https://investor.alcon.com/news-and-events/events-and-presentations/event-details/2023/2023-Capital-Markets-Day/default.aspx"
+   },
+   {
+    "date": "2025-03-27",
+    "event_type": "capital_markets_day",
+    "title": "Alcon's 2025 Capital Markets Day",
+    "url": "https://investor.alcon.com/news-and-events/events-and-presentations/event-details/2025/Alcons-2025-Capital-Markets-Day-2025-6w85_Spqte/default.aspx"
+   }
+  ],
+  "AVTR": [
+   {
+    "date": "2023-12-08",
+    "event_type": "investor_day",
+    "title": "Avantor 2023 Investor Day",
+    "url": "https://ir.avantorsciences.com/investors/news-and-events/events/events/event-details/2023/Avantor-2023-Investor-Day/default.aspx"
+   }
+  ],
+  "BBIO": [
+   {
+    "date": "2020-09-20",
+    "event_type": "rd_day",
+    "title": "BridgeBio Pharma, Inc. R&D Day",
+    "url": "https://investor.bridgebio.com/events-and-presentations/event-details/2020/BridgeBio-Pharma-Inc-RD-Day/default.aspx"
+   },
+   {
+    "date": "2021-10-12",
+    "event_type": "rd_day",
+    "title": "BridgeBio Pharma, Inc. R&D Day",
+    "url": "https://investor.bridgebio.com/events-and-presentations/event-details/2021/BridgeBio-Pharma-Inc-RD-Day/default.aspx"
+   }
+  ],
+  "BE": [
+   {
+    "date": "2020-12-16",
+    "event_type": "analyst_day",
+    "title": "Bloom Energy Virtual Analyst Day",
+    "url": "https://investor.bloomenergy.com/events-and-presentations/events-calendar/event-details/2020/Bloom-Energy-Virtual-Analyst-Day-2020/default.aspx"
+   }
+  ],
+  "BFLY": [
+   {
+    "date": "2024-03-18",
+    "event_type": "investor_day",
+    "title": "Butterfly Network, Inc. Investor Day",
+    "url": "https://ir.butterflynetwork.com/events-and-presentations/events/event-details/2024/Butterfly-Network-Inc-Investor-Day/default.aspx"
+   }
+  ],
+  "BIO": [
+   {
+    "date": "2022-02-25",
+    "event_type": "investor_day",
+    "title": "Bio-Rad Investor Day 2022",
+    "url": "https://investors.bio-rad.com/events-and-presentations/events/event-details/2022/Bio-Rad-Investor-Day-2022/default.aspx"
+   }
+  ],
+  "BMY": [
+   {
+    "date": "2023-09-14",
+    "event_type": "rd_day",
+    "title": "Bristol Myers Squibb 2023 R&D Day",
+    "url": "https://investor.bms.com/iframes/events-and-presentations/event-details/2023/BMS-2023-RD-Day/default.aspx"
+   }
+  ],
+  "BRKR": [
+   {
+    "date": "2019-06-20",
+    "event_type": "investor_day",
+    "title": "Bruker Investor Day",
+    "url": "https://ir.bruker.com/events-and-presentations/event-details/2019/Bruker-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2021-06-17",
+    "event_type": "investor_day",
+    "title": "Bruker 2021 Virtual Investor Day",
+    "url": "https://ir.bruker.com/events-and-presentations/event-details/2021/Bruker-2021-Virtual-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2023-06-15",
+    "event_type": "investor_day",
+    "title": "Bruker Investor Day 2023",
+    "url": "https://ir.bruker.com/events-and-presentations/event-details/2023/Bruker-Investor-Day-2023-2023-afuOYFPc2y/default.aspx"
+   }
+  ],
+  "CAH": [
+   {
+    "date": "2015-11-19",
+    "event_type": "investor_day",
+    "title": "Cardinal Health 2015 Investor & Analyst Day",
+    "url": "https://ir.cardinalhealth.com/events-presentations/events/event-details/2015/Cardinal-Health-2015-Investor--Analyst-Day/default.aspx"
+   },
+   {
+    "date": "2023-06-08",
+    "event_type": "investor_day",
+    "title": "2023 Cardinal Health Investor Day",
+    "url": "https://ir.cardinalhealth.com/events-presentations/events/event-details/2023/2023-Cardinal-Health-Investor-Day-2023-9qwfubZkSy/default.aspx"
+   },
+   {
+    "date": "2025-06-12",
+    "event_type": "investor_day",
+    "title": "2025 Cardinal Health Investor Day",
+    "url": "https://ir.cardinalhealth.com/events-presentations/events/event-details/2025/2025-Cardinal-Health-Investor-Day/default.aspx"
+   }
+  ],
+  "CAT": [
+   {
+    "date": "2017-09-12",
+    "event_type": "investor_day",
+    "title": "Caterpillar Investor Day*",
+    "url": "https://investors.caterpillar.com/events-presentations/event-details/2017/Caterpillar-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2022-05-17",
+    "event_type": "investor_day",
+    "title": "Caterpillar's 2022 Investor Day",
+    "url": "https://investors.caterpillar.com/events-presentations/event-details/2022/Caterpillars-2022-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2025-11-04",
+    "event_type": "investor_day",
+    "title": "Caterpillar Investor Day 2025",
+    "url": "https://investors.caterpillar.com/events-presentations/event-details/2025/Caterpillar-Investor-Day-2025/default.aspx"
+   }
+  ],
+  "CHWY": [
+   {
+    "date": "2023-12-14",
+    "event_type": "investor_day",
+    "title": "Chewy Investor Day",
+    "url": "https://investor.chewy.com/news-and-events/events-and-presentations/event-details/2023/Chewy-Investor-Day/default.aspx"
+   }
+  ],
+  "CI": [
+   {
+    "date": "2019-05-31",
+    "event_type": "investor_day",
+    "title": "Cigna Investor Day 2019",
+    "url": "https://investors.thecignagroup.com/events-and-presentations/events/event-details/2019/Cigna-Investor-Day-2019/default.aspx"
+   },
+   {
+    "date": "2021-03-08",
+    "event_type": "investor_day",
+    "title": "Cigna Virtual Investor Day",
+    "url": "https://investors.thecignagroup.com/events-and-presentations/events/event-details/2021/Cigna-Virtual-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2024-03-07",
+    "event_type": "investor_day",
+    "title": "The Cigna Group Investor Day",
+    "url": "https://investors.thecignagroup.com/events-and-presentations/events/event-details/2024/The-Cigna-Group-Investor-Day-2024-BnWvl2f7K7/default.aspx"
+   },
+   {
+    "date": "2026-09-30",
+    "event_type": "investor_day",
+    "title": "The Cigna Group Investor Day",
+    "url": "https://investors.thecignagroup.com/events-and-presentations/events/event-details/2026/The-Cigna-Group-Investor-Day-2026-nySVBBziOL/default.aspx"
+   }
+  ],
+  "COR": [
+   {
+    "date": "2007-12-11",
+    "event_type": "investor_day",
+    "title": "AmeriSourceBergen Investor Day",
+    "url": "https://investor.cencora.com/presentations-and-events/event-details/2007/AmeriSourceBergen-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2008-12-11",
+    "event_type": "investor_day",
+    "title": "AmeriSourceBergen 2008 Investor Day",
+    "url": "https://investor.cencora.com/presentations-and-events/event-details/2008/AmeriSourceBergen-2008-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2009-12-15",
+    "event_type": "investor_day",
+    "title": "AmeriSourceBergen 2009 Investor Day",
+    "url": "https://investor.cencora.com/presentations-and-events/event-details/2009/AmeriSourceBergen-2009-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2010-12-16",
+    "event_type": "investor_day",
+    "title": "AmeriSourceBergen 2010 Investor Day",
+    "url": "https://investor.cencora.com/presentations-and-events/event-details/2010/AmeriSourceBergen-2010-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2011-12-14",
+    "event_type": "investor_day",
+    "title": "AmerisourceBergen Corp Investor Day",
+    "url": "https://investor.cencora.com/presentations-and-events/event-details/2011/AmerisourceBergen-Corp-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2012-12-12",
+    "event_type": "investor_day",
+    "title": "AmerisourceBergen Investor Day",
+    "url": "https://investor.cencora.com/presentations-and-events/event-details/2012/AmerisourceBergen-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2013-12-12",
+    "event_type": "investor_day",
+    "title": "AmerisourceBergen Investor Day",
+    "url": "https://investor.cencora.com/presentations-and-events/event-details/2013/AmerisourceBergen-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2022-06-01",
+    "event_type": "investor_day",
+    "title": "AmerisourceBergen Investor Day",
+    "url": "https://investor.cencora.com/presentations-and-events/event-details/2022/AmerisourceBergen-Investor-Day/default.aspx"
+   }
+  ],
+  "CP": [
+   {
+    "date": "2018-10-03",
+    "event_type": "investor_day",
+    "title": "CP 2018 Investor Day",
+    "url": "https://investor.cpkcr.com/events/event-details/2018/2018-INVESTOR-DAY/default.aspx"
+   },
+   {
+    "date": "2023-06-28",
+    "event_type": "investor_day",
+    "title": "CPKC’s 2023 Investor Day",
+    "url": "https://investor.cpkcr.com/feed/Event.svc/GetEventList?LanguageId=1&eventSelection=3&eventDateFilter=3&includeTags=true&pageSize=-1&pageNumber=0&includePresentations=false&includePressReleases=false&sortOperator=1#1387"
+   }
+  ],
+  "CROX": [
+   {
+    "date": "2021-09-14",
+    "event_type": "investor_day",
+    "title": "Crocs 2021 Investor Day",
+    "url": "https://investors.crocs.com/news-and-events/event-details/2021/Crocs-2021-Investor-Day/default.aspx"
+   }
+  ],
+  "CVS": [
+   {
+    "date": "2016-12-15",
+    "event_type": "analyst_day",
+    "title": "Analyst Day 2016",
+    "url": "https://investors.cvshealth.com/events-and-presentations/event-details/2016/Analyst-Day-2016/default.aspx"
+   },
+   {
+    "date": "2019-06-04",
+    "event_type": "investor_day",
+    "title": "Investor Day 2019",
+    "url": "https://investors.cvshealth.com/events-and-presentations/event-details/2019/Analyst-Day-2019/default.aspx"
+   },
+   {
+    "date": "2021-12-09",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://investors.cvshealth.com/events-and-presentations/event-details/2021/Investor-Day-2021/default.aspx"
+   },
+   {
+    "date": "2023-12-05",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://investors.cvshealth.com/events-and-presentations/event-details/2023/Investor-Day-2023-2023-wvAXRN6Wk8/default.aspx"
+   },
+   {
+    "date": "2025-12-09",
+    "event_type": "investor_day",
+    "title": "2025 Investor Day",
+    "url": "https://investors.cvshealth.com/CVS-health-investor-day-2025"
+   }
+  ],
+  "DGX": [
+   {
+    "date": "2018-11-29",
+    "event_type": "investor_day",
+    "title": "Quest Diagnostics 2018 Investor Day",
+    "url": "https://ir.questdiagnostics.com/events-and-presentations/event-details/2018/Quest-Diagnostics-2018-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2021-03-11",
+    "event_type": "investor_day",
+    "title": "Quest Diagnostics Virtual Investor Day",
+    "url": "https://ir.questdiagnostics.com/events-and-presentations/event-details/2021/Quest-Diagnostics-Virtual-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2023-03-16",
+    "event_type": "investor_day",
+    "title": "Quest Diagnostics 2023 Investor Day",
+    "url": "https://ir.questdiagnostics.com/events-and-presentations/event-details/2023/Quest-Diagnostics-2023-Investor-Day-2023-RB9Xjn1Run/default.aspx"
+   },
+   {
+    "date": "2025-03-19",
+    "event_type": "investor_day",
+    "title": "Quest Diagnostics to Host Investor Day on March 19, 2025",
+    "url": "https://ir.questdiagnostics.com/events-and-presentations/event-details/2025/Quest-Diagnostics-to-Host-Investor-Day-on-March-19-2025-2025-AwMzpojweF/default.aspx"
+   }
+  ],
+  "DOCS": [
+   {
+    "date": "2023-06-06",
+    "event_type": "investor_day",
+    "title": "Doximity, Inc. Inaugural Investor Day",
+    "url": "https://investors.doximity.com/news/events/event-details/2023/Doximity-Inaugural-Investor-Day/default.aspx"
+   }
+  ],
+  "DXCM": [
+   {
+    "date": "2023-06-23",
+    "event_type": "investor_day",
+    "title": "2023 Dexcom Investor Day",
+    "url": "https://investors.dexcom.com/events-and-presentations/events/event-details/2023/2023-Dexcom-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2026-05-14",
+    "event_type": "investor_day",
+    "title": "2026 Dexcom Investor Day",
+    "url": "https://investors.dexcom.com/events-and-presentations/events/event-details/2026/2026-Dexcom-Investor-Day-2026-V4oIsePr6o/default.aspx"
+   }
+  ],
+  "EHC": [
+   {
+    "date": "2015-06-10",
+    "event_type": "investor_day",
+    "title": "HealthSouth 2015 Investor Day",
+    "url": "https://investor.encompasshealth.com/events-and-presentations/events/event-details/2015/HealthSouth-2015-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2020-03-04",
+    "event_type": "investor_day",
+    "title": "Encompass Health 2020 Investor Day",
+    "url": "https://investor.encompasshealth.com/events-and-presentations/events/event-details/2020/Encompass-Health-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2023-09-27",
+    "event_type": "investor_day",
+    "title": "Investor Day",
+    "url": "https://investor.encompasshealth.com/events-and-presentations/events/event-details/2023/Investor-Day/default.aspx"
+   }
+  ],
+  "ELV": [
+   {
+    "date": "2021-03-03",
+    "event_type": "investor_day",
+    "title": "Anthem 2021 Investor Day",
+    "url": "https://ir.elevancehealth.com/events-and-presentations/event-details/2021/Anthem-2021-Investor-Day/default.aspx"
+   }
+  ],
+  "ESTA": [
+   {
+    "date": "2025-06-12",
+    "event_type": "investor_day",
+    "title": "2025 Investor Day",
+    "url": "https://investors.establishmentlabs.com/events-and-presentations/event-details/2025/2025-Investor-Day/default.aspx"
+   }
+  ],
+  "FDX": [
+   {
+    "date": "2026-02-12",
+    "event_type": "investor_day",
+    "title": "FedEx Corporation Investor Day",
+    "url": "https://investor.fedex.com/news-and-events/upcoming-events/upcoming-events-details/2026/FedEx-Corp-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2026-04-08",
+    "event_type": "investor_day",
+    "title": "FedEx Freight Investor Day",
+    "url": "https://investor.fedex.com/feed/Event.svc/GetEventList?LanguageId=1&eventSelection=3&eventDateFilter=3&includeTags=true&pageSize=-1&pageNumber=0&includePresentations=false&includePressReleases=false&sortOperator=1#1407"
+   }
+  ],
+  "FIVE": [
+   {
+    "date": "2022-03-30",
+    "event_type": "analyst_day",
+    "title": "Five Below Analyst Day 2022",
+    "url": "https://investor.fivebelow.com/events/event-details/2022/Five-Below-Analyst-Day/default.aspx"
+   }
+  ],
+  "GH": [
+   {
+    "date": "2023-09-07",
+    "event_type": "investor_day",
+    "title": "Guardant Health 2023 Investor Day",
+    "url": "https://investors.guardanthealth.com/events-and-presentations/event-details/2023/Guardant-Health-Investor-Day-2023/default.aspx"
+   },
+   {
+    "date": "2025-09-24",
+    "event_type": "investor_day",
+    "title": "Guardant Health 2025 Investor Day",
+    "url": "https://investors.guardanthealth.com/events-and-presentations/event-details/2025/Guardant-Health-2025-Investor-Day/default.aspx"
+   }
+  ],
+  "GKOS": [
+   {
+    "date": "2017-09-14",
+    "event_type": "investor_day",
+    "title": "GLAUKOS CORPORATION 2017 INVESTOR DAY",
+    "url": "https://investors.glaukos.com/events-and-presentations/Events/event-details/2017/GLAUKOS-CORPORATION-2017-INVESTOR-DAY/default.aspx"
+   }
+  ],
+  "HCA": [
+   {
+    "date": "2023-11-09",
+    "event_type": "investor_day",
+    "title": "Investor Day",
+    "url": "http://investor.hcahealthcare.com/investor-day"
+   }
+  ],
+  "HNGE": [
+   {
+    "date": "2026-06-10",
+    "event_type": "investor_day",
+    "title": "Movement Investor Day 2026",
+    "url": "https://ir.hingehealth.com/events-presentations/event-details/2026/Movement-2026-2026-mXNn4TD9ni/default.aspx"
+   }
+  ],
+  "IQV": [
+   {
+    "date": "2014-09-05",
+    "event_type": "analyst_day",
+    "title": "Quintiles’ Analyst Day",
+    "url": "https://ir.iqvia.com/events-and-presentations/events/event-details/2014/Quintiles-Analyst-Day/default.aspx"
+   },
+   {
+    "date": "2024-12-10",
+    "event_type": "investor_day",
+    "title": "IQVIA Investor Day 2024",
+    "url": "https://ir.iqvia.com/events-and-presentations/events/event-details/2024/IQVIA-Investor-Day-2024/default.aspx"
+   },
+   {
+    "date": "2026-12-01",
+    "event_type": "investor_day",
+    "title": "IQVIA Investor Day 2026",
+    "url": "https://ir.iqvia.com/events-and-presentations/events/event-details/2026/IQVIA-Investor-Day-2026/default.aspx"
+   }
+  ],
+  "IRTC": [
+   {
+    "date": "2022-09-21",
+    "event_type": "investor_day",
+    "title": "iRhythm Technologies 2022 Investor Day",
+    "url": "https://investors.irhythmtech.com/events-and-presentations/events/event-details/2022/-iRhythm-Technologies-2022-Investor-Day/default.aspx"
+   }
+  ],
+  "ITGR": [
+   {
+    "date": "2013-03-18",
+    "event_type": "investor_day",
+    "title": "2013 Investor Day Presentation",
+    "url": "https://investor.integer.net/event-details/2013/2013-Investor-Day-Presentation/default.aspx"
+   }
+  ],
+  "MCK": [
+   {
+    "date": "2021-12-08",
+    "event_type": "investor_day",
+    "title": "McKesson 2021 Investor Day",
+    "url": "https://investor.mckesson.com/events-and-presentations/event-details/2021/McKesson-2021-Investor-Day-/default.aspx"
+   },
+   {
+    "date": "2025-09-23",
+    "event_type": "investor_day",
+    "title": "McKesson 2025 Investor Day",
+    "url": "https://investor.mckesson.com/events-and-presentations/event-details/2025/McKesson-2021-Investor-Day/default.aspx"
+   }
+  ],
+  "MCO": [
+   {
+    "date": "2018-02-28",
+    "event_type": "investor_day",
+    "title": "Moody’s Corporation to Webcast 2018 Investor Day",
+    "url": "https://ir.moodys.com/events-and-presentations/event-details/2018/Moodys-Corporation-to-Webcast-2018-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2022-03-10",
+    "event_type": "investor_day",
+    "title": "Moody's Investor Day 2022",
+    "url": "https://ir.moodys.com/feed/Event.svc/GetEventList?LanguageId=1&eventSelection=3&eventDateFilter=3&includeTags=true&pageSize=-1&pageNumber=0&includePresentations=false&includePressReleases=false&sortOperator=1#1122"
+   }
+  ],
+  "NVDA": [
+   {
+    "date": "2018-03-27",
+    "event_type": "investor_day",
+    "title": "NVIDIA 2018 Annual Investor Day",
+    "url": "https://investor.nvidia.com/events-and-presentations/events-and-presentations/event-details/2018/NVIDIA-2018-Annual-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2019-03-19",
+    "event_type": "investor_day",
+    "title": "NVIDIA Annual Investor Day",
+    "url": "https://investor.nvidia.com/events-and-presentations/events-and-presentations/event-details/2019/NVIDIA-Annual-Investor-Day-2019/default.aspx"
+   },
+   {
+    "date": "2021-04-12",
+    "event_type": "investor_day",
+    "title": "NVIDIA Annual Investor Day",
+    "url": "https://investor.nvidia.com/events-and-presentations/events-and-presentations/event-details/2021/NVIDIA-Annual-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2022-03-22",
+    "event_type": "investor_day",
+    "title": "NVIDIA Investor Day 2022",
+    "url": "https://investor.nvidia.com/events-and-presentations/events-and-presentations/event-details/2022/NVIDIA-Annual-Investor-Day/default.aspx"
+   }
+  ],
+  "OMCL": [
+   {
+    "date": "2022-09-20",
+    "event_type": "investor_day",
+    "title": "Omnicell Investor Day",
+    "url": "https://ir.omnicell.com/events-and-presentations/event-details/2022/Omnicell-Investor-Day/default.aspx"
+   }
+  ],
+  "PFE": [
+   {
+    "date": "2008-03-05",
+    "event_type": "analyst_day",
+    "title": "PFIZER ANALYST DAY 2008",
+    "url": "https://investors.pfizer.com/Investors/news-events/event-details/2008/PFIZER-ANALYST-DAY-2008/default.aspx"
+   },
+   {
+    "date": "2020-09-14",
+    "event_type": "investor_day",
+    "title": "PFIZER INVESTOR DAY 2020 - DAY 1",
+    "url": "https://investors.pfizer.com/Investors/news-events/event-details/2020/PFIZER-INVESTOR-DAY-2020---DAY-1/default.aspx"
+   },
+   {
+    "date": "2020-09-15",
+    "event_type": "investor_day",
+    "title": "PFIZER INVESTOR DAY 2020 - DAY 2",
+    "url": "https://investors.pfizer.com/Investors/news-events/event-details/2020/PFIZER-INVESTOR-DAY-2020---DAY-2/default.aspx"
+   }
+  ],
+  "PODD": [
+   {
+    "date": "2025-11-20",
+    "event_type": "investor_day",
+    "title": "Insulet Investor Day 2025",
+    "url": "https://investor.insulet.com/events-and-presentations/events/event-details/2025/Insulet-Investor-Day-2025-2025-B6zdktQTQa/default.aspx"
+   }
+  ],
+  "QDEL": [
+   {
+    "date": "2013-03-07",
+    "event_type": "investor_day",
+    "title": "Quidel to Present at 2013 Quidel Analyst and Investor Day",
+    "url": "https://ir.quidelortho.com/events-and-presentations/recent-events-calendar/event-details/2013/Quidel-to-Present-at-2013-Quidel-Analyst-and-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2018-04-03",
+    "event_type": "investor_day",
+    "title": "2018 Quidel Analyst and Investor Day",
+    "url": "https://ir.quidelortho.com/events-and-presentations/recent-events-calendar/event-details/2018/2018-Quidel-Analyst-and-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2020-11-12",
+    "event_type": "investor_day",
+    "title": "Quidel's Virtual Investor Day",
+    "url": "https://ir.quidelortho.com/events-and-presentations/recent-events-calendar/event-details/2020/Quidels-Virtual-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2022-12-13",
+    "event_type": "investor_day",
+    "title": "QuidelOrtho 2022 Investor Day",
+    "url": "https://ir.quidelortho.com/events-and-presentations/recent-events-calendar/event-details/2022/QuidelOrtho-2022-Investor-Day/default.aspx"
+   }
+  ],
+  "RGEN": [
+   {
+    "date": "2022-09-20",
+    "event_type": "investor_day",
+    "title": "Repligen Investor Day 2022",
+    "url": "https://investors.repligen.com/events-and-presentations/events/event-details/2022/Repligen-Investor-Day-2022/default.aspx"
+   }
+  ],
+  "RPD": [
+   {
+    "date": "2021-03-10",
+    "event_type": "investor_day",
+    "title": "Investor Day March 2021",
+    "url": "https://investors.rapid7.com/events-and-presentations/events/event-details/2021/-Investor-Day-March-2021-/default.aspx"
+   }
+  ],
+  "RVTY": [
+   {
+    "date": "2021-06-24",
+    "event_type": "investor_day",
+    "title": "Investor and Analyst Day",
+    "url": "https://ir.revvity.com/events-and-presentations/events/event-details/2021/Investor-and-Analyst-Day/default.aspx"
+   },
+   {
+    "date": "2024-11-21",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://ir.revvity.com/feed/Event.svc/GetEventList?LanguageId=1&eventSelection=3&eventDateFilter=3&includeTags=true&pageSize=-1&pageNumber=0&includePresentations=false&includePressReleases=false&sortOperator=1#948"
+   },
+   {
+    "date": "2026-11-13",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://ir.revvity.com/events-and-presentations/events/event-details/2026/Investor-Day-2026/default.aspx"
+   }
+  ],
+  "SPGI": [
+   {
+    "date": "2014-03-18",
+    "event_type": "investor_day",
+    "title": "McGraw Hill Financial Investor Day 2014",
+    "url": "https://investor.spglobal.com/investor-presentations/event-details/2014/McGraw-Hill-Financial-Investor-Day-2014/default.aspx"
+   },
+   {
+    "date": "2018-05-24",
+    "event_type": "investor_day",
+    "title": "Investor Presentation | S&P Global Investor Day (video webcast)",
+    "url": "https://investor.spglobal.com/investor-presentations/event-details/2018/Investor-Presentation--SP-Global-Investor-Day-video-webcast/default.aspx"
+   },
+   {
+    "date": "2022-12-01",
+    "event_type": "investor_day",
+    "title": "Investor Presentation | S&P Global Investor Day 2022 (webcast)",
+    "url": "https://investorday2022.spglobal.com"
+   },
+   {
+    "date": "2025-11-13",
+    "event_type": "investor_day",
+    "title": "Investor Presentation | S&P Global Investor Day 2025",
+    "url": "https://investor.spglobal.com/investor-presentations/event-details/2025/Investor-Presentation--SP-Global-Investor-Day-2025/default.aspx"
+   },
+   {
+    "date": "2026-05-12",
+    "event_type": "investor_day",
+    "title": "Investor Presentation | Mobility Global Investor Day 2026",
+    "url": "https://investor.spglobal.com/investor-presentations/event-details/2026/Investor-Presentation--Mobility-Global-Investor-Day-2026/default.aspx"
+   }
+  ],
+  "SPOT": [
+   {
+    "date": "2018-03-15",
+    "event_type": "investor_day",
+    "title": "Investor Day Presentation - March 2018",
+    "url": "https://investors.spotify.com/events/investor-day-march-2018/default.aspx"
+   },
+   {
+    "date": "2022-06-08",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://investors.spotify.com/feed/Event.svc/GetEventList?LanguageId=1&eventSelection=3&eventDateFilter=3&includeTags=true&pageSize=-1&pageNumber=0&includePresentations=false&includePressReleases=false&sortOperator=1#876"
+   },
+   {
+    "date": "2026-05-21",
+    "event_type": "investor_day",
+    "title": "Spotify Investor Day 2026",
+    "url": "https://investors.spotify.com/feed/Event.svc/GetEventList?LanguageId=1&eventSelection=3&eventDateFilter=3&includeTags=true&pageSize=-1&pageNumber=0&includePresentations=false&includePressReleases=false&sortOperator=1#1026"
+   }
+  ],
+  "SYK": [
+   {
+    "date": "2023-11-08",
+    "event_type": "investor_day",
+    "title": "Stryker’s 2023 Investor Day",
+    "url": "https://investors.stryker.com/events-and-presentations/event-details/2023/Strykers-2023-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2025-11-13",
+    "event_type": "investor_day",
+    "title": "Stryker's 2025 Investor Day",
+    "url": "https://investors.stryker.com/events-and-presentations/event-details/2025/Stryker-to-host-investor-day-2025-fRiAAOwxVX/default.aspx"
+   }
+  ],
+  "TDOC": [
+   {
+    "date": "2017-11-20",
+    "event_type": "investor_day",
+    "title": "Teladoc Investor Day",
+    "url": "https://ir.teladochealth.com/news-and-events/events-and-presentations/event-details/2017/Teladoc-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2018-09-27",
+    "event_type": "investor_day",
+    "title": "Teladoc Health Investor Day",
+    "url": "https://ir.teladochealth.com/news-and-events/events-and-presentations/event-details/2018/Teladoc-Investor-Day-2018/default.aspx"
+   },
+   {
+    "date": "2020-03-05",
+    "event_type": "investor_day",
+    "title": "Teladoc Health 2020 Investor Day",
+    "url": "https://ir.teladochealth.com/news-and-events/events-and-presentations/event-details/2020/Teladoc-Health-2020-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2021-11-18",
+    "event_type": "investor_day",
+    "title": "Teladoc, Inc. Investor Day",
+    "url": "https://ir.teladochealth.com/news-and-events/events-and-presentations/event-details/2021/Teladoc-Inc-Investor-Day/default.aspx"
+   }
+  ],
+  "TEM": [
+   {
+    "date": "2026-05-29",
+    "event_type": "investor_day",
+    "title": "Tempus AI Investor Day",
+    "url": "https://investors.tempus.com/events/event-details/2026/Tempus-AI-Investor-Day/default.aspx"
+   }
+  ],
+  "TEVA": [
+   {
+    "date": "2007-10-15",
+    "event_type": "investor_day",
+    "title": "Investor Day at Teva",
+    "url": "https://ir.tevapharm.com/Events-and-Presentations/events-and-presentations/event-details/2007/Investor-Day-at-Teva/default.aspx"
+   },
+   {
+    "date": "2023-05-18",
+    "event_type": "investor_day",
+    "title": "Teva Pharmaceutical Industries 2023 Investor Day",
+    "url": "https://ir.tevapharm.com/Events-and-Presentations/events-and-presentations/event-details/2023/Teva-Pharmaceutical-Industries-2023-Investor-Day--2023-QP7tTiob5U/default.aspx"
+   },
+   {
+    "date": "2026-11-11",
+    "event_type": "rd_day",
+    "title": "Teva R&D Day",
+    "url": "https://ir.tevapharm.com/Events-and-Presentations/events-and-presentations/event-details/2026/Teva-RD-Day-2026-0yPsibso7K/default.aspx"
+   }
+  ],
+  "TFX": [
+   {
+    "date": "2018-05-11",
+    "event_type": "analyst_day",
+    "title": "Teleflex Analyst Day",
+    "url": "https://investors.teleflex.com/events-and-presentations/event-details/2018/Teleflex-Analyst-Day/default.aspx"
+   }
+  ],
+  "TMO": [
+   {
+    "date": "2026-05-20",
+    "event_type": "investor_day",
+    "title": "Thermo Fisher Scientific Inc. 2026 Investor Day",
+    "url": "https://ir.thermofisher.com/investors/news-events/events/event-details/2026/Title-Thermo-Fisher-Scientific-Inc-2026-Investor-Day/default.aspx"
+   }
+  ],
+  "TRUP": [
+   {
+    "date": "2024-09-18",
+    "event_type": "investor_day",
+    "title": "2024 Annual Investor Day",
+    "url": "https://investors.trupanion.com/news/events/event-details/2024/Annual-Investor-Day-2024-M2k9rX1qIf/default.aspx"
+   },
+   {
+    "date": "2025-09-17",
+    "event_type": "investor_day",
+    "title": "Trupanion 2025 Investor Day",
+    "url": "https://investors.trupanion.com/news/events/event-details/2025/Save-the-Date-and-Registration-2025-Annual-Investor-Day-2025-FVjKyxz_Ws/default.aspx"
+   }
+  ],
+  "TXG": [
+   {
+    "date": "2022-12-08",
+    "event_type": "investor_day",
+    "title": "10x Genomics Investor Day 2022",
+    "url": "https://investors.10xgenomics.com/events-and-presentations/events/event-details/2022/10x-Genomics-Investor-Day-2022/default.aspx"
+   }
+  ],
+  "UBER": [
+   {
+    "date": "2022-02-10",
+    "event_type": "investor_day",
+    "title": "Investor Day",
+    "url": "https://investor.uber.com/news-events/events-and-presentations/event-details/2022/Investor-Day/default.aspx"
+   }
+  ],
+  "V": [
+   {
+    "date": "2010-03-11",
+    "event_type": "investor_day",
+    "title": "Visa Investor Day Afternoon Session",
+    "url": "https://investor.visa.com/events-calendar/Event-Details/2010/Visa-Investor-Day-Afternoon-Session/default.aspx"
+   },
+   {
+    "date": "2017-06-22",
+    "event_type": "investor_day",
+    "title": "Visa Inc. 2017 Investor Day",
+    "url": "https://investor.visa.com/events-calendar/Event-Details/2017/Visa-Inc-2017-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2020-02-11",
+    "event_type": "investor_day",
+    "title": "Visa Inc. 2020 Investor Day",
+    "url": "https://investor.visa.com/events-calendar/Event-Details/2020/Visa-Inc-2020-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2025-02-20",
+    "event_type": "investor_day",
+    "title": "Visa Investor Day 2025",
+    "url": "https://investor.visa.com/events-calendar/Event-Details/2025/Visa-Investor-Day-2025/default.aspx"
+   }
+  ],
+  "VEEV": [
+   {
+    "date": "2015-09-30",
+    "event_type": "analyst_day",
+    "title": "Veeva Systems 2015 Analyst Day",
+    "url": "https://ir.veeva.com/events/event-details/2015/Veeva-Systems-2015-Analyst-Day/default.aspx"
+   },
+   {
+    "date": "2016-09-29",
+    "event_type": "analyst_day",
+    "title": "Veeva Systems 2016 Analyst Day",
+    "url": "https://ir.veeva.com/events/event-details/2016/Veeva-Systems-2016-Analyst-Day/default.aspx"
+   },
+   {
+    "date": "2017-10-11",
+    "event_type": "investor_day",
+    "title": "Veeva Systems Analyst & Investor Day",
+    "url": "https://ir.veeva.com/events/event-details/2017/Veeva-Systems-Analyst-Investor-Day-2017/default.aspx"
+   },
+   {
+    "date": "2018-10-04",
+    "event_type": "investor_day",
+    "title": "Veeva Systems Analyst & Investor Day",
+    "url": "https://ir.veeva.com/events/event-details/2018/Veeva-Systems-Analyst--Investor-Day/default.aspx"
+   },
+   {
+    "date": "2019-10-02",
+    "event_type": "investor_day",
+    "title": "Financial Analyst and Investor Day",
+    "url": "https://ir.veeva.com/events/event-details/2019/Financial-Analyst-and-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2020-10-29",
+    "event_type": "investor_day",
+    "title": "Veeva Analyst & Investor Day",
+    "url": "https://ir.veeva.com/events/event-details/2020/Veeva-Analyst--Investor-Day/default.aspx"
+   },
+   {
+    "date": "2021-10-28",
+    "event_type": "investor_day",
+    "title": "Veeva Systems 2021 Investor Day",
+    "url": "https://ir.veeva.com/events/event-details/2021/Veeva-2021-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2022-11-03",
+    "event_type": "investor_day",
+    "title": "Veeva Systems' 2022 Investor Day",
+    "url": "https://ir.veeva.com/events/event-details/2022/Veeva-Systems-2022-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2023-11-09",
+    "event_type": "investor_day",
+    "title": "Veeva Systems' 2023 Investor Day",
+    "url": "https://ir.veeva.com/events/event-details/2023/Veeva-Systems-2023-Investor-Day-2023-4wxdeh-EVz/default.aspx"
+   },
+   {
+    "date": "2024-11-07",
+    "event_type": "investor_day",
+    "title": "Veeva Systems' 2024 Investor Day",
+    "url": "https://ir.veeva.com/events/event-details/2024/Veeva-Systems-2024-Investor-Day-2024-a29kyCPuOP/default.aspx"
+   },
+   {
+    "date": "2025-10-16",
+    "event_type": "investor_day",
+    "title": "Veeva Systems’ 2025 Investor Day",
+    "url": "https://ir.veeva.com/events/event-details/2025/Veeva-Systems-2025-Investor-Day-2025-wlOy2kVu4p/default.aspx"
+   },
+   {
+    "date": "2026-11-05",
+    "event_type": "investor_day",
+    "title": "Veeva Systems’ 2026 Investor Day",
+    "url": "https://ir.veeva.com/events/event-details/2026/Veeva-Systems-2026-Investor-Day-2026-ozGeDJO3l7/default.aspx"
+   }
+  ],
+  "WAT": [
+   {
+    "date": "2017-03-03",
+    "event_type": "investor_day",
+    "title": "2017 Investor Day Presentation",
+    "url": "https://ir.waters.com/News--Events/events-and-presentations/events/event-details/2017/2017-Investor-Day-Presentation/default.aspx"
+   },
+   {
+    "date": "2022-05-19",
+    "event_type": "investor_day",
+    "title": "Waters Corporation 2022 Investor Day",
+    "url": "https://ir.waters.com/News--Events/events-and-presentations/events/event-details/2022/Waters-Corporation-2022-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2025-03-05",
+    "event_type": "investor_day",
+    "title": "Waters Corporation 2025 Investor Day",
+    "url": "https://ir.waters.com/News--Events/events-and-presentations/events/event-details/2025/Waters-Corporation-2025-Investor-Day-2025-ZdLBAegrte/default.aspx"
+   }
+  ],
+  "ZTS": [
+   {
+    "date": "2014-11-18",
+    "event_type": "investor_day",
+    "title": "Zoetis Investor Day 2014",
+    "url": "https://investor.zoetis.com/events-and-presentations/event-details/2014/Zoetis-Investor-Day-2014/default.aspx"
+   },
+   {
+    "date": "2023-05-25",
+    "event_type": "investor_day",
+    "title": "Zoetis 2023 Investor Day",
+    "url": "https://investor.zoetis.com/events-and-presentations/event-details/2023/Zoetis-2023-Investor-Day--2023-7G385sKIAl/default.aspx"
+   }
+  ]
+ }
+}

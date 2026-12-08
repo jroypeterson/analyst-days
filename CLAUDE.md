@@ -8,6 +8,106 @@ Tracks upcoming Investor Days, Analyst Days, R&D Days, Capital Markets Days, and
 - **Google Calendar** = published event state. Dedicated "Other Investing" calendar in `floridabusinessman@gmail.com` (split off the legacy shared earnings calendar 2026-05-28; titles prefixed with event type). Auth via the shared earnings-agent service account.
 - **SQLite (`data/events.db`)** = workflow state + historical memory + source provenance.
 
+## Missed-announcement recovery and TickTick format (2026-12-08)
+
+Diagnosis: `plans/diagnosis_avtr_2026-12-08.md`. AVTR's cache contained the right
+date for three weeks, but the loader discarded the claim beside the empty hit;
+its later Q4 PDF then failed the model-assigned authority check. EW had the same
+platform problem. These changes supersede the older descriptions below:
+
+- **Code assigns source authority** (`discovery/company_sources.py`), using CM's
+  Website domain and its subdomains. A shared IR platform needs an issuer tie:
+  a company-site link to its tenant/site id, or fetched text naming the company
+  or its domain. A shared host or ticker in a filename alone is insufficient.
+  Q4 CDN, GCS Web, Q4 Web, InvestorRoom and IRM hosts are recognized as platforms,
+  not automatically trusted. Model titles/rationales are never ownership evidence.
+- **Unverified dates survive as hints**, `Unverified search claim: YYYY-MM-DD`,
+  with NULL `start_date`, `date_imprecise=1`, zero confidence and no grounding.
+  They are tentative even if the classifier returns nothing. Claimed dates/types
+  are separate metadata, never source text. Friday radar shows them; the weekly
+  heartbeat counts/names their tickers. No Calendar or TickTick until the normal
+  date-grounding, authority and 0.85 confidence gates pass.
+- **Held dated marquee events are rechecked weekly**, including claimed-date
+  hints and stored names no longer in the scan scope. The scope itself does not
+  change. Retry issuer pages/IR links, plus a CIK-matched EDGAR pass covering at
+  least 180 days (or first-seen age + 90 days). No CIK means web only. Issuer
+  lookup, page/feed and EDGAR errors are counted/named in the heartbeat.
+- **The company's own events calendar is a PRIMARY source, polled every run**
+  (`discovery/ir_feeds.py`). JP 2026-12-08: *"Given investors need to prepare for
+  the Investor day it is not true that there was no confirmation the event was
+  happening before today. figure out how to confirm the event from the company
+  before the day happens and then use that to confirm the day."* Avantor's day was
+  on its investor site's calendar for weeks; the page is drawn by script, but the
+  same site serves the calendar as JSON at `/feed/Event.svc/GetEventList` (Q4 Inc
+  platform). Measured live 2026-12-08: **100 of 369** scan-set names answer it on
+  their own domain (`discovery/ir_event_feeds.json`, built by
+  `python scripts/build_ir_feed_map.py`; re-run it when the scan set changes).
+  Replayed as of 2026-11-16 it confirms AVTR (three weeks early) and IQV, and hands
+  EW's "Investor Conference" to the classifier as a company-page hit.
+  - One request per mapped company; **no model reads the answer.** A title that
+    names a marquee day outright (`company_sources.event_title_kind` -> strict)
+    is typed and dated by code at `FEED_CONFIDENCE` 0.95 with source `IR_PAGE`. It
+    still confirms only through the date-grounding gate, run against the feed's own
+    text. A title that might be one ("Investor Conference", "Innovation Day") goes
+    to the classifier. A title naming a bank or exchange is never typed by code.
+  - The reader uses Q4's real field names (`Title`, `StartDate` as
+    `MM/DD/YYYY HH:MM:SS`, `Body`, `LinkToDetailPage`), from the live response saved
+    as `tests/fixtures_q4_avtr_events_2026-12-08.json`. Query is
+    `eventSelection=3&eventDateFilter=3&pageSize=-1` (all events, all years);
+    `eventSelection=0` left out exactly the upcoming Investor Day.
+  - A mapped feed that fails, or a mapped host that is not under the company's
+    Website domain, is a named error in the heartbeat every run, never "no events".
+  - **The other 269 names have no such feed** and still depend on search, the
+    company-page crawl and EDGAR. Other platforms (gcs-web and others) are not read.
+- **"Last held"** (JP 2026-12-08: *"let me know the last time they had this event.
+  So it's relevant if LLY has an annual R&D day vs just one every 4 years"*): past
+  strict calendar entries are unioned into `exports/company_event_history.json`
+  (committed back by the Monday job; never replaced). `ticktick.prior_events` reads
+  that file, the 2-year backfill export and this database's held rows, drops
+  anything within 7 days of the event itself, and the task says the last date, the
+  gap, and up to three earlier dates, or "none on record (records start 2024-11)".
+- The company-page crawl for held events also reads the Q4 feed when a controlled
+  page shows Q4 markers (at most six pages per company).
+- **Holds due in 0–14 days** appear as “unconfirmed, check by hand” with the
+  source link in Monday Outlook (Slack follow-on blocks and email), and cause a
+  `partial` heartbeat. Dates already past are not automatically backfilled/pushed.
+- Source refresh retains prior evidence and updates authority on the same URL;
+  new rows retain raw source text plus a labeled classifier rationale. Stored
+  model rationales are never reused as grounding input. An adjacent-date merge
+  cannot ground the retained date with evidence for a different date.
+- **TickTick:** `VEEV (Veeva) - Investor Day`, short legal/generic suffixes removed,
+  with LLY/JNJ/BDX overrides. The description is **one fact per bullet** (JP
+  2026-12-08): Company, Event, Date, `Confirmed by: [doc](url)` (8-K first), Last
+  held, `Also:` other source links, `Why:` the one-line reason, then the unchanged
+  key marker. The list's first item is a hand-made note task, "Analyst day listing
+  (all events)", linking the listing artifact (TickTick's API has no list
+  description); code never touches it. CM `Sector (JP)` and Healthcare Real Estate's `REIT` tags merge with
+  existing tags case-insensitively. Missing universe metadata never blocks the
+  push; affected tickers are counted/named. Existing owned tasks are refreshed
+  when their content changes, without repeated identical writes. Both legacy
+  bracket titles and new titles are adoptable. Unmatched hand-made tasks and the
+  pinned listing-link task are untouched; this change does not edit list headers.
+
+### Retype in production
+
+Monday workflow dispatch: `retype = LLY investor_day 2026-12-07 rd_day` (semicolon
+separated for several). Use `dry_run=true` first. Retype and retire are mutually
+exclusive; neither runs discovery/reminders/digests. Dry-run does not export or
+save state. `scripts/retire_events.py` handles both operations through environment
+variables. It validates every retype before any changes, refuses live target
+duplicates, changes the row and rewrites existing Calendar/TickTick titles and
+natural keys. It never inserts a missing output during a retype.
+
+The unique key includes retired rows. For LLY, retired R&D row #73 conflicts
+with live Investor Day row #88: their types are swapped transactionally, keeping
+IDs, dates, sources and retirement status; notes record original identities.
+Dry-run explicitly prints the retired-row swap. No schema migration is needed.
+Surface failures heartbeat `partial` and preserve the changed DB in a successful
+run (only successful artifacts restore). **Repeat the same retype dispatch** to
+retry either key safely, including past events; notes identify the already-retyped
+row. Normal weekly fan-out only visits future events, so it cannot finish a failed
+past-event retype. No live LLY retype was performed during implementation.
+
 ## Conference channels (2026-11-17) — read this before the older conference sections
 
 JP 2026-11-17: *"I want to know what topics are on the expert minds and if there are any new

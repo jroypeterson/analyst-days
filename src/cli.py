@@ -17,8 +17,10 @@ the rest of the pipeline is universe-agnostic.
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import os
+import sqlite3
 import sys
 import traceback
 from datetime import date, datetime, timedelta, timezone
@@ -32,6 +34,8 @@ from src.discovery.classify import (
     get_client,
 )
 from src.discovery import scan_edgar_fts
+from src.discovery import company_sources
+from src.discovery import ir_feeds
 from src.discovery.scan_edgar import EdgarScanError
 from src.discovery.web_source import WebSource
 from src.discovery.date_grounding import event_date_grounded, grounded_in_any
@@ -46,11 +50,16 @@ from src.state.events_repo import (
     CandidateSource,
     PUSHABLE_EVENT_TYPES,
     find_event,
+    find_sibling_event,
     recompute_statuses,
     retire_event,
     upcoming_events,
     upsert_event,
     tentative_events,
+    held_marquee_events,
+    held_event_date,
+    ranked_sources,
+    CLAIM_PREFIX,
 )
 from src.state.schema import init_db, schema_version, CURRENT_SCHEMA_VERSION
 from src.universe import Ticker, load_scan_universe
@@ -150,16 +159,26 @@ def _to_candidate(
     extracted,
     edgar_hit_urls: set[str],
     grounded: bool,
+    source_text_by_url: Optional[dict] = None,
+    company_links=(),
+    identity_text_by_url: Optional[dict] = None,
 ) -> CandidateEvent:
     """Build a CandidateEvent (with sources) from one classifier output row.
 
     `grounded` is the date-grounding-gate decision (see _event_grounded).
     """
+    raw = (source_text_by_url or {}).get(extracted.source_url or "", "")
     src = CandidateSource(
-        source_type=extracted.source_type,
+        source_type=company_sources.source_type(
+            extracted.source_url or "", ticker,
+            text=(identity_text_by_url or {}).get(extracted.source_url or "", raw),
+            edgar_urls=edgar_hit_urls, company_links=company_links),
         source_url=extracted.source_url,
-        source_excerpt=extracted.rationale,
+        source_excerpt=(raw + "\nClassifier rationale: " + extracted.rationale).strip(),
     )
+    if source_text_by_url is not None and extracted.source_url not in source_text_by_url \
+            and extracted.source_url not in edgar_hit_urls:
+        src.source_type = "TAVILY_HIT"  # an invented URL cannot acquire issuer authority
     # If classifier picked an EDGAR URL but mis-tagged source_type, normalize.
     if extracted.source_url and extracted.source_url in edgar_hit_urls:
         src.source_type = "8K"
@@ -177,6 +196,72 @@ def _to_candidate(
         date_grounded=bool(grounded),
         sources=[src],
     )
+
+
+def _raw_web_text(hit: dict) -> str:
+    # New model-answer hits explicitly carry source-only text. Legacy cached
+    # titles sometimes came from model labels, so only their snippets are raw.
+    if "source_text" in hit:
+        return hit["source_text"]
+    if "verified" in hit:
+        return hit.get("snippet") or ""
+    return f"{hit.get('title', '')} {hit.get('snippet', '')}"
+
+
+def _claim_candidate(company, hit):
+    from src.discovery.web_answers import _safe_url
+    day, etype = hit.get("claimed_date"), hit.get("claimed_type")
+    if etype not in PUSHABLE_EVENT_TYPES or not day or not _safe_url(hit.get("url") or ""):
+        return None
+    try:
+        if date.fromisoformat(day).isoformat() != day:
+            return None
+    except (ValueError, TypeError):
+        return None
+    if event_date_grounded(day, _raw_web_text(hit)):
+        return None
+    return CandidateEvent(
+        ticker=company.ticker, company_name=company.company_name, event_type=etype,
+        start_date=None, date_imprecise=True, imprecise_hint=CLAIM_PREFIX + day,
+        confidence=0.0, date_grounded=False,
+        sources=[CandidateSource(source_type="TAVILY_HIT", source_url=hit["url"],
+                                 source_excerpt=_raw_web_text(hit))])
+
+
+# A marquee day named outright on the company's own events calendar, with the date in
+# the calendar's own text. No model is involved, so there is no model confidence to
+# report: this is the code's fixed value for "the company published it" (the backfill's
+# web pass does the same with 0.90). It still clears the 0.85 bar only together with
+# the date-grounding gate and an authoritative source, both checked as usual.
+FEED_CONFIDENCE = 0.95
+
+
+def _feed_candidate(company, event) -> CandidateEvent:
+    multi = event["end"] != event["start"]
+    return CandidateEvent(
+        ticker=company.ticker, company_name=company.company_name,
+        event_type=event["event_type"], start_date=event["start"],
+        end_date=event["end"] if multi else None, multi_day=multi,
+        date_imprecise=False, imprecise_hint=None, confidence=FEED_CONFIDENCE,
+        # The gate reads the calendar's own text. That text includes the date field
+        # this date was parsed from, so the check that can actually fail is the
+        # feed's proven month/day order (company_sources.q4_events).
+        date_grounded=bool(event.get("order_proven"))
+        and event_date_grounded(event["start"], event["text"]),
+        sources=[CandidateSource(
+            source_type="IR_PAGE", source_url=event["url"],
+            source_excerpt=(event["text"][:1400] + "\nClassifier rationale: Listed on the "
+                            f"company's own events calendar as \"{event['title']}\"."))])
+
+
+def _held_lines(conn, today_iso=None) -> list[tuple[str, str]]:
+    out = []
+    for row in held_marquee_events(conn, today_iso, horizon_days=14):
+        sources = ranked_sources(conn, row["id"])
+        url = next((s["source_url"] for s in sources if s["source_url"]), "")
+        label = ticktick_out.EVENT_TYPE_LABELS[row["event_type"]]
+        out.append((f"{row['ticker']} - {label} - {held_event_date(row)}: unconfirmed, check by hand", url))
+    return out
 
 
 # --------------------------------------------------------------------------
@@ -225,7 +310,36 @@ def cmd_discover(args: argparse.Namespace) -> int:
         "web_tavily": 0,
         "web_unverified": 0,
         "web_fallback_warning": "",
+        "source_failures": [],
+        "unverified_claims": [],
+        "pages_unreadable": [],
+        "feed_mapped": 0,
+        "feed_read": 0,
+        "feed_events": [],
     }
+    # Attach early: even a later exception must leave its named failures visible.
+    args.health_discover = summary
+    read_conn = conn
+    if args.dry_run and Path(args.db).exists():
+        read_conn = sqlite3.connect(Path(args.db).resolve().as_uri() + "?mode=ro", uri=True)
+        read_conn.row_factory = sqlite3.Row
+    held = held_marquee_events(read_conn) if read_conn is not None else []
+    held_by_ticker = {}
+    for row in held:
+        held_by_ticker.setdefault(row["ticker"], []).append(row)
+    scan_tickers = {t.ticker for t in universe}
+    missing = set(held_by_ticker) - scan_tickers
+    extra_held = []
+    if missing:
+        try:
+            extra_held = company_sources.load_held_companies(missing)
+            missing -= {t.ticker for t in extra_held}
+            if missing:
+                raise ValueError("no issuer metadata for " + ", ".join(sorted(missing)))
+        except Exception as exc:
+            summary["errors"] += 1
+            summary["source_failures"].append(f"held-event universe lookup: {exc}")
+    worklist = universe + extra_held
 
     # Web hits: the Mac's Codex cache where it is fresh and covers the name, else a live
     # search (see web_source). Which one served each name is counted, never assumed.
@@ -250,27 +364,116 @@ def cmd_discover(args: argparse.Namespace) -> int:
         for msg in fts.errors:
             print(f"  EDGAR document error: {msg}")
         summary["errors"] += len(fts.errors)
+        summary["source_failures"].extend(f"EDGAR: {msg}" for msg in fts.errors)
     except EdgarScanError as e:
         # The whole EDGAR leg is down. Count it once and carry on with web search:
         # the heartbeat goes `partial`, and next week's 14-day window overlaps this one.
         print(f"[discover] EDGAR error: {e}")
         summary["errors"] += 1
+        summary["source_failures"].append(f"EDGAR: {e}")
+    # One additional CIK-matched pass for held rows, not a wider scan-set sweep.
+    retry_universe = [t for t in worklist if t.ticker in held_by_ticker]
+    if retry_universe:
+        oldest = min(date.fromisoformat(r["first_seen_at"][:10]) for r in held)
+        # Capped at a year: the full-text pass is one query over all of EDGAR and
+        # refuses past its 10,000-result ceiling, so an old hold must not widen it
+        # without bound.
+        lookback = min(365, max(180, (date.today() - oldest).days + 90, args.lookback))
+        retry_ciks, _ = scan_edgar_fts.cik_map(retry_universe)
+        try:
+            retry = scan_edgar_fts.scan_universe(retry_ciks, lookback_days=lookback)
+            for symbol, hits in retry.hits_by_ticker.items():
+                existing = {h.url: h for h in edgar_by_ticker.get(symbol, [])}
+                existing.update({h.url: h for h in hits})
+                edgar_by_ticker[symbol] = list(existing.values())
+            summary["errors"] += len(retry.errors)
+            summary["source_failures"].extend(f"held-event EDGAR: {e}" for e in retry.errors)
+        except EdgarScanError as exc:
+            summary["errors"] += 1
+            summary["source_failures"].append(f"held-event EDGAR: {exc}")
+    # The companies' own events calendars (see ir_feeds): one request per mapped name,
+    # read as data. This is what confirms a day the company has put on its calendar
+    # weeks ahead, whether or not a search or a filing ever mentions it.
+    feed_scan = ir_feeds.FeedScan()
+    try:
+        feed_scan = ir_feeds.scan_feeds(universe, date.today())
+        print(f"[discover] company events calendars: {feed_scan.read} of {feed_scan.mapped} "
+              f"mapped name(s) read; {sum(map(len, feed_scan.strict.values()))} upcoming "
+              f"marquee day(s), {sum(map(len, feed_scan.loose_hits.values()))} for the classifier")
+    except Exception as exc:
+        feed_scan.errors.append(f"company events calendars: {exc}")
+    summary["feed_mapped"], summary["feed_read"] = feed_scan.mapped, feed_scan.read
+    summary["errors"] += len(feed_scan.errors)
+    summary["source_failures"].extend(feed_scan.errors)
     print()
 
-    for t in universe:
+    for t in worklist:
         print(f"=== {t.ticker} ({t.company_name}) ===")
         edgar_hits = edgar_by_ticker.get(t.ticker, [])
 
         try:
             tavily_hits = web.hits_for(
                 t.ticker, t.company_name, max_results=args.tavily_results
-            )
+            ) if t.ticker in scan_tickers else []
         except Exception as e:
             print(f"  Web search error: {type(e).__name__}: {e}")
             tavily_hits = []
             summary["errors"] += 1
+            summary["source_failures"].append(f"{t.ticker} web search: {e}")
 
-        summary["tickers_scanned"] += 1
+        # Preserve the original claim even when refreshing its page fails. Fetch
+        # failures are data, not evidence that no event exists.
+        for hit in tavily_hits:
+            if hit.get("fetch_error"):
+                summary["pages_unreadable"].append(t.ticker)
+                print(f"  cited page unreadable: {hit.get('url')}: {hit['fetch_error']}")
+        claims = [h for h in tavily_hits if _claim_candidate(t, h)]
+        pending = held_by_ticker.get(t.ticker, [])
+        if claims or pending:
+            urls = [h.get("url") for h in tavily_hits]
+            for row in pending:
+                urls.extend(s["source_url"] for s in ranked_sources(read_conn, row["id"]))
+            day = claims[0]["claimed_date"] if claims else held_event_date(pending[0])
+            fresh, failures = company_sources.read_company_sources(t, urls, day)
+            summary["errors"] += len(failures)
+            summary["source_failures"].extend(failures)
+            by_url = {h["url"]: h for h in tavily_hits}
+            for hit in fresh:
+                previous = by_url.get(hit["url"], {})
+                by_url[hit["url"]] = {**previous, **hit}
+            tavily_hits = list(by_url.values())
+        for hit in tavily_hits:
+            claim = _claim_candidate(t, hit)
+            if claim is not None:
+                summary["unverified_claims"].append(t.ticker)
+                if conn is not None:
+                    # A precise row supersedes this hint; do not resurrect it.
+                    # Same day under another type, or a day either side, is the same
+                    # event: a hint beside it would read "unconfirmed" for ever.
+                    existing = (find_event(conn, t.ticker, claim.event_type, hit["claimed_date"])
+                                or find_sibling_event(conn, t.ticker, hit["claimed_date"]))
+                    if existing is None:
+                        _, _, is_new = upsert_event(conn, claim)
+                        summary["events_inserted" if is_new else "events_merged"] += 1
+
+        for event in feed_scan.strict.get(t.ticker, []):
+            cand = _feed_candidate(t, event)
+            print(f"  -> {cand.event_type:20} start={cand.start_date}  company calendar: "
+                  f"\"{event['title']}\"  grounded={cand.date_grounded}")
+            summary["feed_events"].append(f"{t.ticker} {cand.event_type} {cand.start_date}")
+            if conn is not None:
+                event_id, status, is_new = upsert_event(conn, cand)
+                summary["events_inserted" if is_new else "events_merged"] += 1
+                if not is_new:
+                    conflict = _date_conflict(conn, event_id, cand)
+                    if conflict:
+                        summary.setdefault("date_conflicts", []).append(conflict)
+                        print(f"     ! {conflict} -> merged as one event; check the date")
+                print(f"     -> DB event_id={event_id} status={status} "
+                      f"{'(new)' if is_new else '(merged)'}")
+        tavily_hits = list(tavily_hits) + feed_scan.loose_hits.get(t.ticker, [])
+
+        summary["tickers_scanned"] += int(t.ticker in scan_tickers)
         summary["edgar_hits_total"] += len(edgar_hits)
         summary["tavily_hits_total"] += len(tavily_hits)
 
@@ -293,6 +496,7 @@ def cmd_discover(args: argparse.Namespace) -> int:
         except Exception as e:
             print(f"  Classifier error: {type(e).__name__}: {e}")
             summary["errors"] += 1
+            summary["source_failures"].append(f"{t.ticker} classifier: {e}")
             print()
             continue
 
@@ -307,9 +511,10 @@ def cmd_discover(args: argparse.Namespace) -> int:
                 source_text_by_url[d["url"]] = d.get("excerpt", "")
         for d in tavily_dicts:
             if d.get("url"):
-                source_text_by_url[d["url"]] = (
-                    f"{d.get('title', '')} {d.get('snippet', '')}"
-                )
+                source_text_by_url[d["url"]] = _raw_web_text(d)
+        company_links = {u for h in tavily_dicts for u in h.get("company_links", [])}
+        identity_text_by_url = {h["url"]: h.get("identity_text", _raw_web_text(h))
+                                for h in tavily_dicts if h.get("url")}
         summary["events_extracted"] += len(result.events)
 
         for e in result.events:
@@ -326,9 +531,9 @@ def cmd_discover(args: argparse.Namespace) -> int:
                       "(wrong-date guard)")
             # Weak-source guard: marquee event whose cited source is a generic
             # web hit (not 8-K / IR / press release) can't single-source-confirm.
-            eff_auth = e.source_type in AUTHORITATIVE_SOURCE_TYPES or (
-                e.source_url in edgar_urls
-            )
+            cand = _to_candidate(t, e, edgar_urls, grounded, source_text_by_url, company_links,
+                                 identity_text_by_url)
+            eff_auth = cand.sources[0].source_type in AUTHORITATIVE_SOURCE_TYPES
             if precise and grounded and e.event_type in PUSHABLE_EVENT_TYPES \
                     and not eff_auth:
                 print("     ! only a generic web source -> held tentative "
@@ -336,7 +541,6 @@ def cmd_discover(args: argparse.Namespace) -> int:
             if args.dry_run:
                 continue
 
-            cand = _to_candidate(t, e, edgar_urls, grounded)
             event_id, status, is_new = upsert_event(conn, cand)
             if is_new:
                 summary["events_inserted"] += 1
@@ -350,11 +554,24 @@ def cmd_discover(args: argparse.Namespace) -> int:
                   f"{'(new)' if is_new else '(merged)'}")
         print()
 
+    # Past marquee days from the calendars, kept for "when did they last hold one".
+    if not args.dry_run and feed_scan.history:
+        try:
+            ir_feeds.merge_history(feed_scan.history)
+        except Exception as exc:
+            summary["errors"] += 1
+            summary["source_failures"].append(f"company event history file: {exc}")
+
     # End-of-run fan-out: idempotent, retries failures next run.
     if conn is not None and not args.dry_run:
         fan_summary = _fan_out_confirmed(conn, args)
         summary.update(fan_summary)
+        summary["held_urgent"] = [label for label, _ in _held_lines(conn)]
+        summary["unverified_claims"] = sorted({r["ticker"] for r in held_marquee_events(conn)
+                                               if not r["start_date"]})
         conn.close()
+    if read_conn is not None and read_conn is not conn:
+        read_conn.close()
 
     summary.update(web_codex=web.counts["codex"], web_perplexity=web.counts["perplexity"],
                    web_tavily=web.counts["tavily"], web_unverified=web.unverified,
@@ -450,6 +667,7 @@ def _fan_out_confirmed(conn, args: argparse.Namespace) -> dict:
         "fanout_slack": 0, "fanout_gcal": 0, "fanout_ticktick": 0,
         "fanout_adopted": 0, "fanout_retired_matches": [],
         "fanout_errors": 0, "fanout_failures": [],
+        "ticktick_untagged": [],
     }
     if not rows:
         return summary
@@ -466,6 +684,8 @@ def _fan_out_confirmed(conn, args: argparse.Namespace) -> dict:
     ticktick_disabled = False      # auth/list failure or expired token: stop retrying
     ticktick_unposted = 0
     ticktick_open_tasks: Optional[list] = None   # fetched once per run, on first need
+    company_tags = None
+    tags_error = ""
     claimed_task_ids = {
         r[0] for r in conn.execute(
             "SELECT ticktick_task_id FROM events WHERE ticktick_task_id IS NOT NULL"
@@ -520,12 +740,17 @@ def _fan_out_confirmed(conn, args: argparse.Namespace) -> dict:
                 gcal_unposted += 1
 
         # TickTick
-        if (not row["ticktick_task_id"] and not args.no_ticktick
+        if (not args.no_ticktick
                 and not ticktick_disabled and not retired_match):
             if ticktick_list_id is None:
                 try:
                     ticktick_list_id = ticktick_out.find_or_create_list()
                     ticktick_open_tasks = ticktick_out.list_open_tasks(ticktick_list_id)
+                    try:
+                        company_tags = ticktick_out.load_company_tags()
+                    except Exception as exc:
+                        company_tags = {}
+                        tags_error = _ascii(exc)
                 except Exception as exc:
                     print(f"  TickTick: auth/list FAILED "
                           f"({type(exc).__name__}: {exc}); skipping fan-out")
@@ -535,10 +760,13 @@ def _fan_out_confirmed(conn, args: argparse.Namespace) -> dict:
                 try:
                     res = ticktick_out.upsert_event_task(
                         conn, row, ticktick_list_id,
-                        open_tasks=ticktick_open_tasks, claimed_ids=claimed_task_ids)
+                        open_tasks=ticktick_open_tasks, claimed_ids=claimed_task_ids,
+                        tags=(company_tags or {}).get(row["ticker"], ()))
+                    if row["ticker"] not in (company_tags or {}):
+                        summary["ticktick_untagged"].append(f"{row['ticker']}: {tags_error or 'not in universe.csv'}")
                     if res.task_id:
                         claimed_task_ids.add(res.task_id)
-                    summary["fanout_ticktick"] += 1
+                    summary["fanout_ticktick"] += int(res.action != "unchanged")
                     adopted = adopted or res.action == "adopted"
                     print(f"  TickTick: {label} -> {res.action}")
                 except ticktick_out.TickTickTokenExpired as exc:
@@ -891,12 +1119,26 @@ def cmd_monday_digest(args: argparse.Namespace) -> int:
         # Slack first (the always-on channel). Email is the additive backup.
         if not args.no_slack:
             slack_n = slack_out.post_monday_digest(conn)
+            # Add held-event content through the existing Block Kit poster;
+            # the established confirmed-event layout stays owned by slack.py.
+            for label, url in _held_lines(conn):
+                safe_url = url if url.startswith(("https://", "http://")) else ""
+                text = label + (f" - <{safe_url}|source>" if safe_url else "")
+                slack_out._post({"text": text, "blocks": [{"type": "section", "text": {
+                    "type": "mrkdwn", "text": "*Monday Outlook*\n" + text}}]})
             print(f"Monday digest posted to #analyst-days  ({slack_n} events in 30d)")
         else:
             print("Slack skipped (--no-slack)")
         if not args.no_email:
             try:
                 subject, body, n30 = digest_mod.render_monday_html(conn)
+                alerts = _held_lines(conn)
+                if alerts:
+                    body += "<h3>Unconfirmed, check by hand</h3><ul>" + "".join(
+                        "<li>" + html.escape(label) + (
+                            f' <a href="{html.escape(url, quote=True)}">source</a>'
+                            if url.startswith(("https://", "http://")) else "") + "</li>"
+                        for label, url in alerts) + "</ul>"
                 msg_id = gmail_out.send_html(subject, body)
                 print(f"Monday digest emailed ({n30} events in 30d) id={msg_id}")
             except Exception as exc:  # noqa: BLE001 — surface, don't swallow
@@ -1081,6 +1323,25 @@ def _post_weekly_health(args: argparse.Namespace, start: datetime) -> None:
 
     warnings: list[str] = []
     status = "ok"
+    for key, prefix in (("unverified_claims", "Unverified search claims"),
+                        ("held_urgent", "Due within 14 days"),
+                        ("source_failures", "Source failures"),
+                        ("ticktick_untagged", "TickTick pushed without sector metadata")):
+        values = sorted(set(d.get(key, []) or []))
+        if values:
+            status = "partial"
+            # Capped: Slack refuses a section over 3,000 characters, a refused
+            # heartbeat reddens the run, and a red run's DB is never restored. A
+            # week when 100 company calendars all fail must still post.
+            shown = [str(v)[:160] for v in values[:8]]
+            more = f"; +{len(values) - 8} more (run log has all)" if len(values) > 8 else ""
+            warnings.append(f"{prefix} ({len(values)}): " + "; ".join(shown) + more)
+    unreadable = sorted(set(d.get("pages_unreadable", []) or []))
+    if unreadable:
+        # Named, not an error: a search answer citing a page that will not load is
+        # ordinary every week, and it already holds its event at tentative.
+        warnings.append(f"cited pages that could not be read ({len(unreadable)}): "
+                        + ", ".join(unreadable[:12]) + (" ..." if len(unreadable) > 12 else ""))
     if getattr(args, "health_db_bootstrap", False):
         # A deliberate fresh start must never read as a normal week.
         status = "partial"

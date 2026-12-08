@@ -1,0 +1,63 @@
+## Monday run 43965132374
+2026-11-16T21:56:44
+ (Avantor, Inc.) ===
+ 0 hit(s)  Web: 1 hit(s)
+
+(AstraZeneca PLC) ===
+
+Edwards Lifesciences Corp) ===
+ 0 hit(s)  Web: 1 hit(s)
+
+(FedEx Corp) ===
+tickers_scanned": 368,
+edgar_hits_total": 23,
+edgar_no_cik": 58,
+web_codex": 368,
+web_perplexity": 0,
+web_tavily": 0,
+web_unverified": 2,
+web_fallback_warning": "",
+fanout_ticktick": 2,
+
+## Monday run 45291899626
+2026-11-23T23:48:09
+ (Avantor, Inc.) ===
+ 0 hit(s)  Web: 1 hit(s)
+
+(AstraZeneca PLC) ===
+
+Edwards Lifesciences Corp) ===
+ 0 hit(s)  Web: 1 hit(s)
+estor_day         start=2026-12-04  multi=False  imprecise=False  conf=0.85  grounded=True
+2026 earnings call transcript explicitly mentions Edwards Lifesciences' 2026 Investor Conference on Friday, December 4 at the New York Stock Exchange, which 
+tickers_scanned": 368,
+edgar_hits_total": 11,
+edgar_no_cik": 58,
+web_codex": 368,
+web_perplexity": 0,
+web_tavily": 0,
+web_unverified": 6,
+web_fallback_warning": "",
+fanout_ticktick": 0,
+
+## Monday run 46556654851
+2026-12-01T01:51:47
+ (Avantor, Inc.) ===
+ 0 hit(s)  Web: 1 hit(s)
+
+(AstraZeneca PLC) ===
+
+Edwards Lifesciences Corp) ===
+ 0 hit(s)  Web: 1 hit(s)
+
+(FedEx Corp) ===
+tickers_scanned": 369,
+edgar_hits_total": 6,
+edgar_no_cik": 58,
+web_codex": 368,
+web_perplexity": 1,
+web_tavily": 0,
+web_unverified": 4,
+web_fallback_warning": "",
+fanout_ticktick": 1,
+

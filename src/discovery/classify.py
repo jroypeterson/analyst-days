@@ -82,7 +82,7 @@ Your job: read the bundled hits below (SEC 8-K filings + Tavily web search resul
 
 ## Hard rules
 
-1. **Future events only.** The user bundle ALWAYS includes a `Today's date:` line at the top. An event is future if `start_date > today` (precise) or if the imprecise hint clearly refers to a future window (e.g. today is 2026-04-29 and the hint is "Q3 2026" — future; today is 2026-04-29 and the hint is "Q1 2026" — past). Exclude past events entirely. If you cannot determine recency from the bundle plus today's date, default to excluding.
+1. **Future events only.** The user bundle ALWAYS includes a `Today's date:` line at the top. Include precise dates with `start_date >= today`, including events held today. Include imprecise hints only when they clearly refer to a future window. Exclude past events entirely. If you cannot determine recency from the bundle plus today's date, default to excluding.
 2. **One event per output item.** If the bundle describes the same event from multiple sources (e.g. an 8-K + a Tavily hit corroborating it), emit ONE event and pick the highest-confidence source URL.
 3. **Date precision.**
    - Precise: full date or month-day-year ("September 12, 2026") → fill `start_date` as ISO `YYYY-MM-DD`, set `date_imprecise=false`.
@@ -349,7 +349,7 @@ def _bundle_user_message(
                 f"- title: {h['title']}\n"
                 f"  url: {h['url']}\n"
                 f"  score: {h.get('score', 'n/a')}\n"
-                f"  snippet: {h['snippet'][:800]}\n"
+                f"  snippet: {h['snippet'][:1400]}\n"
             )
     else:
         parts.append("(none)\n")

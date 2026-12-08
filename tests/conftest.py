@@ -92,7 +92,7 @@ def _no_live_web_search(monkeypatch, tmp_path):
     Monday would have read that week's production cache. A test that needs a provider
     patches the same module attribute with its own fake.
     """
-    from src.discovery import scan_perplexity, scan_tavily, web_answers, web_source
+    from src.discovery import scan_perplexity, scan_tavily, web_answers, web_source, company_sources
 
     def _sealed(name):
         def _raise(*a, **k):
@@ -106,3 +106,12 @@ def _no_live_web_search(monkeypatch, tmp_path):
     monkeypatch.setattr(scan_tavily.requests, "post", _sealed("requests.post (Tavily search)"))
     monkeypatch.setattr(scan_perplexity, "_post", _sealed("Perplexity API"))
     monkeypatch.setattr(web_answers, "_http_get", _sealed("page fetch"))
+    monkeypatch.setattr(company_sources, "_get", _sealed("company page / Q4 feed fetch"))
+    # The committed feed map, the committed history file and the backfill export are
+    # production data: a test that read them would change with the calendar, and a
+    # discovery test would write its fake history into the repo.
+    from src.discovery import ir_feeds
+    from src.outputs import ticktick
+    monkeypatch.setattr(ir_feeds, "FEED_MAP_PATH", tmp_path / "no_feeds" / "ir_event_feeds.json")
+    monkeypatch.setattr(ir_feeds, "HISTORY_PATH", tmp_path / "no_feeds" / "company_event_history.json")
+    monkeypatch.setattr(ticktick, "BACKFILL_PATH", tmp_path / "no_feeds" / "backfill_last2yr.json")

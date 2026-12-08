@@ -1,0 +1,607 @@
+{
+ "schema_version": 1,
+ "built": "2026-12-08",
+ "scan_set": 369,
+ "feeds": {
+  "A": {
+   "feed": "https://investor.agilent.com",
+   "platform": "q4",
+   "events_seen": 232,
+   "checked": "2026-12-08"
+  },
+  "AAPL": {
+   "feed": "https://investor.apple.com",
+   "platform": "q4",
+   "events_seen": 32,
+   "checked": "2026-12-08"
+  },
+  "ACH": {
+   "feed": "https://investors.accendrahealth.com",
+   "platform": "q4",
+   "events_seen": 13,
+   "checked": "2026-12-08"
+  },
+  "AGL": {
+   "feed": "https://investors.agilonhealth.com",
+   "platform": "q4",
+   "events_seen": 63,
+   "checked": "2026-12-08"
+  },
+  "AHR": {
+   "feed": "https://ir.americanhealthcarereit.com",
+   "platform": "q4",
+   "events_seen": 21,
+   "checked": "2026-12-08"
+  },
+  "ALC": {
+   "feed": "https://investor.alcon.com",
+   "platform": "q4",
+   "events_seen": 78,
+   "checked": "2026-12-08"
+  },
+  "ARDT": {
+   "feed": "https://ir.ardenthealth.com",
+   "platform": "q4",
+   "events_seen": 28,
+   "checked": "2026-12-08"
+  },
+  "ARE": {
+   "feed": "https://investor.are.com",
+   "platform": "q4",
+   "events_seen": 1,
+   "checked": "2026-12-08"
+  },
+  "ATR": {
+   "feed": "https://investors.aptar.com",
+   "platform": "q4",
+   "events_seen": 12,
+   "checked": "2026-12-08"
+  },
+  "AUNA": {
+   "feed": "https://www.aunainvestors.com",
+   "platform": "q4",
+   "events_seen": 20,
+   "checked": "2026-12-08"
+  },
+  "AVTR": {
+   "feed": "https://ir.avantorsciences.com",
+   "platform": "q4",
+   "events_seen": 40,
+   "checked": "2026-12-08"
+  },
+  "BAX": {
+   "feed": "https://investor.baxter.com",
+   "platform": "q4",
+   "events_seen": 135,
+   "checked": "2026-12-08"
+  },
+  "BBIO": {
+   "feed": "https://investor.bridgebio.com",
+   "platform": "q4",
+   "events_seen": 96,
+   "checked": "2026-12-08"
+  },
+  "BE": {
+   "feed": "https://investor.bloomenergy.com",
+   "platform": "q4",
+   "events_seen": 75,
+   "checked": "2026-12-08"
+  },
+  "BFLY": {
+   "feed": "https://ir.butterflynetwork.com",
+   "platform": "q4",
+   "events_seen": 55,
+   "checked": "2026-12-08"
+  },
+  "BIO": {
+   "feed": "https://investors.bio-rad.com",
+   "platform": "q4",
+   "events_seen": 52,
+   "checked": "2026-12-08"
+  },
+  "BMY": {
+   "feed": "https://investor.bms.com",
+   "platform": "q4",
+   "events_seen": 262,
+   "checked": "2026-12-08"
+  },
+  "BRKR": {
+   "feed": "https://ir.bruker.com",
+   "platform": "q4",
+   "events_seen": 172,
+   "checked": "2026-12-08"
+  },
+  "CAH": {
+   "feed": "https://ir.cardinalhealth.com",
+   "platform": "q4",
+   "events_seen": 139,
+   "checked": "2026-12-08"
+  },
+  "CAT": {
+   "feed": "https://investors.caterpillar.com",
+   "platform": "q4",
+   "events_seen": 155,
+   "checked": "2026-12-08"
+  },
+  "CHWY": {
+   "feed": "https://investor.chewy.com",
+   "platform": "q4",
+   "events_seen": 46,
+   "checked": "2026-12-08"
+  },
+  "CI": {
+   "feed": "https://investors.thecignagroup.com",
+   "platform": "q4",
+   "events_seen": 82,
+   "checked": "2026-12-08"
+  },
+  "COIN": {
+   "feed": "https://investor.coinbase.com",
+   "platform": "q4",
+   "events_seen": 78,
+   "checked": "2026-12-08"
+  },
+  "COR": {
+   "feed": "https://investor.cencora.com",
+   "platform": "q4",
+   "events_seen": 240,
+   "checked": "2026-12-08"
+  },
+  "CP": {
+   "feed": "https://investor.cpkcr.com",
+   "platform": "q4",
+   "events_seen": 190,
+   "checked": "2026-12-08"
+  },
+  "CROX": {
+   "feed": "https://investors.crocs.com",
+   "platform": "q4",
+   "events_seen": 80,
+   "checked": "2026-12-08"
+  },
+  "CTRE": {
+   "feed": "https://investor.caretrustreit.com",
+   "platform": "q4",
+   "events_seen": 24,
+   "checked": "2026-12-08"
+  },
+  "CVS": {
+   "feed": "https://investors.cvshealth.com",
+   "platform": "q4",
+   "events_seen": 85,
+   "checked": "2026-12-08"
+  },
+  "CYTK": {
+   "feed": "https://ir.cytokinetics.com",
+   "platform": "q4",
+   "events_seen": 22,
+   "checked": "2026-12-08"
+  },
+  "DGX": {
+   "feed": "https://ir.questdiagnostics.com",
+   "platform": "q4",
+   "events_seen": 113,
+   "checked": "2026-12-08"
+  },
+  "DOC": {
+   "feed": "https://ir.healthpeak.com",
+   "platform": "q4",
+   "events_seen": 36,
+   "checked": "2026-12-08"
+  },
+  "DOCS": {
+   "feed": "https://investors.doximity.com",
+   "platform": "q4",
+   "events_seen": 33,
+   "checked": "2026-12-08"
+  },
+  "DXCM": {
+   "feed": "https://investors.dexcom.com",
+   "platform": "q4",
+   "events_seen": 56,
+   "checked": "2026-12-08"
+  },
+  "EHC": {
+   "feed": "https://investor.encompasshealth.com",
+   "platform": "q4",
+   "events_seen": 174,
+   "checked": "2026-12-08"
+  },
+  "ELV": {
+   "feed": "https://ir.elevancehealth.com",
+   "platform": "q4",
+   "events_seen": 67,
+   "checked": "2026-12-08"
+  },
+  "ENSG": {
+   "feed": "https://investor.ensigngroup.net",
+   "platform": "q4",
+   "events_seen": 62,
+   "checked": "2026-12-08"
+  },
+  "ESTA": {
+   "feed": "https://investors.establishmentlabs.com",
+   "platform": "q4",
+   "events_seen": 63,
+   "checked": "2026-12-08"
+  },
+  "EW": {
+   "feed": "https://ir.edwards.com",
+   "platform": "q4",
+   "events_seen": 72,
+   "checked": "2026-12-08"
+  },
+  "FDX": {
+   "feed": "https://investor.fedex.com",
+   "platform": "q4",
+   "events_seen": 18,
+   "checked": "2026-12-08"
+  },
+  "FIVE": {
+   "feed": "https://investor.fivebelow.com",
+   "platform": "q4",
+   "events_seen": 61,
+   "checked": "2026-12-08"
+  },
+  "GH": {
+   "feed": "https://investors.guardanthealth.com",
+   "platform": "q4",
+   "events_seen": 121,
+   "checked": "2026-12-08"
+  },
+  "GILD": {
+   "feed": "https://investors.gilead.com",
+   "platform": "q4",
+   "events_seen": 386,
+   "checked": "2026-12-08"
+  },
+  "GKOS": {
+   "feed": "https://investors.glaukos.com",
+   "platform": "q4",
+   "events_seen": 120,
+   "checked": "2026-12-08"
+  },
+  "HCA": {
+   "feed": "https://investor.hcahealthcare.com",
+   "platform": "q4",
+   "events_seen": 197,
+   "checked": "2026-12-08"
+  },
+  "HCSG": {
+   "feed": "https://investor.hcsgcorp.com",
+   "platform": "q4",
+   "events_seen": 70,
+   "checked": "2026-12-08"
+  },
+  "HIMS": {
+   "feed": "https://investors.hims.com",
+   "platform": "q4",
+   "events_seen": 42,
+   "checked": "2026-12-08"
+  },
+  "HNGE": {
+   "feed": "https://ir.hingehealth.com",
+   "platform": "q4",
+   "events_seen": 8,
+   "checked": "2026-12-08"
+  },
+  "HR": {
+   "feed": "https://investors.healthcarerealty.com",
+   "platform": "q4",
+   "events_seen": 28,
+   "checked": "2026-12-08"
+  },
+  "HSIC": {
+   "feed": "https://investor.henryschein.com",
+   "platform": "q4",
+   "events_seen": 47,
+   "checked": "2026-12-08"
+  },
+  "INSP": {
+   "feed": "https://investors.inspiresleep.com",
+   "platform": "q4",
+   "events_seen": 112,
+   "checked": "2026-12-08"
+  },
+  "IQV": {
+   "feed": "https://ir.iqvia.com",
+   "platform": "q4",
+   "events_seen": 108,
+   "checked": "2026-12-08"
+  },
+  "IRTC": {
+   "feed": "https://investors.irhythmtech.com",
+   "platform": "q4",
+   "events_seen": 62,
+   "checked": "2026-12-08"
+  },
+  "ITGR": {
+   "feed": "https://investor.integer.net",
+   "platform": "q4",
+   "events_seen": 109,
+   "checked": "2026-12-08"
+  },
+  "JNJ": {
+   "feed": "https://investor.jnj.com",
+   "platform": "q4",
+   "events_seen": 73,
+   "checked": "2026-12-08"
+  },
+  "KRC": {
+   "feed": "https://investors.kilroyrealty.com",
+   "platform": "q4",
+   "events_seen": 38,
+   "checked": "2026-12-08"
+  },
+  "MA": {
+   "feed": "https://investor.mastercard.com",
+   "platform": "q4",
+   "events_seen": 310,
+   "checked": "2026-12-08"
+  },
+  "MCK": {
+   "feed": "https://investor.mckesson.com",
+   "platform": "q4",
+   "events_seen": 65,
+   "checked": "2026-12-08"
+  },
+  "MCO": {
+   "feed": "https://ir.moodys.com",
+   "platform": "q4",
+   "events_seen": 155,
+   "checked": "2026-12-08"
+  },
+  "MPT": {
+   "feed": "https://ir.medicalpropertiestrust.com",
+   "platform": "q4",
+   "events_seen": 10,
+   "checked": "2026-12-08"
+  },
+  "MTD": {
+   "feed": "https://investor.mt.com",
+   "platform": "q4",
+   "events_seen": 29,
+   "checked": "2026-12-08"
+  },
+  "NFLX": {
+   "feed": "https://ir.netflix.com",
+   "platform": "q4",
+   "events_seen": 83,
+   "checked": "2026-12-08"
+  },
+  "NHI": {
+   "feed": "https://investors.nhireit.com",
+   "platform": "q4",
+   "events_seen": 43,
+   "checked": "2026-12-08"
+  },
+  "NHP": {
+   "feed": "https://investors.nhpreit.com",
+   "platform": "q4",
+   "events_seen": 21,
+   "checked": "2026-12-08"
+  },
+  "NOVT": {
+   "feed": "https://investors.novanta.com",
+   "platform": "q4",
+   "events_seen": 110,
+   "checked": "2026-12-08"
+  },
+  "NTRA": {
+   "feed": "https://investor.natera.com",
+   "platform": "q4",
+   "events_seen": 129,
+   "checked": "2026-12-08"
+  },
+  "NVDA": {
+   "feed": "https://investor.nvidia.com",
+   "platform": "q4",
+   "events_seen": 185,
+   "checked": "2026-12-08"
+  },
+  "OFIX": {
+   "feed": "https://ir.orthofix.com",
+   "platform": "q4",
+   "events_seen": 94,
+   "checked": "2026-12-08"
+  },
+  "OMCL": {
+   "feed": "https://ir.omnicell.com",
+   "platform": "q4",
+   "events_seen": 57,
+   "checked": "2026-12-08"
+  },
+  "PAHC": {
+   "feed": "https://investors.pahc.com",
+   "platform": "q4",
+   "events_seen": 81,
+   "checked": "2026-12-08"
+  },
+  "PFE": {
+   "feed": "https://investors.pfizer.com",
+   "platform": "q4",
+   "events_seen": 286,
+   "checked": "2026-12-08"
+  },
+  "PHR": {
+   "feed": "https://ir.phreesia.com",
+   "platform": "q4",
+   "events_seen": 30,
+   "checked": "2026-12-08"
+  },
+  "PODD": {
+   "feed": "https://investor.insulet.com",
+   "platform": "q4",
+   "events_seen": 44,
+   "checked": "2026-12-08"
+  },
+  "QDEL": {
+   "feed": "https://ir.quidelortho.com",
+   "platform": "q4",
+   "events_seen": 179,
+   "checked": "2026-12-08"
+  },
+  "RGEN": {
+   "feed": "https://investors.repligen.com",
+   "platform": "q4",
+   "events_seen": 64,
+   "checked": "2026-12-08"
+  },
+  "RPD": {
+   "feed": "https://investors.rapid7.com",
+   "platform": "q4",
+   "events_seen": 55,
+   "checked": "2026-12-08"
+  },
+  "RVTY": {
+   "feed": "https://ir.revvity.com",
+   "platform": "q4",
+   "events_seen": 78,
+   "checked": "2026-12-08"
+  },
+  "SBRA": {
+   "feed": "https://ir.sabrahealth.com",
+   "platform": "q4",
+   "events_seen": 123,
+   "checked": "2026-12-08"
+  },
+  "SDGR": {
+   "feed": "https://ir.schrodinger.com",
+   "platform": "q4",
+   "events_seen": 11,
+   "checked": "2026-12-08"
+  },
+  "SMMT": {
+   "feed": "https://www.smmttx.com",
+   "platform": "q4",
+   "events_seen": 41,
+   "checked": "2026-12-08"
+  },
+  "SPCX": {
+   "feed": "https://ir.spacex.com",
+   "platform": "q4",
+   "events_seen": 11,
+   "checked": "2026-12-08"
+  },
+  "SPGI": {
+   "feed": "https://investor.spglobal.com",
+   "platform": "q4",
+   "events_seen": 315,
+   "checked": "2026-12-08"
+  },
+  "SPOT": {
+   "feed": "https://investors.spotify.com",
+   "platform": "q4",
+   "events_seen": 63,
+   "checked": "2026-12-08"
+  },
+  "SYK": {
+   "feed": "https://investors.stryker.com",
+   "platform": "q4",
+   "events_seen": 123,
+   "checked": "2026-12-08"
+  },
+  "TDOC": {
+   "feed": "https://ir.teladochealth.com",
+   "platform": "q4",
+   "events_seen": 108,
+   "checked": "2026-12-08"
+  },
+  "TEM": {
+   "feed": "https://investors.tempus.com",
+   "platform": "q4",
+   "events_seen": 25,
+   "checked": "2026-12-08"
+  },
+  "TEVA": {
+   "feed": "https://ir.tevapharm.com",
+   "platform": "q4",
+   "events_seen": 222,
+   "checked": "2026-12-08"
+  },
+  "TFX": {
+   "feed": "https://investors.teleflex.com",
+   "platform": "q4",
+   "events_seen": 121,
+   "checked": "2026-12-08"
+  },
+  "THC": {
+   "feed": "https://investor.tenethealth.com",
+   "platform": "q4",
+   "events_seen": 68,
+   "checked": "2026-12-08"
+  },
+  "TMO": {
+   "feed": "https://ir.thermofisher.com",
+   "platform": "q4",
+   "events_seen": 4,
+   "checked": "2026-12-08"
+  },
+  "TRUP": {
+   "feed": "https://investors.trupanion.com",
+   "platform": "q4",
+   "events_seen": 60,
+   "checked": "2026-12-08"
+  },
+  "TXG": {
+   "feed": "https://investors.10xgenomics.com",
+   "platform": "q4",
+   "events_seen": 76,
+   "checked": "2026-12-08"
+  },
+  "U": {
+   "feed": "https://investors.unity.com",
+   "platform": "q4",
+   "events_seen": 29,
+   "checked": "2026-12-08"
+  },
+  "UBER": {
+   "feed": "https://investor.uber.com",
+   "platform": "q4",
+   "events_seen": 83,
+   "checked": "2026-12-08"
+  },
+  "ULS": {
+   "feed": "https://ir.ul.com",
+   "platform": "q4",
+   "events_seen": 13,
+   "checked": "2026-12-08"
+  },
+  "V": {
+   "feed": "https://investor.visa.com",
+   "platform": "q4",
+   "events_seen": 299,
+   "checked": "2026-12-08"
+  },
+  "VEEV": {
+   "feed": "https://ir.veeva.com",
+   "platform": "q4",
+   "events_seen": 129,
+   "checked": "2026-12-08"
+  },
+  "VTR": {
+   "feed": "https://ir.ventasreit.com",
+   "platform": "q4",
+   "events_seen": 22,
+   "checked": "2026-12-08"
+  },
+  "WAT": {
+   "feed": "https://ir.waters.com",
+   "platform": "q4",
+   "events_seen": 11,
+   "checked": "2026-12-08"
+  },
+  "XRN": {
+   "feed": "https://www.chironre.com",
+   "platform": "q4",
+   "events_seen": 9,
+   "checked": "2026-12-08"
+  },
+  "ZTS": {
+   "feed": "https://investor.zoetis.com",
+   "platform": "q4",
+   "events_seen": 95,
+   "checked": "2026-12-08"
+  }
+ }
+}

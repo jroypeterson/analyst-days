@@ -75,6 +75,11 @@ def load_cache(path: Optional[Path] = None, *, now: Optional[datetime] = None
     out: dict[str, list[dict]] = {}
     for ticker, entry in results.items():
         hit = entry.get("hit") if isinstance(entry, dict) else None
+        if isinstance(hit, dict):
+            hit = dict(hit)
+            for key in ("claimed_date", "claimed_type"):
+                if key in entry:
+                    hit[key] = entry[key]
         out[str(ticker)] = [hit] if isinstance(hit, dict) else []
     if not out:
         return {}, "Codex search cache holds no searched names"

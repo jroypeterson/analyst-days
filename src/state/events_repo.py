@@ -3,8 +3,9 @@ Repository functions for events + event_sources.
 
 Dedup rule: a candidate event is a duplicate if (ticker, event_type, start_date)
 already exists, or (marquee types, forward mode) if the same ticker already has
-a live marquee row on that date or one day either side -- see find_sibling_event. On duplicate, source rows are merged (ON CONFLICT DO NOTHING on
-(event_id, source_url)) and last_seen_at is bumped. Confidence is taken as the
+a live marquee row on that date or one day either side -- see find_sibling_event.
+On duplicate, source authority and excerpts are refreshed without losing prior
+evidence, and last_seen_at is bumped. Confidence is taken as the
 max of stored vs. incoming.
 
 Confidence thresholds are per-event-type:
@@ -19,6 +20,7 @@ Confidence thresholds are per-event-type:
 from __future__ import annotations
 
 import sqlite3
+import re
 from dataclasses import dataclass, field
 from datetime import date, datetime, timezone
 from typing import Optional
@@ -202,11 +204,23 @@ def upsert_event(
     existing = find_event(
         conn, candidate.ticker, candidate.event_type, candidate.start_date
     )
+    if candidate.start_date is None and (candidate.imprecise_hint or "").startswith(CLAIM_PREFIX):
+        # NULL-date claims can recur in later years. A retired placeholder from
+        # last year's event must not swallow this year's different dated hint.
+        existing = conn.execute(
+            "SELECT * FROM events WHERE ticker=? AND event_type=? AND start_date IS NULL "
+            "AND imprecise_hint=? ORDER BY id DESC LIMIT 1",
+            (candidate.ticker, candidate.event_type, candidate.imprecise_hint)).fetchone()
     # No row under this exact (type, date): before inserting, look for the same
     # marquee day already stored under another type or one day off, and merge
     # into it. The stored row keeps its own type and date (it has already been
     # fanned out); what the new source said goes into `notes`, because a one-day
     # difference can also be a real date change and must stay visible.
+    # Source-sensitive bar (pushable types only): a marquee event needs an
+    # authoritative source to confirm; a generic Tavily-only hit stays tentative.
+    requires_auth = is_pushable(candidate.event_type)
+    cand_auth = any(_is_authoritative(s.source_type) for s in candidate.sources)
+
     sibling_note: Optional[str] = None
     if (
         existing is None
@@ -217,29 +231,56 @@ def upsert_event(
     ):
         existing = find_sibling_event(conn, candidate.ticker, candidate.start_date)
         if existing is not None:
-            sibling_note = (
-                f"merged: a source gives {candidate.event_type} "
-                f"{candidate.start_date}; kept as {existing['event_type']} "
-                f"{existing['start_date']}"
-            )
+            was = f"{existing['event_type']} {existing['start_date']}"
+            if (
+                existing["status"] in ("discovered", "tentative")
+                and candidate.date_grounded
+                and cand_auth
+                and candidate.confidence >= threshold
+            ):
+                # The stored row was never confirmed, so nothing was fanned out
+                # under its date or type, and the candidate would confirm on its
+                # own. Its date and type win: the company's calendar saying the 8th
+                # must not confirm a search's unconfirmed guess of the 9th.
+                # (No row holds the candidate's exact key: find_event said so.)
+                conn.execute(
+                    "UPDATE events SET event_type = ?, start_date = ?, end_date = NULL, "
+                    "multi_day = 0, date_grounded = 0 WHERE id = ?",
+                    (candidate.event_type, candidate.start_date, existing["id"]))
+                existing = conn.execute("SELECT * FROM events WHERE id = ?",
+                                        (existing["id"],)).fetchone()
+                sibling_note = (f"re-dated/retyped: was unconfirmed {was}; a grounded "
+                                f"authoritative source gives {candidate.event_type} "
+                                f"{candidate.start_date}")
+            else:
+                sibling_note = (
+                    f"merged: a source gives {candidate.event_type} "
+                    f"{candidate.start_date}; kept as {was}"
+                )
 
     # Past-date backstop: a precise date strictly in the past must never confirm.
     not_past = bool(candidate.start_date) and candidate.start_date >= today
 
-    # Source-sensitive bar (pushable types only): a marquee event needs an
-    # authoritative source to confirm; a generic Tavily-only hit stays tentative.
-    requires_auth = is_pushable(candidate.event_type)
-    cand_auth = any(_is_authoritative(s.source_type) for s in candidate.sources)
+    # A source for a DIFFERENT date than the stored row's lends it nothing: not its
+    # grounding, not its confidence, not its authority. Otherwise an 8-K or a
+    # company calendar that says the 8th would confirm a row stored on the 9th.
+    same_date = existing is not None and existing["start_date"] == candidate.start_date
+    if existing is not None and not same_date:
+        for src in candidate.sources:
+            # Stored non-authoritative too, so recompute_statuses cannot promote on it.
+            if _is_authoritative(src.source_type):
+                src.source_type = "TAVILY_HIT"
 
     if existing:
-        new_confidence = max(existing["confidence"] or 0.0, candidate.confidence)
+        new_confidence = max(existing["confidence"] or 0.0,
+                             candidate.confidence if same_date else 0.0)
         new_status = existing["status"]
         # Grounding is sticky + accretive: once any source has grounded the
         # date, it stays grounded; a new corroborating source can also flip a
         # previously-ungrounded event to grounded.
-        new_grounded = bool(existing["date_grounded"]) or candidate.date_grounded
+        new_grounded = bool(existing["date_grounded"]) or (same_date and candidate.date_grounded)
         # Authoritative-source presence is likewise accretive across sources.
-        has_auth = cand_auth or event_has_authoritative_source(conn, existing["id"])
+        has_auth = (cand_auth and same_date) or event_has_authoritative_source(conn, existing["id"])
         # Promote on merge: discovered/tentative -> confirmed when the combined
         # confidence clears the per-type bar AND the date is precise AND grounded
         # in raw source text (wrong-date guard) AND, for pushable types, backed by
@@ -373,7 +414,15 @@ def upsert_event(
                 "INSERT INTO event_sources ("
                 "event_id, source_type, source_url, source_excerpt, "
                 "accession_no, retrieved_at) VALUES (?, ?, ?, ?, ?, ?) "
-                "ON CONFLICT(event_id, source_url) DO NOTHING",
+                "ON CONFLICT(event_id, source_url) DO UPDATE SET "
+                "source_type = CASE WHEN excluded.source_type IN ('8K','IR_PAGE','PRESS_RELEASE','MANUAL') "
+                "THEN excluded.source_type ELSE event_sources.source_type END, "
+                "source_excerpt = CASE WHEN COALESCE(excluded.source_excerpt, '') = '' "
+                "OR INSTR(COALESCE(event_sources.source_excerpt, ''), excluded.source_excerpt) > 0 "
+                "THEN event_sources.source_excerpt ELSE "
+                "TRIM(COALESCE(event_sources.source_excerpt || char(10), '') || excluded.source_excerpt) END, "
+                "accession_no = COALESCE(excluded.accession_no, event_sources.accession_no), "
+                "retrieved_at = excluded.retrieved_at",
                 (event_id, src.source_type, src.source_url,
                  src.source_excerpt, src.accession_no, now),
             )
@@ -384,7 +433,8 @@ def upsert_event(
     # the Friday Radar. Superseded rows drop off the radar + export.
     if candidate.start_date:
         _supersede_imprecise_null_siblings(
-            conn, candidate.ticker, candidate.event_type, keep_id=event_id
+            conn, candidate.ticker, candidate.event_type, keep_id=event_id,
+            precise_date=candidate.start_date,
         )
 
     conn.commit()
@@ -396,6 +446,7 @@ def _supersede_imprecise_null_siblings(
     ticker: str,
     event_type: str,
     keep_id: int,
+    precise_date: Optional[str] = None,
 ) -> int:
     """Retire (status=superseded) any NULL-start_date rows for the same
     (ticker, event_type) — the imprecise placeholders a now-precise row replaces.
@@ -403,13 +454,16 @@ def _supersede_imprecise_null_siblings(
     Skips already-terminal rows and never touches the row being kept. Returns the
     count retired. Does not commit (the caller commits)."""
     rows = conn.execute(
-        "SELECT id FROM events WHERE ticker = ? AND event_type = ? "
+        "SELECT id, imprecise_hint FROM events WHERE ticker = ? AND event_type = ? "
         "AND start_date IS NULL AND id != ? "
         "AND status NOT IN ('cancelled', 'superseded')",
         (ticker, event_type, keep_id),
     ).fetchall()
     now = _utcnow()
     for r in rows:
+        hint = r["imprecise_hint"] or ""
+        if hint.startswith(CLAIM_PREFIX) and precise_date and hint != CLAIM_PREFIX + precise_date:
+            continue
         stamp = f"[{now}] retired -> superseded: superseded by precise-dated row"
         conn.execute(
             "UPDATE events SET status = 'superseded', "
@@ -446,6 +500,54 @@ def event_sources(conn: sqlite3.Connection, event_id: int) -> list[sqlite3.Row]:
         "SELECT * FROM event_sources WHERE event_id = ? ORDER BY retrieved_at ASC",
         (event_id,),
     ).fetchall()
+
+
+def ranked_sources(conn: sqlite3.Connection, event_id: int) -> list[sqlite3.Row]:
+    """The confirming document first, followed by all other preserved sources."""
+    rank = {"8K": 0, "IR_PAGE": 1, "PRESS_RELEASE": 1, "MANUAL": 2}
+    return sorted(event_sources(conn, event_id), key=lambda s: rank.get(s["source_type"], 3))
+
+
+CLAIM_PREFIX = "Unverified search claim: "
+
+
+def held_event_date(row) -> Optional[str]:
+    raw = row["start_date"]
+    if not raw:
+        hint = row["imprecise_hint"] or ""
+        if hint.startswith(CLAIM_PREFIX):
+            raw = hint[len(CLAIM_PREFIX):]
+    if not raw or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", raw):
+        return None
+    try:
+        return date.fromisoformat(raw).isoformat()
+    except ValueError:
+        return None
+
+
+def held_marquee_events(conn: sqlite3.Connection, today_iso: Optional[str] = None,
+                        horizon_days: Optional[int] = None) -> list[sqlite3.Row]:
+    """Dated holds, including unverified date hints, never a fan-out query."""
+    rows = conn.execute(
+        "SELECT * FROM events WHERE status IN ('tentative','discovered') "
+        "ORDER BY ticker, id").fetchall()
+    out = []
+    today = today_iso or _today_iso()
+    for row in rows:
+        day = held_event_date(row)
+        if not is_pushable(row["event_type"]) or not day:
+            continue
+        if day < today:
+            # A hold whose day has passed can no longer be confirmed or prepared
+            # for. Rechecking it weekly for ever kept the heartbeat `partial` and
+            # grew the EDGAR window without bound.
+            continue
+        if horizon_days is not None:
+            delta = (date.fromisoformat(day) - date.fromisoformat(today_iso or _today_iso())).days
+            if not 0 <= delta <= horizon_days:
+                continue
+        out.append(row)
+    return out
 
 
 def recompute_statuses(

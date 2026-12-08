@@ -144,7 +144,7 @@ def test_retire_and_the_weekly_run_are_mutually_exclusive():
     assert names.index("Require events database") < names.index("Retire event(s) only") \
         < names.index("Save events database")
     run = next(s for s in _steps() if s.get("id") == "run_weekly")
-    assert run["if"] == "${{ !github.event.inputs.retire }}"
+    assert run["if"] == "${{ !github.event.inputs.retire && !github.event.inputs.retype }}"
     fb = next(s for s in _steps() if s["name"] == "Health heartbeat fallback")
     assert "!github.event.inputs.retire" in fb["if"]
 
