@@ -299,6 +299,17 @@ def test_description_is_bullets_with_last_held_from_all_three_records(tmp_path, 
     assert "raw page text" not in text
 
 
+@pytest.mark.parametrize("ticker,name,short", [
+    ("JPM", "JPMorgan Chase & Co", "JPMorgan Chase"),
+    ("VEEV", "Veeva Systems Inc.", "Veeva"),
+    ("IDXX", "IDEXX Laboratories Inc", "IDEXX"),
+    ("BDX", "Becton Dickinson and Co", "BD"),
+    ("X", "Inc.", ""),
+])
+def test_short_names(ticker, name, short):
+    assert tt.short_company_name(ticker, name) == short
+
+
 def test_no_prior_event_says_how_far_back_it_looked(tmp_path):
     conn = init_db(tmp_path / "e.db")
     row = _event(conn, "2026-12-08")

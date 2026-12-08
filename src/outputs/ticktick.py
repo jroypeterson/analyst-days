@@ -151,7 +151,8 @@ def short_company_name(ticker: str, name: str) -> str:
         return _SHORT_NAMES[ticker]
     name = (name or "").strip(" .,\t")
     while name:
-        shorter = _SUFFIX.sub("", name).strip(" .,\t")
+        # "JPMorgan Chase & Co" -> "JPMorgan Chase", not "JPMorgan Chase &"
+        shorter = re.sub(r"\s+(?:&|and)$", "", _SUFFIX.sub("", name).strip(" .,\t"), flags=re.I)
         if shorter == name:
             break
         name = shorter
