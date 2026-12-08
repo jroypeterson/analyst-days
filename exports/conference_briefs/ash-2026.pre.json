@@ -1,0 +1,150 @@
+{
+  "conference": "ASH 2026",
+  "series": "ash",
+  "phase": "pre",
+  "generated_on": "2026-12-08",
+  "brief": {
+    "significant": true,
+    "why_now": [
+      "Full phase 3 data behind 2026 headline results: JNJ MonumenTAL-6, BMY EXCALIBER-RRMM, Pfizer MagnetisMM-5 and -32, Genmab/AbbVie EPCORE DLBCL-4.",
+      "Six late-breaking abstracts posted Dec 7 and presented Tue Dec 15, including registrational wins for Disc Medicine bitopertin and Novo Nordisk etavopivat.",
+      "Relapsed myeloma fight: bispecifics (JNJ, Pfizer) vs CELMoD iberdomide (BMY). Gilead/Arcellx anito-cel CAR-T FDA decision date is Dec 23, 2026."
+    ],
+    "watch": [
+      {
+        "title": "MonumenTAL-6, teclistamab (Tecvayli) plus talquetamab (Talvey) in relapsed/refractory multiple myeloma (Johnson & Johnson)",
+        "tickers": [
+          "JNJ"
+        ],
+        "when": "Sat Dec 12, abstract 426; press briefing 7:45 a.m. CT",
+        "lines": [
+          "Topline progression-free survival (PFS) for Tec-Tal vs standard care: hazard ratio (HR) 0.11, 95% confidence interval (CI) 0.08-0.16, p<0.0001.",
+          "Talquetamab plus pomalidomide arm: PFS HR 0.27, 95% CI 0.2-0.35; Tec-Tal cut the risk of death by 62% (overall survival HR 0.38).",
+          "795 patients randomized after 1 to 4 prior lines of therapy; was the top abstract in OncLive's pre-meeting poll."
+        ],
+        "url": "https://www.jnj.com/media-center/press-releases/tecvayli-talvey-reduced-the-risk-of-disease-progression-or-death-by-89-and-the-risk-of-death-by-62-in-earlier-line-relapsed-refractory-multiple-myeloma"
+      },
+      {
+        "title": "EXCALIBER-RRMM, iberdomide (Zenbexus) plus daratumumab and dexamethasone vs daratumumab, bortezomib and dexamethasone (Bristol Myers Squibb)",
+        "tickers": [
+          "BMY"
+        ],
+        "when": "Sat Dec 12, abstract 114; press briefing 7:45 a.m. CT",
+        "lines": [
+          "October topline: median PFS 42 months vs 20 months, a 51% reduction in risk of progression or death, n=800; HR CI not reported in sources seen.",
+          "ASH abstract adds PFS and minimal residual disease (MRD) data; BMY has more than 90 disclosures, including 24 oral presentations."
+        ],
+        "url": "https://www.hematology.org/News-and-Media/Press-Releases/2026/2026-ASH-Annual-Press-Program"
+      },
+      {
+        "title": "Bitopertin APOLLO phase 3 in erythropoietic protoporphyria (Disc Medicine)",
+        "tickers": [
+          "IRON"
+        ],
+        "when": "Tue Dec 15, 7:30-9:00 a.m., late-breaking session",
+        "lines": [
+          "Pain-free sunlight time up 12.2 hours/month vs placebo, 95% CI 5.0-19.5, p=0.001; n=183.",
+          "Blood protoporphyrin IX (the toxic metabolite) down 41.4% vs placebo, p<0.0001; phototoxic reaction rate ratio 0.29, 95% CI 0.16-0.52; dizziness 49.5%.",
+          "Supports FDA refiling after a complete response letter; new drug application (NDA) resubmission planned by end of 2026."
+        ],
+        "url": "https://www.targetedonc.com/view/ash-2026-late-breaking-abstracts-phase-3-results"
+      },
+      {
+        "title": "Etavopivat HIBISCUS phase 3 in sickle cell disease (Novo Nordisk)",
+        "tickers": [
+          "NVO"
+        ],
+        "when": "Tue Dec 15, 7:30-9:00 a.m., late-breaking session",
+        "lines": [
+          "Annual vaso-occlusive (pain) crisis rate ratio 0.73, 95% CI 0.57-0.95, p=0.0167; n=385.",
+          "Hemoglobin response at week 24: 48.7% vs 7.2%, p<0.0001; fatigue endpoint missed (p=0.0791), which stopped further formal testing.",
+          "Serious adverse events 13.6% vs 20.2%; liver adverse events 13.1% vs 11.4%; under FDA and EMA review."
+        ],
+        "url": "https://www.prnewswire.com/news-releases/novo-to-present-new-data-on-etavopivat-in-sickle-cell-disease-and-denecimig-in-hemophilia-a-at-the-american-society-of-hematology-2026-meeting-302958380.html"
+      },
+      {
+        "title": "MagnetisMM-32 and MagnetisMM-5, elranatamab (Elrexfio) in relapsed/refractory myeloma (Pfizer)",
+        "tickers": [
+          "PFE"
+        ],
+        "when": "MagnetisMM-32 Tue Dec 15 late-breaker; MagnetisMM-5 abstract 424, Sat Dec 12",
+        "lines": [
+          "MagnetisMM-32: PFS HR 0.41 vs investigator's choice in anti-CD38-exposed patients; CI and patient count not reported in sources seen.",
+          "Complete response or better: 42.6% vs 7.7%; cytokine release syndrome (an immune-overreaction side effect) was frequent, and severe infections were higher.",
+          "MagnetisMM-5, head-to-head vs daratumumab, pomalidomide and dexamethasone: figures not reported."
+        ],
+        "url": "https://www.targetedonc.com/view/ash-2026-late-breaking-abstracts-phase-3-results"
+      },
+      {
+        "title": "CELESTIMO, mosunetuzumab (Lunsumio) plus lenalidomide in relapsed follicular lymphoma (Roche)",
+        "tickers": [
+          "RHHBY"
+        ],
+        "when": "Tue Dec 15, 7:30-9:00 a.m., late-breaking abstract 1",
+        "lines": [
+          "Independently reviewed PFS HR 0.70, 95% CI 0.51-0.96, p=0.027; n=404; median not reached vs 41.1 months for rituximab plus lenalidomide.",
+          "Complete response 88.2% vs 64.0%, p<0.0001; overall survival HR 0.94, p=0.785 (no difference); severe infections 35.0% vs 17.4%."
+        ],
+        "url": "https://www.targetedonc.com/view/ash-2026-late-breaking-abstracts-phase-3-results"
+      },
+      {
+        "title": "EPCORE DLBCL-4, epcoritamab plus lenalidomide vs R-GemOx (rituximab, gemcitabine, oxaliplatin) in relapsed diffuse large B-cell lymphoma (Genmab, AbbVie)",
+        "tickers": [
+          "GMAB",
+          "ABBV"
+        ],
+        "when": "ASH press program, abstract 919; session time not confirmed",
+        "lines": [
+          "June topline: 60% (US) and 56% (outside US) lower risk of progression or death, depending on censoring rules; CI and patient count not reported.",
+          "Same lymphoma press session: BeOne (ONC) zanubrutinib MANGROVE plenary abstract 6 and ADC Therapeutics (ADCT) LOTIS-5 abstract 920; figures not reported."
+        ],
+        "url": "https://ca.finance.yahoo.com/news/phase-3-blood-cancer-data-145200557.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Targeted Oncology: ASH 2026 late-breaking abstracts summary",
+        "url": "https://www.targetedonc.com/view/ash-2026-late-breaking-abstracts-phase-3-results"
+      },
+      {
+        "label": "ASH 2026 press program",
+        "url": "https://www.hematology.org/News-and-Media/Press-Releases/2026/2026-ASH-Annual-Press-Program"
+      },
+      {
+        "label": "ASH online program: late-breaking abstracts session",
+        "url": "https://onlineprogram.hematology.org/session-details.aspx?sid=119600"
+      },
+      {
+        "label": "J&J MonumenTAL-6 topline press release",
+        "url": "https://www.jnj.com/media-center/press-releases/tecvayli-talvey-reduced-the-risk-of-disease-progression-or-death-by-89-and-the-risk-of-death-by-62-in-earlier-line-relapsed-refractory-multiple-myeloma"
+      },
+      {
+        "label": "HMP Global: MonumenTAL-6 patient count and overall survival HR",
+        "url": "https://www.hmpgloballearningnetwork.com/site/onc/videos/talquetamab-based-combinations-significantly-improve-outcomes-early-relapsed"
+      },
+      {
+        "label": "Biotech Today ASH 2026 preview (PR Newswire via Yahoo)",
+        "url": "https://ca.finance.yahoo.com/news/phase-3-blood-cancer-data-145200557.html"
+      },
+      {
+        "label": "Novo Nordisk ASH 2026 press release",
+        "url": "https://www.prnewswire.com/news-releases/novo-to-present-new-data-on-etavopivat-in-sickle-cell-disease-and-denecimig-in-hemophilia-a-at-the-american-society-of-hematology-2026-meeting-302958380.html"
+      },
+      {
+        "label": "Disc Medicine late-breaker announcement",
+        "url": "https://www.globenewswire.com/news-release/2026/12/07/3416349/0/en/disc-medicine-announces-late-breaking-oral-presentation-of-bitopertin-phase-3-apollo-data-at-68th-american-society-of-hematology-ash-annual-meeting.html"
+      }
+    ],
+    "caveat": "Tool limits blocked opening the abstracts, so oral session times (except the Dec 15 late-breakers and Dec 12 press briefings), the time zone for the late-breaking session, MagnetisMM-32 CI and patient count, and full MagnetisMM-5, DLBCL-4, MANGROVE and anito-cel results are unverified."
+  },
+  "model": "claude-opus-5-5",
+  "searches": 10,
+  "usage": {
+    "input_tokens": 58,
+    "output_tokens": 13149,
+    "cache_read_input_tokens": 868461,
+    "cache_creation_input_tokens": 53578
+  },
+  "posted_ts": "1796701946.134049",
+  "posted_on": "2026-12-08"
+}

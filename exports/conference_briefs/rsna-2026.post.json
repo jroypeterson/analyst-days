@@ -1,0 +1,191 @@
+{
+  "conference": "RSNA 2026",
+  "series": "rsna",
+  "phase": "post",
+  "generated_on": "2026-12-08",
+  "brief": {
+    "summary": [
+      "AI talk moved from finding disease to running the department: report drafting, AI agents and oversight of AI models.",
+      "RadNet's DeepHealth brought new FDA clearances, including the first 3D-mammogram five-year breast cancer risk AI; its ultrasound AI cut read time 37%.",
+      "Photon-counting CT and helium-free MRI were the big scanner trends, but several systems were works in progress, not U.S.-cleared products.",
+      "Registration fell to more than 35,000 from nearly 38,000, while exhibitors rose; staff shortages framed every technology pitch."
+    ],
+    "items": [
+      {
+        "title": "DeepHealth AI products: Mammo Risk, breast ultrasound AI, chest X-ray AI (RadNet)",
+        "tickers": [
+          "RDNT"
+        ],
+        "when": "",
+        "lines": [
+          "Mammo Risk FDA 510(k) clearance K262709 on November 23, 2026; predicts 3-, 4- and 5-year breast cancer risk; validated on more than 65,000 screening mammograms.",
+          "Breast ultrasound AI (clearance K260303): 37% less radiologist reading time and 8% higher sensitivity in a multi-reader study; confidence interval and p-value not reported.",
+          "Breast arterial calcification tool (a heart-risk marker seen on mammograms) cleared May 21, 2026 (K254131); also showed a one-stop platform combining AI, cloud image storage and reporting.",
+          "GE HealthCare and DeepHealth expanded their deal into X-ray and a thyroid AI suite on December 1, 2026; financial terms not reported."
+        ],
+        "url": "https://finance.yahoo.com/healthcare/articles/deephealth-showcases-one-intelligent-experience-140000519.html"
+      },
+      {
+        "title": "Connected precision care platform and mangaciclanol MRI contrast agent (GE HealthCare)",
+        "tickers": [
+          "GEHC"
+        ],
+        "when": "",
+        "lines": [
+          "Showed mid-stage (Phase 2) LUMINA trial results for mangaciclanol, an experimental manganese-based MRI contrast agent; endpoint, effect size and patient numbers not found in sources opened.",
+          "Added AI-driven automation, 3D image viewing and links to hospital image archives in its AW ONE software platform; figures not reported.",
+          "CEO Peter Arduini framed the pitch as linking scanners, contrast drugs, AI and cloud software for measurable customer results; no financial targets given.",
+          "Its 2025 photon-counting scanner, Photonova Spectra, was still awaiting FDA clearance then; its 2026 regulatory status was not confirmed in sources found."
+        ],
+        "url": "https://www.gehealthcare.com/en/about/newsroom/press-releases/ge-healthcare-showcases-innovations-advancing-connected-precision-care-at-rsna-2026"
+      },
+      {
+        "title": "Scanner launches: photon-counting CT and helium-free MRI (Siemens Healthineers, GE HealthCare, Philips, Canon, Fujifilm, Nanox)",
+        "tickers": [
+          "SHL",
+          "GEHC",
+          "PHG",
+          "7751.T",
+          "4901.T",
+          "NNOX"
+        ],
+        "when": "",
+        "lines": [
+          "The Imaging Wire named photon-counting CT scanners and more helium-free MRI as the two major scanner trends; unit numbers and pricing not reported.",
+          "One wrap-up said Siemens Healthineers, GE HealthCare, Philips and Canon all pushed photon-counting CT, with several systems shown as works in progress; figures not reported.",
+          "Fujifilm launched the FCT NexaOne CT scanner with AI image reconstruction; still awaiting FDA clearance, so not yet sold in the U.S.",
+          "Nanox showed Nanox.ARC X, an FDA-cleared 3D X-ray system, and an aortic valve calcium AI still in development; sales figures not reported."
+        ],
+        "url": "https://theimagingwire.com/2026/12/02/what-were-the-top-trends-from-rsna-2026/"
+      },
+      {
+        "title": "AI report drafting and AI agents (Qure.ai, United Imaging Intelligence, Sectra, Fujifilm, Jacobian)",
+        "tickers": [
+          "SECT-B.ST",
+          "4901.T"
+        ],
+        "when": "",
+        "lines": [
+          "Qure.ai (private) launched AI report drafting and a new version of its qTrack follow-up tracking platform on November 29, 2026; figures not reported.",
+          "United Imaging Intelligence (listed status not confirmed) showed uAI MedTuring, which drafts a report straight from images, and HubAgent, which coordinates dozens of AI agents; figures not reported.",
+          "Fujifilm's Synapse imaging software added an AI app store, AI-written report drafts and a smart worklist; Jacobian (private) highlighted AI-agent reporting; figures not reported.",
+          "The Imaging Wire said shake-ups among reporting-software companies open room for AI reporting, the trend with most productivity potential; no market size given."
+        ],
+        "url": "https://www.hospimedica.com/artificial-intelligence/articles/294815223/new-imaging-workflow-and-ai-report-drafting-tools-debut-at-rsna-2026.html"
+      },
+      {
+        "title": "AI coronary plaque analysis on heart CT, Cleerly PLAQUE (Cleerly, private)",
+        "tickers": [],
+        "when": "",
+        "lines": [
+          "FDA cleared the next version of Cleerly's AI plaque-measurement algorithm, trained on about 6,550 patients from 46 countries in the CONFIRM2 registry, about 50% women.",
+          "Every case also gets human review from more than 140 certified technologists and more than 10 heart-imaging physicians.",
+          "Its PARAMOUNT trial, presented at the American Heart Association 2026 meeting, improved diagnostic certainty and preventive treatment use; effect size and p-value not reported.",
+          "Cleerly briefed customers on 2027 Medicare and insurer payment for AI plaque analysis; payment amount not reported."
+        ],
+        "url": "https://www.morningstar.com/news/business-wire/20261124984560/cleerly-to-showcase-next-generation-fda-cleared-plaque-algorithm-at-rsna-2026"
+      },
+      {
+        "title": "Cancer screening studies: prostate MRI, breast and lung (academic studies, no company)",
+        "tickers": [],
+        "when": "",
+        "lines": [
+          "PROBASE prostate screening study: expert MRI radiologists caught more cancers than local radiologists, sensitivity 83% vs 69%; confidence interval and patient count not reported.",
+          "Prostate MRI AI matched radiologists in a 22-country study of more than 22,000 MRI scans, reported just before the meeting; effect size not reported.",
+          "Breast cancers found through screening were linked to lower death rates from any cause; hazard ratio not reported.",
+          "RSNA research news also covered breast tumor freezing (cryoablation) instead of surgery, and a knee-pain procedure after knee replacement; figures not reported."
+        ],
+        "url": "https://theimagingwire.com/2026/11/29/highlights-on-the-first-day-of-rsna-2026/"
+      },
+      {
+        "title": "Meeting size and AI exhibit area (Radiological Society of North America)",
+        "tickers": [],
+        "when": "",
+        "lines": [
+          "More than 35,000 people registered (preliminary), against nearly 38,000 at RSNA 2025.",
+          "Exhibitors rose to 770 companies from 720 at RSNA 2025.",
+          "The AI exhibit area covered about 52,000 square feet, with more than 100 companies showing AI.",
+          "RSNA's knee MRI AI contest drew 7,400 participants on 6,299 teams, with $77,000 in prizes."
+        ],
+        "url": "https://www.auntminnie.com/resources/conference/rsna/2026/news/16580135/rsna-2026-draws-more-than-35000-registered-attendees"
+      }
+    ],
+    "expert_minds": [
+      "Kate Hanneman, MD, who chairs RSNA's program committee, highlighted photon-counting CT, AI that combines images and text, finding extra disease on routine scans, low-field MRI, oversight of AI and theranostics.",
+      "Brian Casey of The Imaging Wire: rising scan volumes and too few radiologists mean AI must prove it saves time; AI is moving into workflow, reporting and agents.",
+      "The Imaging Wire also flagged AI oversight (drift and over-reliance), mammography AI near routine use, and heart CT plus whole-body MRI screening.",
+      "AuntMinnie's show coverage asked whether radiology AI has reached mainstream adoption, and called it a huge year for theranostics, with MRI safety still a live issue."
+    ],
+    "new_topics": [
+      "Oversight of AI models (monitoring performance drift and radiologist over-reliance) as a main program theme",
+      "AI that drafts radiology reports, amid shake-ups among reporting-software companies",
+      "AI that removes low-risk mammograms from radiologist review",
+      "Lower-cost low-field MRI as a way to widen access",
+      "First RSNA vibe coding hackathon (building prototypes with AI coding tools), the new Innovation Park, and AI coding agents used in the AI contest"
+    ],
+    "fading_topics": [
+      "Mobile X-ray units, the focus of RSNA 2025 X-ray launches, were not cited in the 2026 wrap-ups reviewed"
+    ],
+    "topics": [
+      "photon-counting CT",
+      "helium-free MRI",
+      "low-field MRI",
+      "AI report drafting",
+      "agentic AI",
+      "AI governance",
+      "radiologist workforce shortage",
+      "mammography AI risk prediction",
+      "autonomous mammography triage",
+      "cardiac CT plaque AI",
+      "opportunistic imaging",
+      "theranostics",
+      "prostate MRI AI",
+      "MRI safety"
+    ],
+    "sources": [
+      {
+        "label": "The Imaging Wire, Top Trends from RSNA 2026",
+        "url": "https://theimagingwire.com/2026/12/02/what-were-the-top-trends-from-rsna-2026/"
+      },
+      {
+        "label": "The Imaging Wire, RSNA 2026 Day 1 Highlights",
+        "url": "https://theimagingwire.com/2026/11/29/highlights-on-the-first-day-of-rsna-2026/"
+      },
+      {
+        "label": "AuntMinnie, RSNA 2026 attendance",
+        "url": "https://www.auntminnie.com/resources/conference/rsna/2026/news/16580135/rsna-2026-draws-more-than-35000-registered-attendees"
+      },
+      {
+        "label": "AuntMinnie, Week in Review RSNA 2026 round-up",
+        "url": "https://www.auntminnie.com/editors-note/article/16580149/week-in-review-rsna-2026-roundup"
+      },
+      {
+        "label": "RSNA, RSNA 2026 Trending Topics",
+        "url": "https://www.rsna.org/news/2026/november/rsna-2026-trending-topics"
+      },
+      {
+        "label": "RSNA 2026 Newsroom",
+        "url": "https://www.rsna.org/media/press/2026/newsroom"
+      },
+      {
+        "label": "Applied Radiology, Knee AI Challenge winners",
+        "url": "https://appliedradiology.com/news/rsna-announces-winners-of-2026-knee-abnormality-detection-ai-challenge"
+      },
+      {
+        "label": "DeepHealth (RadNet) RSNA 2026 press release",
+        "url": "https://finance.yahoo.com/healthcare/articles/deephealth-showcases-one-intelligent-experience-140000519.html"
+      }
+    ],
+    "caveat": "Search limits blocked Siemens Healthineers, Philips and Canon releases and GE's LUMINA trial data; the four-company photon-counting claim comes from one low-quality wrap-up; 2026 attendance is preliminary."
+  },
+  "model": "claude-opus-5-5",
+  "searches": 10,
+  "usage": {
+    "input_tokens": 38,
+    "output_tokens": 14501,
+    "cache_read_input_tokens": 356962,
+    "cache_creation_input_tokens": 56083
+  },
+  "posted_ts": "1796702099.585149",
+  "posted_on": "2026-12-08"
+}
