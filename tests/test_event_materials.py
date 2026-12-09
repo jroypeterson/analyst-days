@@ -46,3 +46,11 @@ def test_exactly_five_takeaways_or_nothing_is_written():
         em.takeaways_block(["one", "two", "three", "four"], date(2026, 12, 8), "")
     with pytest.raises(SystemExit):
         em.with_takeaways("legacy body with no generated block\n" + KEY, "x")
+
+
+def test_a_name_that_says_nothing_gets_ticker_year_and_event():
+    url = "https://s203.q4cdn.com/636242992/files/doc_events/2026/Dec/08/Press-Release.pdf"
+    assert em.filed_name(url, "jnj", "2026-12-08", "2026 Enterprise Business Review") == \
+        "JNJ 2026 2026 Enterprise Business Review press release.pdf"
+    kept = "https://s202.q4cdn.com/498171784/files/content_files/Avantor-2026-Investor-Day.pdf"
+    assert em.filed_name(kept, "AVTR", "2026-12-08", "Avantor Investor Day") == "Avantor-2026-Investor-Day.pdf"

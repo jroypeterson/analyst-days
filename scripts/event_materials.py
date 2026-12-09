@@ -30,6 +30,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import sys
 import tempfile
 from datetime import date, datetime, timedelta
@@ -50,7 +51,13 @@ WINDOW_DAYS = 21          # an event older than this is not picked up
 N_TAKEAWAYS = 5
 WORK_WAITING = 10         # exit code scripts/check_interactive_jobs.py reads as "due"
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
-                    "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"}
+                    "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      # Lilly's event site answers 403 to anything short of a browser's full header set.
+      "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,application/pdf,*/*;q=0.8",
+      "Accept-Language": "en-US,en;q=0.9", "Upgrade-Insecure-Requests": "1",
+      "sec-ch-ua": '"Chromium";v="131", "Not_A Brand";v="24"', "sec-ch-ua-mobile": "?0",
+      "sec-ch-ua-platform": '"Windows"', "Sec-Fetch-Dest": "document",
+      "Sec-Fetch-Mode": "navigate", "Sec-Fetch-Site": "none"}
 _KEY = re.compile(re.escape(tt.KEY_MARKER) + r"([^|\s]+)\|([^|\s]+)\|(\d{4}-\d\d-\d\d)\|(\d{4}-\d\d-\d\d)?")
 _DOCS = re.compile(r"^company\s*docs?$", re.I)
 
@@ -96,17 +103,23 @@ def feed_materials(ticker: str, day: str) -> list[dict]:
     resp.raise_for_status()
     wanted = datetime.strptime(day, "%Y-%m-%d").strftime("%m/%d/%Y")
     out, seen = [], set()
-    for item in resp.json()["GetEventListResult"]:
-        if not str(item.get("StartDate", "")).startswith(wanted):
-            continue
-        if company_sources.event_title_kind(item.get("Title") or "") == ("", ""):
-            continue
-        files = [(a.get("Title") or "Document", a.get("Url")) for a in item.get("Attachments") or []]
-        files.append(("Document", item.get("DocumentPath")))
-        for title, link in files:
+    same_day = [i for i in resp.json()["GetEventListResult"]
+                if str(i.get("StartDate", "")).startswith(wanted)]
+    named = [i for i in same_day
+             if company_sources.event_title_kind(i.get("Title") or "") != ("", "")]
+    # J&J calls its day an "Enterprise Business Review": when no title names a marquee
+    # day, take what the company put on its calendar for that date and say which entry.
+    for item in named or same_day:
+        print(f"calendar entry: {item.get('Title')}")
+        files = [(a.get("Title") or "Document", a.get("Url"), a.get("DocumentType") == "file")
+                 for a in item.get("Attachments") or []]
+        files.append(("Document", item.get("DocumentPath"), True))
+        for title, link, is_file in files:
             if link and link not in seen:
                 seen.add(link)
-                out.append({"title": title, "url": link})
+                # an "online" attachment is a web page (J&J's microsite), never a file to save
+                out.append({"title": title if is_file else f"{title} (link only, not downloaded)",
+                            "url": link, "link_only": not is_file, "event": item.get("Title") or ""})
         webcast = (item.get("WebCastLink") or "").strip()
         if webcast:
             out.append({"title": "Webcast (link only, not downloaded)", "url": webcast, "link_only": True})
@@ -133,13 +146,45 @@ def company_docs_folder(ticker: str, company: str, root: Path = COVERAGE_ROOT) -
     return made
 
 
-def download(url: str, into: Path) -> Path:
-    name = re.sub(r'[<>:"/\\|?*]', "_", unquote(Path(urlsplit(url).path).name)) or "document"
+_SAYS_NOTHING = re.compile(r"^(press[-_ ]?release|presentation|slides|document|transcript|default|final)$", re.I)
+_BAD_CHARS = re.compile(r'[<>:"/\\|?*]')
+
+
+def filed_name(url: str, ticker: str, day: str, event: str) -> str:
+    """The downloaded name, unless it names nothing (CONVENTIONS 4b): then
+    `<TICKER> <year> <event> <what it is>.<ext>`."""
+    name = _BAD_CHARS.sub("_", unquote(Path(urlsplit(url).path).name)) or "document"
+    stem, ext = os.path.splitext(name)
+    if _SAYS_NOTHING.match(stem):
+        what = stem.replace("-", " ").replace("_", " ").lower()
+        label = _BAD_CHARS.sub("", event).strip() or "analyst day"
+        name = f"{ticker.upper()} {day[:4]} {label} {what}{ext}"
+    return name
+
+
+def download(url: str, into: Path, name: str) -> Path:
     resp = requests.get(url, headers=UA, timeout=120)
-    resp.raise_for_status()
-    body = resp.content
+    if resp.status_code == 403 and shutil.which("curl"):
+        # Measured 2026-12-08 on Lilly's site: the same headers get 403 from
+        # `requests` and 200 from curl, so the block reads the connection, not the headers.
+        argv = ["curl", "-sL", "--fail", "--max-time", "180"]
+        origin = "{0.scheme}://{0.netloc}/".format(urlsplit(url))
+        # the request that worked looked like a click from the site's own page
+        like_a_click = dict(UA, **{"Referer": origin, "Sec-Fetch-Site": "same-origin",
+                                   "Accept-Encoding": "identity"})
+        for key, value in like_a_click.items():
+            argv += ["-H", f"{key}: {value}"]
+        done = subprocess.run(argv + [url], capture_output=True)
+        if done.returncode:
+            raise SystemExit(f"download refused (HTTP 403, and curl exit {done.returncode}): {url}")
+        body = done.stdout
+    else:
+        resp.raise_for_status()
+        body = resp.content
     if not body:
         raise SystemExit(f"empty download: {url}")
+    if not os.path.splitext(name)[1] and body.startswith(b"%PDF"):
+        name += ".pdf"          # `/static-files/<uuid>` carries no extension
     if name.lower().endswith(".pdf") and not body.startswith(b"%PDF"):
         raise SystemExit(f"not a PDF (the site answered with something else): {url}")
     path = into / name
@@ -159,7 +204,10 @@ def pdf_text(path: Path, out: Path) -> int:
 def cmd_fetch(args) -> int:
     ev = _find(args.ticker, args.date)
     items = [m for m in feed_materials(ev["ticker"], ev["start"])]
-    items += [{"title": "Document", "url": u} for u in args.url]
+    for u in args.url:          # `--url URL`, or `--url "File name=URL"` when the URL names nothing
+        name, sep, link = u.partition("=http")
+        items.append({"title": "Document", "url": "http" + link, "name": name.strip()} if sep
+                     else {"title": "Document", "url": u})
     files = [m for m in items if not m.get("link_only")]
     for m in items:
         if m.get("link_only"):
@@ -171,7 +219,9 @@ def cmd_fetch(args) -> int:
     docs = company_docs_folder(ev["ticker"], ev["company"])
     work = Path(tempfile.mkdtemp(prefix=f"materials_{ev['ticker']}_"))
     for m in files:
-        got = download(m["url"], work)
+        name = (_BAD_CHARS.sub("_", m["name"]) if m.get("name")
+                else filed_name(m["url"], ev["ticker"], ev["start"], m.get("event", "")))
+        got = download(m["url"], work, name)
         dest = docs / got.name
         if dest.exists() and dest.stat().st_size == got.stat().st_size:
             print(f"already filed: {dest}")

@@ -105,6 +105,17 @@ strategic changes or updates or reiteration of what the strategy is."*
   100 mapped names) or explicit `--url`s, and files them under their downloaded
   names in `<Ticker>_<Name>\Company Docs\` (`downloads_mover/CONVENTIONS.md` 4b),
   never overwriting a different file of the same name.
+- Learned on the first five (2026-12-08: AVTR, IQV, JNJ, ARE, LLY). When no calendar
+  title names a marquee day, `fetch` takes the company's same-day entry and prints
+  its title (J&J: "Enterprise Business Review"). An "online" attachment is a web page
+  and is printed as a link, never saved. A file name that says nothing
+  (`Press-Release.pdf`) becomes `<TICKER> <year> <event> press release.pdf`; a URL
+  with no file name (`/static-files/<uuid>`) is passed as `--url "File name=URL"`.
+  Lilly's event site answers 403 to `requests` and 200 to curl with a browser's full
+  headers plus a same-site Referer, so `download` falls back to curl on a 403; its
+  file list still had to be read in Chrome. Alexandria's deck was found through
+  `/feed/Presentation.svc/GetPresentationList` on its Q4 site, which `fetch` does
+  not query yet.
 - **Exactly five bullets, written from the materials with page references**, never
   from memory or press coverage. They go FIRST in the description, under
   `Takeaways (materials read <date>)`; `ticktick.write_task` keeps everything above
