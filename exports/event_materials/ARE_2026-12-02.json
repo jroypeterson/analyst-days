@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "ticker": "ARE",
+  "company": "Alexandria Real Estate Equities Inc",
+  "event_type": "investor_day",
+  "start": "2026-12-02",
+  "end": "2026-12-02",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://www.are.com/fs/InvestorDay2026.pdf",
+      "file": "InvestorDay2026.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-08"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "https://fiscal.ai/company/NYSE_ARE/investor-relations/724093/",
+      "file": "ARE 2026-12-02 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-08"
+    },
+    {
+      "kind": "press_release",
+      "status": "link",
+      "title": "8-K filed 2026-12-02 (deck as Ex. 99.1; 2026 update and 2027 guidance as Ex. 99.2)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1035443/000103544326000084/0001035443-26-000084-index.htm",
+      "file": "",
+      "source": "SEC",
+      "detail": "Ex. 99.2 not downloaded",
+      "checked": "2026-12-08"
+    },
+    {
+      "kind": "webcast",
+      "status": "none",
+      "title": "",
+      "url": "",
+      "file": "",
+      "source": "",
+      "detail": "replay not looked for",
+      "checked": "2026-12-08"
+    }
+  ],
+  "takeaways": [
+    "2027 guidance: funds from operations per share (diluted, as adjusted) of $4.50-5.00, midpoint $4.75 (deck p.136)",
+    "Leverage: net debt and preferred stock to adjusted EBITDA guided to 6.1x-6.9x for 4Q27 annualized (midpoint 6.5x, flat on the 4Q26 projected midpoint); stated intermediate-term goal is the mid-5x range beyond 2027; fixed-charge coverage 3.0x-3.5x; liquidity $4.6B (p.111-112)",
+    "Occupancy is guided down before it recovers: 87.0% at end-2026 to 85.0% at end-2027 (83-85% during the year) on 1.4M RSF of key lease expirations with downtime, with a directional improvement in 2028; 2027 leasing volume projected at 3.5-4.5M RSF (p.113-116)",
+    "Capital plan: 2026 dispositions and partial-interest sales midpoint cut from $1,900M (Oct 26) to $1,150M, or $1,800M including a $650M joint-venture sale now expected in early 1Q27; common dividend $2.88 a share annualized at a 47% FFO payout; buyback called attractive ($42 share price vs $70 average sell-side NAV) but the balance sheet comes first (p.108, p.129, p.134)",
+    "Strategy restated as a seven-point \"path forward\": targeted leverage, cost-efficient capital from land and non-core sales, steady occupancy and NOI improvement, managing G&A, lower capital spend, an opportunistic buyback, and future growth focused on Megacampus investment (p.6, p.110)"
+  ],
+  "takeaways_read": "2026-12-08"
+}

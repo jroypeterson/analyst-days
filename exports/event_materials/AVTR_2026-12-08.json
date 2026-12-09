@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "ticker": "AVTR",
+  "company": "Avantor, Inc.",
+  "event_type": "investor_day",
+  "start": "2026-12-08",
+  "end": "2026-12-08",
+  "materials": [
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Webcast",
+      "url": "https://app.webinar.net/23zNVW7V1O0",
+      "file": "",
+      "source": "company calendar",
+      "detail": "",
+      "checked": "2026-12-08"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Presentation",
+      "url": "https://s202.q4cdn.com/498171784/files/content_files/Avantor-2026-Investor-Day.pdf",
+      "file": "Avantor-2026-Investor-Day.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-08"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "https://fiscal.ai/company/NYSE_AVTR/investor-relations/762884/",
+      "file": "AVTR 2026-12-08 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-08"
+    },
+    {
+      "kind": "press_release",
+      "status": "link",
+      "title": "8-K filed 2026-12-08 (Regulation FD, with exhibits)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1722482/000094787126001094/0000947871-26-001094-index.htm",
+      "file": "",
+      "source": "SEC",
+      "detail": "exhibits not downloaded",
+      "checked": "2026-12-08"
+    }
+  ],
+  "takeaways": [
+    "New medium-term framework for 2028 and after (organic, before M&A and buybacks): 3-5% revenue growth, +25-50 bps adj. EBITDA margin a year, 6-10% adj. EPS growth a year (deck p.24, p.91)",
+    "2026 is the stated baseline (guidance: organic growth +0.75% to +1.25%, adj. EBITDA margin down 100-150 bps, adj. EPS down 8-10%); 2027 is a bridge year with faster growth, margin expansion and EPS growth, formal 2027 guidance on the Q4 call (p.91)",
+    "Growth algorithm: VWR at or above its ~2-3% market, BMP at or above its ~4-6% market; margin from gross margin +5-15 bps, SG&A leverage +15-25 bps, mix +5-10 bps; assumes current end markets persist and excludes any AI, Europe-recovery or onshoring upside (p.92-94)",
+    "Cash and capital: more than $1.5B cumulative free cash flow 2027-2029 at ~90% conversion, capex rising to ~$200M a year; adj. net leverage below 3.0x by end of 2026; opportunistic buybacks; bolt-on M&A only once Revival milestones are on track (p.95-97)",
+    "Strategy is the \"Revival\" program: integrate and simplify Avantor around two segments (VWR and BMP) with five pillars - manufacturing and supply-chain investment, talent, simplification, portfolio optimization, go-to-market; roadmap 2026 strengthen foundation, 2027 build momentum, 2028+ outperform (p.16-17, p.23)"
+  ],
+  "takeaways_read": "2026-12-08"
+}

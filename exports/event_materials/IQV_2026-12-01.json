@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "ticker": "IQV",
+  "company": "IQVIA Holdings Inc.",
+  "event_type": "investor_day",
+  "start": "2026-12-01",
+  "end": "2026-12-01",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Presentation",
+      "url": "https://s201.q4cdn.com/580005511/files/content_files/IQVIA-ID-2026-_-POSTING.pdf",
+      "file": "IQVIA-ID-2026-_-POSTING.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-08"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "https://fiscal.ai/company/NYSE_IQV/investor-relations/783694/",
+      "file": "IQV 2026-12-01 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-08"
+    },
+    {
+      "kind": "press_release",
+      "status": "none",
+      "title": "",
+      "url": "",
+      "file": "",
+      "source": "",
+      "detail": "no 8-K filed 2026-11-30 to 2026-12-08; company news page not checked",
+      "checked": "2026-12-08"
+    },
+    {
+      "kind": "webcast",
+      "status": "none",
+      "title": "",
+      "url": "",
+      "file": "",
+      "source": "",
+      "detail": "no webcast link on the company's calendar entry; replay not looked for",
+      "checked": "2026-12-08"
+    }
+  ],
+  "takeaways": [
+    "Long-term annual framework: revenue growth 6-10% at constant currency, reported margin expansion of up to 40 bps a year, adjusted diluted EPS growth high-single to low-double digit (deck p.31)",
+    "Growth algorithm for the 6-10%: 3-5% from long-term R&D and SG&A spend, ~1% from the outsourcing trend, 1-2% from market gains, 1-2% from M&A (p.22)",
+    "2027 preliminary framework: revenue $18,500-18,750M (~7-9% at constant currency, with ~100 bps FX headwind and ~150 bps from M&A), adj. EBITDA $4,300-4,380M (margin up 0-20 bps), adj. diluted EPS $13.95-14.35 (~8-11%); acceleration in both Clinical and Commercial segments (p.30)",
+    "Track record cited as the base: 2016 pro forma to 2026 guidance midpoint, revenue $9,179M to $17,425M (7.1% constant-currency CAGR), adj. diluted EPS $3.91 to $12.95 (12.7% CAGR); 2026 margin +60 bps operationally, ~190 bps productivity gains offset by mix, pass-through and currency (p.4, p.7, p.28)",
+    "Strategy restated around scale plus AI: ~$280B addressable opportunity (R&D Solutions ~$110B, Commercial ~$105B, Healthcare ~$65B), IQVIA.ai agents built on proprietary data and said to be in use at all top-20 pharma, largest global CRO; segments now reported as Clinical and Commercial (p.9, p.20, p.32)"
+  ],
+  "takeaways_read": "2026-12-08"
+}

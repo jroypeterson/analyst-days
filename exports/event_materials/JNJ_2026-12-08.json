@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "ticker": "JNJ",
+  "company": "Johnson & Johnson",
+  "event_type": "investor_day",
+  "start": "2026-12-08",
+  "end": "2026-12-08",
+  "materials": [
+    {
+      "kind": "other",
+      "status": "link",
+      "title": "Microsite",
+      "url": "https://jnjbusinessreview.q4ir.com/home/default.aspx",
+      "file": "",
+      "source": "company calendar",
+      "detail": "",
+      "checked": "2026-12-08"
+    },
+    {
+      "kind": "press_release",
+      "status": "filed",
+      "title": "Press Release",
+      "url": "https://s203.q4cdn.com/636242992/files/doc_events/2026/Dec/08/Press-Release.pdf",
+      "file": "JNJ 2026 Johnson & Johnson 2026 Enterprise Business Review press release.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-08"
+    },
+    {
+      "kind": "transcript",
+      "status": "not_posted",
+      "title": "",
+      "url": "",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "listed on Fiscal.ai as 'Investor update' with audio but no text yet",
+      "checked": "2026-12-08"
+    },
+    {
+      "kind": "press_release",
+      "status": "link",
+      "title": "8-K filed 2026-12-08 (Regulation FD, with exhibits)",
+      "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/0000200406-26-000207-index.htm",
+      "file": "",
+      "source": "SEC",
+      "detail": "",
+      "checked": "2026-12-08"
+    },
+    {
+      "kind": "deck",
+      "status": "not_posted",
+      "title": "",
+      "url": "",
+      "file": "",
+      "source": "",
+      "detail": "release says presentations will be on the Enterprise Business Review site; none there when read",
+      "checked": "2026-12-08"
+    }
+  ],
+  "takeaways": [
+    "New long-term sales outlook: enterprise operational sales CAGR of 7-9% for 2026-2032 (7-9% for 2026-2029, 6.5-8.5% for 2029-2032), with double-digit operational growth expected in 2029 (press release p.1)",
+    "Innovative Medicine: 7-9% CAGR for 2026-2032 to exceed $100B annual sales by 2032; 17+ assets with $5B+ peak-year sales potential, four above $15B (Darzalex Faspro, Tremfya, Icotyde, ramantamig); 50+ novel therapies and line extensions by 2032 (p.1-2)",
+    "MedTech: 5-7% CAGR for 2026-2032; nine platforms above $2B annual sales by 2032 versus four today, including Robotics & Digital anchored by OTTAVA; ~50% of sales from markets growing more than 7% by 2032; focus on Cardiovascular, Surgery, Vision (p.2)",
+    "2027 guidance: operational sales growth 5-6% (6-7% excluding the 53rd week); adjusted EPS $10.90-11.10, +7.8% at the midpoint after ~$1.43 dilution from the Firefly Bio, Sail Biomedicines and Ollin Biosciences deals and $0.25 currency; +5.9% excluding the deals (p.2)",
+    "Capital and strategy: free cash flow projected to reach $30B in 2029; priorities restated as R&D investment, annual dividend growth and business development; strategy is to concentrate both segments on higher-growth, higher-innovation areas (p.2)"
+  ],
+  "takeaways_read": "2026-12-08"
+}

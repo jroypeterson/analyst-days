@@ -49,6 +49,15 @@ COVERAGE_ROOT = Path.home() / "Dropbox" / "Companies_Stocks_Sectors_Ratings_Cove
 FEED_MAP = ROOT / "src" / "discovery" / "ir_event_feeds.json"
 WINDOW_DAYS = 21          # an event older than this is not picked up
 N_TAKEAWAYS = 5
+# One JSON record per processed event: what the company provided, what was filed,
+# the takeaways. Committed, so it is also the history of days already processed.
+MANIFEST_DIR = ROOT / "exports" / "event_materials"
+TRANSCRIPT_OVERDUE_DAYS = 7     # JP 2026-12-08: none a week after the event -> make our own from the audio
+TRANSCRIPT_WINDOW_DAYS = 60     # stop asking about a transcript after this
+KIND_LABELS = {"deck": "Deck", "press_release": "Press release", "transcript": "Transcript",
+               "webcast": "Webcast / replay", "other": "Other"}
+EXPECTED = ("deck", "press_release", "transcript", "webcast")   # every event gets a line for each
+STATUSES = ("filed", "link", "not_posted", "none")
 WORK_WAITING = 10         # exit code scripts/check_interactive_jobs.py reads as "due"
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                     "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -77,17 +86,104 @@ def parse_task(task: dict) -> dict | None:
             "task": task}
 
 
-def pending(tasks: list[dict], today: date) -> list[dict]:
-    """Events whose last day is today or earlier (within WINDOW_DAYS), no takeaways yet."""
+def manifest_path(ticker: str, start: str, root: Path | None = None) -> Path:
+    return (root or MANIFEST_DIR) / f"{ticker.upper()}_{start}.json"
+
+
+def load_manifest(ev: dict, root: Path | None = None) -> dict:
+    path = manifest_path(ev["ticker"], ev["start"], root)
+    if path.exists():
+        return json.loads(path.read_text(encoding="utf-8"))
+    return {"schema_version": 1, "ticker": ev["ticker"], "company": ev["company"],
+            "event_type": ev["event_type"], "start": ev["start"], "end": ev["end"],
+            "materials": [], "takeaways": [], "takeaways_read": None}
+
+
+def save_manifest(m: dict, root: Path | None = None) -> Path:
+    path = manifest_path(m["ticker"], m["start"], root)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(m, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    return path
+
+
+def record(m: dict, kind: str, status: str, on: date, title: str = "", url: str = "",
+           file: str = "", source: str = "", detail: str = "") -> None:
+    """Add or replace one material. A kind's 'not posted' / 'none' line is dropped
+    the moment a real item of that kind arrives, and replaced by a newer check."""
+    if kind not in KIND_LABELS or status not in STATUSES:
+        raise SystemExit(f"unknown kind/status: {kind}/{status}")
+    item = {"kind": kind, "status": status, "title": title, "url": url, "file": file,
+            "source": source, "detail": detail, "checked": on.isoformat()}
+    absent = ("not_posted", "none")
+    same = lambda o: o["kind"] == kind and (
+        o["status"] in absent or status in absent or (o["file"], o["url"]) == (file, url))
+    if status in absent and any(o["kind"] == kind and o["status"] not in absent for o in m["materials"]):
+        return                                  # we hold the real thing; never downgrade it
+    m["materials"] = [o for o in m["materials"] if not same(o)] + [item]
+
+
+def guess_kind(title: str, name: str) -> str:
+    text = f"{title} {name}".lower()
+    if "transcript" in text:
+        return "transcript"
+    if "press" in text or "release" in text or "news" in text:
+        return "press_release"
+    if "webcast" in text or "replay" in text:
+        return "webcast"
+    return "deck" if name.lower().endswith((".pdf", ".pptx")) else "other"
+
+
+def has_transcript(m: dict) -> bool:
+    return any(o["kind"] == "transcript" and o["status"] == "filed" for o in m["materials"])
+
+
+def transcript_closed(m: dict) -> bool:
+    """Filed, or explicitly recorded as never coming (`mark --status none`)."""
+    return any(o["kind"] == "transcript" and o["status"] in ("filed", "none") for o in m["materials"])
+
+
+def days_since(m_or_ev: dict, today: date) -> int:
+    return (today - date.fromisoformat(m_or_ev["end"])).days
+
+
+def pending(tasks: list[dict], today: date, root: Path | None = None) -> list[dict]:
+    """Held events that still owe something, each with a `reason`:
+    no takeaways yet (within WINDOW_DAYS), or takeaways written but no transcript
+    filed (within TRANSCRIPT_WINDOW_DAYS; `overdue` from TRANSCRIPT_OVERDUE_DAYS)."""
     out = []
     for task in tasks:
         ev = parse_task(task)
-        if ev is None or ev["has_takeaways"]:
+        if ev is None:
             continue
-        last = date.fromisoformat(ev["end"])
-        if today - timedelta(days=WINDOW_DAYS) <= last <= today:
-            out.append(ev)
+        age = days_since(ev, today)
+        if age < 0:
+            continue
+        m = load_manifest(ev, root)
+        if not ev["has_takeaways"]:
+            if age <= WINDOW_DAYS:
+                out.append(dict(ev, reason="no takeaways yet", overdue=False, checked_today=False))
+        elif age <= TRANSCRIPT_WINDOW_DAYS:
+            # Anything recorded "not posted yet" keeps the event open (J&J's slides),
+            # and so does a transcript nobody has recorded at all.
+            waiting = [o for o in m["materials"] if o["status"] == "not_posted"]
+            no_transcript = not transcript_closed(m)
+            if not waiting and not no_transcript:
+                continue
+            checks = [o["checked"] for o in waiting]
+            if no_transcript and not any(o["kind"] == "transcript" for o in waiting):
+                checks.append("")                       # never looked for
+            overdue = no_transcript and age >= TRANSCRIPT_OVERDUE_DAYS
+            owed = sorted({KIND_LABELS[o["kind"]].lower() for o in waiting} | ({"transcript"} if no_transcript else set()))
+            out.append(dict(ev, overdue=overdue, checked_today=min(checks) == today.isoformat(), reason=(
+                f"no transcript {age} days after the event - make our own from the audio" if overdue
+                else f"{' and '.join(owed)} not posted yet ({age} days after the event)")))
     return sorted(out, key=lambda e: (e["start"], e["ticker"]))
+
+
+def work_waiting(rows: list[dict]) -> bool:
+    """Something to do TODAY: takeaways owed, a transcript not yet looked for today,
+    or a transcript overdue (stays due until one is filed or ruled out)."""
+    return any(not r["checked_today"] or r["overdue"] for r in rows)
 
 
 def feed_materials(ticker: str, day: str) -> list[dict]:
@@ -209,10 +305,15 @@ def cmd_fetch(args) -> int:
         items.append({"title": "Document", "url": "http" + link, "name": name.strip()} if sep
                      else {"title": "Document", "url": u})
     files = [m for m in items if not m.get("link_only")]
+    manifest, today = load_manifest(ev), date.today()
     for m in items:
         if m.get("link_only"):
             print(f"{m['title']}: {m['url']}")
+            title = m["title"].replace(" (link only, not downloaded)", "")
+            record(manifest, guess_kind(title, "") if "webcast" in title.lower() else "other",
+                   "link", today, title=title, url=m["url"], source="company calendar")
     if not files:
+        save_manifest(manifest)
         print(f"No files on the company's calendar entry for {ev['ticker']} {ev['start']}. "
               "Find the deck / release by hand and pass each with --url.")
         return 1
@@ -222,28 +323,102 @@ def cmd_fetch(args) -> int:
         name = (_BAD_CHARS.sub("_", m["name"]) if m.get("name")
                 else filed_name(m["url"], ev["ticker"], ev["start"], m.get("event", "")))
         got = download(m["url"], work, name)
-        dest = docs / got.name
-        if dest.exists() and dest.stat().st_size == got.stat().st_size:
-            print(f"already filed: {dest}")
-        elif dest.exists():
-            raise SystemExit(f"a different file is already at {dest}; not overwritten")
-        else:
-            shutil.copy2(got, dest)
-            print(f"filed: {dest}  ({got.stat().st_size / 1e6:.1f} MB)")
+        print(file_into(docs, got))
+        record(manifest, m.get("kind") or guess_kind(m.get("title", ""), got.name), "filed", today,
+               title=m.get("title", ""), url=m["url"], file=got.name, source="company")
         if got.suffix.lower() == ".pdf":
             text = work / (got.stem + ".txt")
             print(f"text for reading: {text}  ({pdf_text(got, text)} pages)")
+    save_manifest(manifest)
+    refresh(ev, manifest)
     return 0
 
 
-def takeaways_block(lines: list[str], on: date, filed: str) -> str:
+def file_into(docs: Path, got: Path) -> str:
+    """Copy into Company Docs; never overwrite a different file of the same name."""
+    dest = docs / got.name
+    if dest.exists() and dest.stat().st_size == got.stat().st_size:
+        return f"already filed: {dest}"
+    if dest.exists():
+        raise SystemExit(f"a different file is already at {dest}; not overwritten")
+    shutil.copy2(got, dest)
+    return f"filed: {dest}  ({got.stat().st_size / 1e6:.1f} MB)"
+
+
+def cmd_add(args) -> int:
+    """A file already on this PC (a transcript saved from Fiscal.ai, one we made)."""
+    ev = _find(args.ticker, args.date)
+    src = Path(args.file)
+    if not src.is_file() or not src.stat().st_size:
+        raise SystemExit(f"no such file, or empty: {src}")
+    work = Path(tempfile.mkdtemp(prefix=f"materials_{ev['ticker']}_"))
+    got = work / _BAD_CHARS.sub("_", args.name or src.name)
+    shutil.copy2(src, got)
+    print(file_into(company_docs_folder(ev["ticker"], ev["company"]), got))
+    manifest = load_manifest(ev)
+    record(manifest, args.kind, "filed", date.today(), title=args.title, url=args.url,
+           file=got.name, source=args.source)
+    save_manifest(manifest)
+    refresh(ev, manifest)
+    return 0
+
+
+def cmd_mark(args) -> int:
+    """Record a link, or that something is not posted yet / was never provided."""
+    ev = _find(args.ticker, args.date)
+    manifest = load_manifest(ev)
+    record(manifest, args.kind, args.status, date.today(), title=args.title, url=args.url,
+           source=args.source, detail=args.detail)
+    save_manifest(manifest)
+    refresh(ev, manifest)
+    return 0
+
+
+def clean_takeaways(lines: list[str]) -> list[str]:
     bullets = [ln.strip().lstrip("-*• ").strip() for ln in lines if ln.strip()]
     if len(bullets) != N_TAKEAWAYS:
         raise SystemExit(f"need exactly {N_TAKEAWAYS} takeaways, got {len(bullets)}")
-    body = [f"{tt.TAKEAWAYS_HEADER} (materials read {on.isoformat()})"]
-    body += [f"- {b}" for b in bullets]
-    if filed:
-        body.append(f"- Materials: {filed}")
+    return bullets
+
+
+def material_lines(m: dict, today: date) -> list[str]:
+    """One line per thing the company provided, and one for each EXPECTED kind even
+    when there is nothing: a missing transcript is stated, never left out."""
+    age, out = days_since(m, today), []
+    for kind in list(EXPECTED) + ["other"]:
+        label = KIND_LABELS[kind]
+        items = [o for o in m["materials"] if o["kind"] == kind]
+        if not items and kind == "other":
+            continue
+        if not items:
+            items = [{"status": "not_posted" if kind == "transcript" else "none", "checked": "",
+                      "title": "", "url": "", "file": "", "source": "", "detail": ""}]
+        for o in items:
+            via = f" ({o['source']})" if o["source"] and o["source"] != "company" else ""
+            extra = f" - {o['detail']}" if o["detail"] else ""
+            when = f"checked {o['checked']}" if o["checked"] else "not checked"
+            name = o["title"] or label
+            if o["status"] == "filed":
+                out.append(f"- {label}: filed - {o['file']}{via}{extra}")
+            elif o["status"] == "link":
+                out.append(f"- {label}: [{name}]({o['url']}){extra}")
+            elif o["status"] == "none":
+                out.append(f"- {label}: none provided ({when}){extra}")
+            elif kind == "transcript" and age >= TRANSCRIPT_OVERDUE_DAYS:
+                out.append(f"- {label}: NONE posted {age} days after the event ({when}) - "
+                           f"to be made from the webcast audio{extra}")
+            else:
+                out.append(f"- {label}: not posted yet ({when}, {age} days after the event){extra}")
+    return out
+
+
+def render_block(m: dict, today: date) -> str:
+    """What sits above the generated `- Company:` block: takeaways, then materials."""
+    if len(m["takeaways"]) != N_TAKEAWAYS:
+        raise SystemExit(f"need exactly {N_TAKEAWAYS} takeaways, got {len(m['takeaways'])}")
+    body = [f"{tt.TAKEAWAYS_HEADER} (materials read {m['takeaways_read']})"]
+    body += [f"- {b}" for b in m["takeaways"]]
+    body += ["", "Materials from the day"] + material_lines(m, today)
     return "\n".join(body) + "\n\n"
 
 
@@ -254,15 +429,34 @@ def with_takeaways(content: str, block: str) -> str:
     return block + content[top:]
 
 
-def cmd_takeaways(args) -> int:
-    ev = _find(args.ticker, args.date)
-    lines = Path(args.file).read_text(encoding="utf-8").splitlines()
-    block = takeaways_block(lines, date.today(), args.filed)
+def refresh(ev: dict, manifest: dict) -> bool:
+    """Rewrite the task's top block from the manifest. Nothing is written before
+    the takeaways exist: materials alone never mark an event as processed."""
+    if not manifest["takeaways"]:
+        return False
     task = dict(ev["task"])
-    task["content"] = with_takeaways(task.get("content") or "", block)
+    task["content"] = with_takeaways(task.get("content") or "", render_block(manifest, date.today()))
+    if task["content"] == ev["task"].get("content"):
+        return False
     resp = requests.post(f"{tt.API_BASE}/task/{task['id']}", headers=tt._headers(), json=task, timeout=15)
     tt._check(resp, f"update task {task['id']}")
-    print(f"takeaways written to: {task['title']}")
+    print(f"TickTick updated: {task['title']}")
+    return True
+
+
+def cmd_takeaways(args) -> int:
+    ev = _find(args.ticker, args.date)
+    manifest = load_manifest(ev)
+    manifest["takeaways"] = clean_takeaways(Path(args.file).read_text(encoding="utf-8").splitlines())
+    manifest["takeaways_read"] = date.today().isoformat()
+    save_manifest(manifest)
+    refresh(ev, manifest)
+    return 0
+
+
+def cmd_refresh(args) -> int:
+    ev = _find(args.ticker, args.date)
+    refresh(ev, load_manifest(ev))
     return 0
 
 
@@ -290,15 +484,29 @@ def main(argv=None) -> int:
     f.add_argument("ticker"); f.add_argument("date"); f.add_argument("--url", action="append", default=[])
     t = sub.add_parser("takeaways")
     t.add_argument("ticker"); t.add_argument("date"); t.add_argument("--file", required=True)
-    t.add_argument("--filed", default="", help="where the files went, shown as the last bullet")
+    r = sub.add_parser("refresh")
+    r.add_argument("ticker"); r.add_argument("date")
+    for name in ("add", "mark"):
+        a = sub.add_parser(name)
+        a.add_argument("ticker"); a.add_argument("date")
+        a.add_argument("--kind", required=True, choices=sorted(KIND_LABELS))
+        a.add_argument("--title", default=""); a.add_argument("--url", default="")
+        a.add_argument("--source", default="", help='where it came from, e.g. "Fiscal.ai (Quartr)"')
+        if name == "add":
+            a.add_argument("--file", required=True); a.add_argument("--name", default="")
+        else:
+            a.add_argument("--status", required=True, choices=["link", "not_posted", "none"])
+            a.add_argument("--detail", default="")
     args = ap.parse_args(argv)
     if args.cmd in ("pending", "check"):
         rows = pending(_open_tasks(), date.today())
         for ev in rows:
-            print(f"{ev['start']}  {ev['ticker']:6} {ev['event_type']:22} {ev['task']['title']}")
-        print(f"{len(rows)} event(s) held in the last {WINDOW_DAYS} days with no takeaways")
-        return WORK_WAITING if (args.cmd == "check" and rows) else 0
-    return cmd_fetch(args) if args.cmd == "fetch" else cmd_takeaways(args)
+            print(f"{ev['start']}  {ev['ticker']:6} {ev['task']['title']}: {ev['reason']}"
+                  + ("" if not ev["checked_today"] else "  [looked today]"))
+        print(f"{len(rows)} held event(s) still owe takeaways or a transcript")
+        return WORK_WAITING if (args.cmd == "check" and work_waiting(rows)) else 0
+    return {"fetch": cmd_fetch, "takeaways": cmd_takeaways, "refresh": cmd_refresh,
+            "add": cmd_add, "mark": cmd_mark}[args.cmd](args)
 
 
 if __name__ == "__main__":

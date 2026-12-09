@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "ticker": "LLY",
+  "company": "Eli Lilly And Co",
+  "event_type": "rd_day",
+  "start": "2026-12-07",
+  "end": "2026-12-07",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://lillyinnovationday2026.gcs-web.com/static-files/edf327e3-a1b2-485d-814c-3ae086f7564d",
+      "file": "LLY 2026 Innovation Day 1 Opening Remarks.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-08"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://lillyinnovationday2026.gcs-web.com/static-files/d630bf54-d0e7-48e2-9db1-5d6d0bb154eb",
+      "file": "LLY 2026 Innovation Day 2 Differentiated R&D Strategy.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-08"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://lillyinnovationday2026.gcs-web.com/static-files/f2be6874-8672-4e0c-a461-1f970cf0b772",
+      "file": "LLY 2026 Innovation Day 3 Impact Obesity at Scale.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-08"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://lillyinnovationday2026.gcs-web.com/static-files/7d9bc3f0-6147-4719-803c-dded60783817",
+      "file": "LLY 2026 Innovation Day 4 Big Ideas in Immunology and Neuroscience.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-08"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://lillyinnovationday2026.gcs-web.com/static-files/1b300569-c4b5-4da8-839b-3bce618eb569",
+      "file": "LLY 2026 Innovation Day 5 Big Ideas in Oncology and One-Time Treatments.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-08"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://lillyinnovationday2026.gcs-web.com/static-files/251257f3-10f2-4d6a-8845-896031e24934",
+      "file": "LLY 2026 Innovation Day 6 Investing for Durable Growth.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-08"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "https://fiscal.ai/company/NYSE_LLY/investor-relations/788026/",
+      "file": "LLY 2026-12-07 Innovation Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-08"
+    },
+    {
+      "kind": "press_release",
+      "status": "link",
+      "title": "8-K filed 2026-12-07 (Other Events)",
+      "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/0000059478-26-000127-index.htm",
+      "file": "",
+      "source": "SEC",
+      "detail": "not downloaded",
+      "checked": "2026-12-08"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Webcast registration",
+      "url": "https://edge.media-server.com/mmc/p/h5z39iq9",
+      "file": "",
+      "source": "Lilly Innovation Day site",
+      "detail": "",
+      "checked": "2026-12-08"
+    }
+  ],
+  "takeaways": [
+    "No numeric long-term revenue or EPS target in the opening or CFO slides; the new financial commitments are a 15% dividend increase for 2027 and a new $30B share repurchase authorization (deck 6 p.12). Lilly calls this its first investment-community update since December 2021 (deck 1 p.4)",
+    "Growth case: no significant losses of exclusivity until the late 2030s; obesity addressable population of 2B with fewer than 1 in 10 on incretins; 3 incretin medicines approved, 4 in Phase 3 and 39 more in the pipeline; supply rising from 1B weekly doses a year to several billion (deck 1 p.14)",
+    "Diversification beyond incretins: 131 projects in the clinic versus 64 in 2021, 70% of the clinical-stage pipeline outside cardiometabolic health, more than 75 ongoing Phase 3 trials; R&D spend $15.4B over the last 12 months versus $6.9B in 2021 (deck 1 p.8, p.14; deck 2 p.17; deck 6 p.6)",
+    "Margins and productivity: non-GAAP performance margin 52.3% for 2026E versus 30.2% in 2021; non-GAAP gross margin 84.5% versus 77.4%; SG&A 14.1% of revenue versus 22.7%; revenue per employee $1.8M versus $0.8M; $55B of manufacturing capital across 14 new sites (deck 1 p.7; deck 6 p.7, p.9-10)",
+    "Strategy restated, not changed: capital priorities stay new launches, R&D, manufacturing, M&A (22 molecule and 22 discovery deals in 2026) and shareholder returns ($40B returned 2021-2026); the R&D edge is speed (2.9 vs 5.4 years to first human dose) and a 27% vs 7% clinical success rate, with AI in discovery (deck 6 p.4-5, p.8; deck 2 p.11, p.16)"
+  ],
+  "takeaways_read": "2026-12-08"
+}

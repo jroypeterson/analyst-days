@@ -105,6 +105,30 @@ strategic changes or updates or reiteration of what the strategy is."*
   100 mapped names) or explicit `--url`s, and files them under their downloaded
   names in `<Ticker>_<Name>\Company Docs\` (`downloads_mover/CONVENTIONS.md` 4b),
   never overwriting a different file of the same name.
+- **Every material from the day, with a status** (JP 2026-12-08, second message: *"I want
+  you to download all of the materials ... including the transcript as well as the
+  decks ... let me know all the materials that were provided as part of the day. So for
+  every day there should be some sort of transcript and you can say whether or not it
+  has been posted ... if there isn't a transcript then a week after the event ... we
+  need to create one on our own by listening to the audio."*). Each event has a record,
+  `exports/event_materials/<TICKER>_<date>.json` (committed): materials, where each
+  came from, the takeaways. The task's top block is rendered from it: `Takeaways`,
+  then `Materials from the day` with one line per item and a line for Deck, Press
+  release, Transcript and Webcast even when there is none.
+  - `add T DATE --kind transcript --file F --source "Fiscal.ai (Quartr)"` files a file
+    already on this PC; `mark T DATE --kind K --status link|not_posted|none` records a
+    link or an absence; `refresh` re-renders. `fetch` records what it files.
+  - **Transcripts come from the Fiscal.ai WEB platform** (its API has earnings calls
+    only): `https://fiscal.ai/company/NYSE-<T>/investor-relations/`, in JP's logged-in
+    Chrome. On 2026-12-08 it had AVTR's the same day, LLY's a day later, IQV and ARE;
+    JNJ was listed with audio and no text. Chrome allows ONE scripted download per
+    site, so inject a link whose `href` is a Blob of the article text and click it
+    with the computer tool; the file lands in `Dropbox\DownloadsDropbox`.
+  - An event stays pending while a transcript is neither filed nor ruled out
+    (`--status none`), or while anything is marked `not_posted`; the daily due-check
+    asks once a day. From day 7 with no transcript the task says so in capitals and
+    the job stays due: **making one from the audio is not built** (Fiscal.ai's page
+    has an audio player; the Mac Studio has no ffmpeg or Whisper installed yet).
 - Learned on the first five (2026-12-08: AVTR, IQV, JNJ, ARE, LLY). When no calendar
   title names a marquee day, `fetch` takes the company's same-day entry and prints
   its title (J&J: "Enterprise Business Review"). An "online" attachment is a web page
