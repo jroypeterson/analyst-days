@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "ticker": "WAY",
+  "company": "Waystar Holding Corp",
+  "event_type": "investor_day",
+  "start": "2026-08-25",
+  "end": "2026-08-25",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Presentation",
+      "url": "",
+      "file": "WAY 2026 Investor Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "https://fiscal.ai/company/NASDAQ_WAY/investor-relations/704663/",
+      "file": "WAY 2026-08-25 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/ad92e247bfd3a889f7c29fad0539b2dc-2026-08-25-22-14-48.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "Long-term targets reiterated, not changed, and given no end-year: low double-digit revenue growth, 40%+ adjusted EBITDA margin (Rule of 50) and about 70% adjusted EBITDA-to-free-cash-flow conversion; Q&A says AI roadmap and token costs are already in the P&L and capitalized software spend is \"about the right level\" (deck p.16; transcript 00:36:24, 00:37:27, 02:41:45, 02:43:10, 02:44:04)",
+    "Growth algorithm as restated in Q&A: 97% gross revenue retention, plus 1-2% utilization, plus about 3% annual price increase, plus cross-sell/upsell to reach 108-110% net revenue retention, plus new clients; first-half bookings were about 60% cross-sell and 40% new clients; post-COVID utilization of 3-4% is returning to normal (transcript 02:38:44, 02:39:41, 02:40:44, 02:41:45; deck p.38)",
+    "Capital allocation priority order is organic investment, debt reduction, then share repurchases (program launched end of May): net leverage is 2.5x and can fall about one turn a year; M&A limited to disciplined tuck-ins such as autonomous coding or prior authorization, and management does not anticipate dividends (deck p.17; transcript 00:37:27, 00:39:11, 02:55:32, 02:56:14)",
+    "Strategy is to extend RCM software into AI-automated services work, the \"autonomous revenue cycle\": TAM is $21.0B software inside a $44.1B software-plus-services segment and $103.3B total US RCM spend, services being an incremental $23B; monetization via premium \"peak bundles\" and outcomes-based pricing, e.g. Prebill Anomaly Detection with $6M+ bookings (deck p.11, p.30; transcript 02:24:00, 02:25:58, 02:44:04)",
+    "Embedded cross-sell runway: management says it can more than double revenue by selling existing solutions into the installed base, cites more than 10 or so $1M+ deals a quarter, an 85% win rate and 15% YoY growth in clients above $100K LTM revenue; modules-per-client is not disclosed, under evaluation (transcript 03:04:00, 02:32:35; deck p.36, p.38)"
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "WAY",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2026-08-24",
+      "prev_close": 25.35,
+      "day": "2026-08-25",
+      "close": 24.21,
+      "pct": -4.5,
+      "next_day": "2026-08-26",
+      "next_pct": -0.17
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2026-08-24",
+          "prev_close": 7652.8599,
+          "day": "2026-08-25",
+          "close": 7677.2798,
+          "pct": 0.32,
+          "next_day": "2026-08-26",
+          "next_pct": -0.02
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2026-08-24",
+          "prev_close": 174.7,
+          "day": "2026-08-25",
+          "close": 175.29,
+          "pct": 0.34,
+          "next_day": "2026-08-26",
+          "next_pct": -1.0
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\WAY_Waystar Holding\\Company Docs"
+}

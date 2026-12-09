@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "ticker": "COH.AX",
+  "company": "Cochlear Limited",
+  "event_type": "capital_markets_day",
+  "start": "2026-11-13",
+  "end": "2026-11-13",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Presentation",
+      "url": "",
+      "file": "COH 2026 Capital Markets Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "https://fiscal.ai/company/XASX_COH/investor-relations/759431/",
+      "file": "COH.AX 2026-11-13 Capital Markets Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/d541b29fef7a3cf2c8c426be3b8c61c9-2026-11-13-01-38-24.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "Long-term ambition (labelled \"not annual guidance\") is about 10% underlying net profit growth a year; CEO said this simplifies rather than changes the prior 10% revenue growth / 75% gross margin / 18% net margin aim, with gross margin now below 75% on China growth and FX and net margin to return to 18% (deck p.24; transcript 00:25:43, 02:56:31)",
+    "FY27 guidance reaffirmed: low single-digit constant-currency sales revenue growth and $330-350m underlying net profit, after FY26 revenue fell 1% and underlying net profit fell 22% to A$322m; developed-market implant volumes grew mid single-digit in July-October, and Q&A said FY27 growth is volume not price as most Nexa pricing came early last year (deck p.5, p.6; transcript 03:16:54)",
+    "Growth rests on developed-market adult implants: surgeries compounded 9% a year for 10 years to FY25 but grew 0% in FY26; the US Cochlear-supported third grew 10% in FY26 while the self-navigated two-thirds was softer, FY27 guidance assumes little underlying market growth, and the 10-city US referral pilot will not deliver much this year (deck p.13, p.14; transcript 01:42:08, 01:43:51)",
+    "Capital allocation: 70% dividend payout on underlying net profit and a net cash target of about $200m, with the CEO wanting a conservative balance sheet; R&D stays near 12% of sales (A$323m in FY26, over A$3bn since FY00), supported by operating leverage from six years of platform investment, e.g. 30% faster code development (deck p.18, p.23, p.24; transcript 00:25:43)",
+    "Strategy is three pillars - expand access, shape the implant category, transform the care model - with the totally implantable TICI the market-expansion bet: 92 patients implanted in two pivotal studies, no launch date given, pricing broadly within existing reimbursement so some countries may be skipped, and no significant sales impact from MED-EL's CE-marked rival (deck p.9, p.63; transcript 02:57:32, 02:58:39, 03:21:45)"
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "COH.AX",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2026-11-12",
+      "prev_close": 152.98,
+      "day": "2026-11-13",
+      "close": 151.37,
+      "pct": -1.05,
+      "next_day": "2026-11-16",
+      "next_pct": -0.36
+    },
+    "benchmarks": [
+      {
+        "symbol": "^AXJO",
+        "label": "ASX 200",
+        "move": {
+          "prev_day": "2026-11-12",
+          "prev_close": 9146.7998,
+          "day": "2026-11-13",
+          "close": 9082.2002,
+          "pct": -0.71,
+          "next_day": "2026-11-16",
+          "next_pct": -0.41
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\COH.AX_Cochlear\\Company Docs"
+}

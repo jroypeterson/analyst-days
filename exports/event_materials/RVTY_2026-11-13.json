@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "ticker": "RVTY",
+  "company": "Revvity, Inc.",
+  "event_type": "investor_day",
+  "start": "2026-11-13",
+  "end": "2026-11-13",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Presentation",
+      "url": "",
+      "file": "RVTY 2026 Investor Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "https://fiscal.ai/company/NYSE_RVTY/investor-relations/764623/",
+      "file": "RVTY 2026-11-13 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/8a5ed139c42b8c687d4b4dbcfd4d5857-2026-11-13-17-15-19.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "Long-range plan maintains 6-8% organic revenue growth (about 200bps above market, with 50-100bps of price per year), with 75bps of adjusted operating margin expansion per year (25bps gross margin, 50bps SG&A) from ~28.8% in 2026E toward mid-30s%, and double-digit adjusted EPS growth before capital deployment, all assuming normalized markets (deck p.84, p.85, p.86; transcript 02:17:22, 02:24:08, 02:46:37).",
+    "Segment LRP organic growth: Diagnostics 5-7% (Immunodiagnostics 7-9%, trimmed mainly on TB; Reproductive Health 3-5%, raised from 2-4%, with newborn screening 4-6%) and Life Sciences 7-9% (Life Sciences Solutions 6-8%, unchanged; Signals 10-12% on APV, raised), on ~$2.9B 2026E revenue excluding the China immunodiagnostics business being divested (deck p.4, p.78, p.79, p.83, p.84; transcript 02:27:38, 02:28:25, 02:29:01).",
+    "2027 considerations, not formal guidance (due on the Q4 call): ~6% organic growth, the low end of the LRP because life sciences markets are not yet normalized, with management saying \"at least 6%\"; ~20bps margin expansion beyond normal operating leverage, net interest ~$85M, tax rate ~19%, flat share count (deck p.89; transcript 02:21:59, 02:24:32, 02:36:52).",
+    "Capital: ~$5B of capacity through 2031 (2027-2031) with an investment-grade rating commitment, a more balanced mix of targeted Life Sciences M&A (Signals or reagents gap-fills, no huge deals), consistent buybacks and the existing dividend; since 2022 about $2B was deployed, share count fell 12% and net leverage dropped 0.6x (deck p.68, p.87; transcript 02:18:21, 02:32:32).",
+    "Signals (~$260M 2026E revenue; APV above $275M, 13% CAGR since 2020; SaaS ~35% of revenue; net retention ~107%) targets 10-12% APV growth, which reported revenue can trail or exceed until SaaS is the majority (entitlement ~70%); outsized AI demand and new partnerships are upside outside the LRP (deck p.21, p.35, p.82, p.88; transcript 02:19:24, 02:41:52, 02:49:22)."
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "RVTY",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2026-11-12",
+      "prev_close": 157.02,
+      "day": "2026-11-13",
+      "close": 154.39,
+      "pct": -1.67,
+      "next_day": "2026-11-16",
+      "next_pct": -3.59
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2026-11-12",
+          "prev_close": 7592.3999,
+          "day": "2026-11-13",
+          "close": 7561.6699,
+          "pct": -0.4,
+          "next_day": "2026-11-16",
+          "next_pct": -1.92
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2026-11-12",
+          "prev_close": 187.83,
+          "day": "2026-11-13",
+          "close": 188.85,
+          "pct": 0.54,
+          "next_day": "2026-11-16",
+          "next_pct": -0.51
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\RVTY_Revvity\\Company Docs"
+}

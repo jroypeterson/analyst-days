@@ -33,6 +33,7 @@ def row(conn, eid):
     return conn.execute("SELECT * FROM events WHERE id=?", (eid,)).fetchone()
 
 
+@pytest.mark.usefixtures("before_avtr_day")
 def test_avtr_cache_claim_survives_empty_classifier_without_grounding(tmp_path, monkeypatch):
     cache = tmp_path / "cache.json"
     cache.write_text(json.dumps({"schema_version": 1, "generated_at": datetime.now(timezone.utc).isoformat(),

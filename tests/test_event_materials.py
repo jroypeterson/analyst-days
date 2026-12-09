@@ -83,7 +83,7 @@ def test_the_task_names_every_expected_material_even_the_missing_ones(tmp_path):
     em.record(m, "deck", "filed", D8, file="Avantor-2026-Investor-Day.pdf", source="company")
     em.record(m, "webcast", "link", D8, title="Webcast", url="https://x.test/w")
     block = em.render_block(m, date(2026, 12, 10))
-    assert block.startswith("Takeaways (materials read 2026-12-08)\n- a\n- b\n- c\n- d\n- e\n\nMaterials from the day\n")
+    assert block.startswith("Takeaways (materials read 2026-12-08)\n- a\n- b\n- c\n- d\n- e\n\nStock reaction (close to close)\n- not looked up yet\n\nMaterials from the day\n")
     lines = block.splitlines()
     assert "- Deck: filed - Avantor-2026-Investor-Day.pdf" in lines
     assert "- Press release: none provided (not checked)" in lines
@@ -135,3 +135,88 @@ def test_a_deck_recorded_as_not_posted_keeps_the_event_open_without_escalating(t
     em.record(m, "deck", "filed", date(2026, 12, 20), file="d.pdf")
     em.save_manifest(m, tmp_path)
     assert em.pending([_task(DONE)], date(2026, 12, 20), tmp_path) == []
+
+
+# --- stock reaction and storage folder (JP 2026-12-09) ---------------------------------
+CLOSES = {"AVTR": [("2026-12-04", 10.0), ("2026-12-07", 10.0), ("2026-12-08", 9.0), ("2026-12-09", 9.9)],
+          "^GSPC": [("2026-12-07", 100.0), ("2026-12-08", 101.0), ("2026-12-09", 101.0)],
+          "XLV": [("2026-12-07", 50.0), ("2026-12-08", 49.0), ("2026-12-09", 49.49)]}
+
+
+def _fake_closes(symbol, lo, hi):
+    return CLOSES[symbol]
+
+
+def test_reaction_is_prior_close_to_event_close_with_benchmarks_and_the_next_day():
+    r = em.stock_reaction("AVTR", "2026-12-08", "2026-12-08", True, date(2026, 12, 10), _fake_closes)
+    assert r["stock"]["pct"] == -10.0 and r["stock"]["prev_day"] == "2026-12-07"
+    assert r["stock"]["next_pct"] == 10.0 and r["stock"]["next_day"] == "2026-12-09"
+    assert [(b["label"], b["move"]["pct"]) for b in r["benchmarks"]] == [("S&P 500", 1.0), ("healthcare (XLV)", -2.0)]
+    m = {"ticker": "AVTR", "start": "2026-12-08", "end": "2026-12-08", "reaction": r}
+    assert em.reaction_lines(m) == [
+        "- 2026-12-08: AVTR -10.0% (close 9.00 from 10.00 on 2026-12-07); S&P 500 +1.0%; healthcare (XLV) -2.0%",
+        "- Next trading day 2026-12-09: AVTR +10.0%; S&P 500 +0.0%; healthcare (XLV) +1.0%"]
+
+
+def test_no_close_on_the_event_day_is_said_never_guessed_from_another_day():
+    early = lambda s, lo, hi: [c for c in CLOSES[s] if c[0] < "2026-12-08"]
+    r = em.stock_reaction("AVTR", "2026-12-08", "2026-12-08", False, date(2026, 12, 8), early)
+    assert r["stock"] is None and [b["label"] for b in r["benchmarks"]] == ["S&P 500"]
+    m = {"ticker": "AVTR", "start": "2026-12-08", "end": "2026-12-08", "reaction": r}
+    assert em.reaction_lines(m) == ["- no closing price for AVTR on 2026-12-08 yet (checked 2026-12-08)"]
+
+
+def test_a_two_day_event_is_measured_from_before_day_one_to_the_close_of_day_two():
+    r = em.stock_reaction("AVTR", "2026-12-07", "2026-12-08", False, date(2026, 12, 10), _fake_closes)
+    assert r["stock"]["prev_day"] == "2026-12-04" and r["stock"]["pct"] == -10.0
+
+
+def test_foreign_tickers_get_the_price_symbol_and_their_own_index():
+    assert em.yahoo_symbol("GN DC") == "GN.CO" and em.yahoo_symbol("COH.AX") == "COH.AX"
+    assert em.benchmarks("COH.AX", True) == [("^AXJO", "ASX 200")]
+    assert em.benchmarks("JPM", False) == [("^GSPC", "S&P 500")]
+
+
+def test_ensure_reaction_waits_for_the_event_and_stops_once_the_next_day_is_in(tmp_path):
+    m = _manifest(tmp_path)
+    assert not em.ensure_reaction(m, date(2026, 12, 7), _fake_closes)      # not held yet
+    assert em.ensure_reaction(m, date(2026, 12, 10), _fake_closes)
+    assert not em.ensure_reaction(m, date(2026, 12, 11), _fake_closes)     # complete: no more lookups
+
+
+def test_the_storage_folder_is_printed_first_under_materials(tmp_path):
+    m = _manifest(tmp_path, takeaways=list("abcde"), takeaways_read="2026-12-08")
+    m["folder"] = "Dropbox\\Companies\\AVTR_Avantor\\Company Docs"
+    lines = em.render_block(m, D8).splitlines()
+    assert lines[lines.index("Materials from the day") + 1] == "- Stored in: Dropbox\\Companies\\AVTR_Avantor\\Company Docs"
+
+
+def test_a_task_in_the_old_bracket_format_is_still_an_event_and_keeps_its_body():
+    old = {"id": "x", "title": "[Investor Day] AFRM", "dueDate": "2026-05-12T09:00:00.000+0000",
+           "content": "Affirm Holdings Inc\nConfidence: 0.92\nSource: https://x.test/a\n\nWhy."}
+    ev = em.parse_task(old)
+    assert (ev["ticker"], ev["event_type"], ev["start"], ev["company"]) == ("AFRM", "investor_day", "2026-05-12", "Affirm Holdings Inc")
+    assert not ev["has_takeaways"]
+    out = em.with_takeaways(old["content"], "Takeaways (materials read 2026-12-09)\n- a\n\n")
+    assert out.endswith(old["content"]) and em.with_takeaways(out, "Takeaways B\n\n") == "Takeaways B\n\n" + old["content"]
+    assert em.parse_task(dict(old, content=out))["has_takeaways"]
+    assert em.parse_task({"id": "n", "title": "CAH IR day", "dueDate": "2025-06-12T09:00:00.000+0000", "content": ""}) is None
+
+
+def test_a_bar_dated_today_is_a_live_price_and_is_never_reported_as_a_close():
+    r = em.stock_reaction("AVTR", "2026-12-08", "2026-12-08", False, date(2026, 12, 9), _fake_closes)
+    assert r["stock"]["pct"] == -10.0 and "next_pct" not in r["stock"]        # 12-09 bar ignored
+    r = em.stock_reaction("AVTR", "2026-12-08", "2026-12-08", False, date(2026, 12, 8), _fake_closes)
+    assert r["stock"] is None
+
+
+def test_a_ticker_with_a_space_in_it_is_still_read_from_the_key_line():
+    body = "- Company: GN Store Nord A/S\n- Event: Capital Markets Day\n\nanalyst-days key: GN DC|capital_markets_day|2027-02-24|2027-02-24"
+    ev = em.parse_task({"id": "g", "title": "GN DC (GN Store Nord A/S) - Capital Markets Day", "content": body})
+    assert (ev["ticker"], ev["event_type"], ev["start"]) == ("GN DC", "capital_markets_day", "2027-02-24")
+
+
+def test_an_event_whose_last_day_has_no_close_gets_no_move_rather_than_an_earlier_days():
+    # A two-day event ending 2026-12-12, a Saturday: bars exist on the 8th and 9th, none on the last day.
+    r = em.stock_reaction("AVTR", "2026-12-08", "2026-12-12", False, date(2026, 12, 20), _fake_closes)
+    assert r["stock"] is None

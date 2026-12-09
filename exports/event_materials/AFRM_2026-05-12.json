@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "ticker": "AFRM",
+  "company": "Affirm Holdings Inc",
+  "event_type": "investor_day",
+  "start": "2026-05-12",
+  "end": "2026-05-12",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Presentation",
+      "url": "",
+      "file": "AFRM 2026 Investor Forum presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "https://fiscal.ai/company/NASDAQ_AFRM/investor-relations/642603/",
+      "file": "AFRM 2026-05-12 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/11f96-2026-05-12-21-15-56.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "New, increased medium-term framework indexed to $100B annual GMV: revenue 7.5-8.5% of GMV, RLTC 3.75-4% (raised and narrowed from 3-4%; excludes Pay Now GMV), GAAP operating margin 20-25% vs 8% LTM, adjusted 30-35% vs 28%, GAAP EPS $3-4 vs $1.10, tax rate mid-to-high 20s, dilution at most 3% (deck p.112, p.115; transcript 02:35:02, 02:37:00)",
+    "Growth algorithm to $100B GMV from $46B TTM is 25% or better annual GMV growth: merchant POS over 10 points, Card and wallets over 10 points, international 1-5 points; Affirm Edge and agentic commerce are excluded and additive; in Q&A the CFO called the 10-point figures minimums, with POS well above 10 near term (deck p.110; transcript 02:34:07, 02:48:45)",
+    "Margin algorithm is at least 70% flow-through of incremental RLTC to adjusted operating income (77% in FQ3'26); mix targets: interest-bearing 50-80% of GMV at 4-6% RLTC, 0% APR 10-25% at 2-4%, Pay in X 10-25% at 1-3%; Q&A: excess margin goes to new-market launches and 0% APR offers (deck p.112, p.114; transcript 02:36:00, 02:46:20)",
+    "Affirm Bank (pending approval) needs about $350M initial capital plus roughly $20M FY27 build cost, targeting 40-50% of loan originations, about 5% deposit funding and 20% ROE by end of de novo; management cited about $350M LTM cash generation, convertible notes due November as first use, no capital-return commitment (deck p.103, p.104, p.105; transcript 02:28:53, 02:29:48, 03:08:05, 03:08:39)",
+    "Strategy is five growth drivers - merchant POS and PSPs, Card and wallets, international, Affirm Edge, agentic commerce; Card long-term ambition is 4.4M to 20M active cardholders and $2,400 to $7,500 annual spend, a path to $150B cardholder spend; Affirm Edge addressable volume put at $140B; Shopify-exclusive launches announced for Australia, Germany, France, Netherlands (deck p.107; transcript 01:08:39, 01:26:31, 01:38:39)"
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "AFRM",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2026-05-11",
+      "prev_close": 66.45,
+      "day": "2026-05-12",
+      "close": 65.43,
+      "pct": -1.53,
+      "next_day": "2026-05-13",
+      "next_pct": -2.9
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2026-05-11",
+          "prev_close": 7412.8398,
+          "day": "2026-05-12",
+          "close": 7400.96,
+          "pct": -0.16,
+          "next_day": "2026-05-13",
+          "next_pct": 0.58
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\AFRM_Affirm\\Company Docs"
+}

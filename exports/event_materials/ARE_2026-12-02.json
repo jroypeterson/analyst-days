@@ -54,5 +54,35 @@
     "Capital plan: 2026 dispositions and partial-interest sales midpoint cut from $1,900M (Oct 26) to $1,150M, or $1,800M including a $650M joint-venture sale now expected in early 1Q27; common dividend $2.88 a share annualized at a 47% FFO payout; buyback called attractive ($42 share price vs $70 average sell-side NAV) but the balance sheet comes first (p.108, p.129, p.134)",
     "Strategy restated as a seven-point \"path forward\": targeted leverage, cost-efficient capital from land and non-core sales, steady occupancy and NOI improvement, managing G&A, lower capital spend, an opportunistic buyback, and future growth focused on Megacampus investment (p.6, p.110)"
   ],
-  "takeaways_read": "2026-12-08"
+  "takeaways_read": "2026-12-08",
+  "reaction": {
+    "symbol": "ARE",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2026-12-01",
+      "prev_close": 43.95,
+      "day": "2026-12-02",
+      "close": 40.15,
+      "pct": -8.65,
+      "next_day": "2026-12-03",
+      "next_pct": -1.94
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2026-12-01",
+          "prev_close": 7404.2002,
+          "day": "2026-12-02",
+          "close": 7401.2598,
+          "pct": -0.04,
+          "next_day": "2026-12-03",
+          "next_pct": 0.06
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\ARE_Alexandria Real Estate Equities\\Company Docs"
 }

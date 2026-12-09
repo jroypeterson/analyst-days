@@ -104,5 +104,48 @@
     "Margins and productivity: non-GAAP performance margin 52.3% for 2026E versus 30.2% in 2021; non-GAAP gross margin 84.5% versus 77.4%; SG&A 14.1% of revenue versus 22.7%; revenue per employee $1.8M versus $0.8M; $55B of manufacturing capital across 14 new sites (deck 1 p.7; deck 6 p.7, p.9-10)",
     "Strategy restated, not changed: capital priorities stay new launches, R&D, manufacturing, M&A (22 molecule and 22 discovery deals in 2026) and shareholder returns ($40B returned 2021-2026); the R&D edge is speed (2.9 vs 5.4 years to first human dose) and a 27% vs 7% clinical success rate, with AI in discovery (deck 6 p.4-5, p.8; deck 2 p.11, p.16)"
   ],
-  "takeaways_read": "2026-12-08"
+  "takeaways_read": "2026-12-08",
+  "reaction": {
+    "symbol": "LLY",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2026-12-04",
+      "prev_close": 1424.0699,
+      "day": "2026-12-07",
+      "close": 1428.54,
+      "pct": 0.31,
+      "next_day": "2026-12-08",
+      "next_pct": -0.31
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2026-12-04",
+          "prev_close": 7297.0698,
+          "day": "2026-12-07",
+          "close": 7222.54,
+          "pct": -1.02,
+          "next_day": "2026-12-08",
+          "next_pct": 0.48
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2026-12-04",
+          "prev_close": 185.38,
+          "day": "2026-12-07",
+          "close": 185.34,
+          "pct": -0.02,
+          "next_day": "2026-12-08",
+          "next_pct": -0.13
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\LLY_Eli Lilly\\Company Docs"
 }

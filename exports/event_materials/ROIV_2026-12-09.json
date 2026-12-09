@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "ticker": "ROIV",
+  "company": "Roivant Sciences Ltd",
+  "event_type": "investor_day",
+  "start": "2026-12-09",
+  "end": "2026-12-09",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Presentation",
+      "url": "",
+      "file": "ROIV 2026 Investor Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "press_release",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "ROIV 2026 Investor Day press release.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "not_posted",
+      "title": "",
+      "url": "",
+      "file": "",
+      "source": "",
+      "detail": "Fiscal.ai lists the event with slides and release, no audio or text yet",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "Non-GAAP modeling assumptions (fiscal years ending March 31): SG&A mid-$400M in FY2027 and $550-650M in FY2028, stepping up in FY2029 as launches approach; R&D $700-800M, then expected to decline; versus last-12-month R&D $668M and SG&A $333M; ranges exclude indication expansion, business development, acquired IPR&D and milestone payments (deck p.170)",
+    "Capital allocation: $4.2BN cash at September 30, 2026 supports \"runway into profitability\"; ~$2BN labeled available; uses listed are pipeline and launches, indication expansion, in-licensing (low upfront) and returning excess capital; $1.9BN returned versus $1.5BN in December 2025; $950M received of $2.25BN Moderna settlement, $1.3BN contingent on Section 1498 appeal (deck p.9, p.169)",
+    "Growth plan to end of 2030: 6+ commercial launches and NDA/BLA filings and 9+ mid-to-late-stage readouts across 10+ indications from three drugs (brepocitinib, IMVT-1402, mosliciguat); today 1 approved plus 8 late-stage indications; program starts in 3 new indications by end of 2027; active BD to add programs beyond the 3 (deck p.17, p.169, p.176, p.186)",
+    "LISRAYA (DM, approved August 2026) first four months: 75+ centers with 5+ scripts, 25+ with 10+, 70% rheumatologist-written, 54% commercial patients, >90% adherence and refill; many new-to-market payer blocks expected lifted 1H 2027, Q1 seasonality may affect early 2027; NIU sNDA 1H 2027, potential launch early CY2028, >70K non-anterior patients (deck p.19, p.31, p.43, p.46, p.170)",
+    "2027 catalysts: Graves' Phase 3 toplines mid-2027 (FORWARD II) and late 2027 (FORWARD), both fully enrolled; MG Phase 3 topline 2027; D2T RA Phase 3 start 1H 2027 with N \"in hundreds, not thousands\"; first IMVT-1402 launch late CY2028/early CY2029; mosliciguat PHactor first 5 patients: -58.7% PVR, +38.9m 6MWD on treprostinil (deck p.75, p.78, p.111, p.155, p.158, p.170)"
+  ],
+  "takeaways_read": "2026-12-09",
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\ROIV_Roivant Sciences\\Company Docs",
+  "reaction": {
+    "symbol": "ROIV",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": null,
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": null
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": null
+      }
+    ]
+  }
+}

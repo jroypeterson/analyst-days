@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "ticker": "CI",
+  "company": "Cigna Group",
+  "event_type": "investor_day",
+  "start": "2026-09-30",
+  "end": "2026-09-30",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Presentation",
+      "url": "",
+      "file": "CI 2026 Investor Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "https://fiscal.ai/company/NYSE_CI/investor-relations/749380/",
+      "file": "CI 2026-09-30 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/0107adfb4eb6856eac48c9552c0d70bb-2026-09-30-16-40-51.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "2026-2030 commitment: 10-14% average annual adjusted EPS growth = 6-9% income growth + 4-5% capital deployment, plus ~2% dividend yield; 2030 adjusted EPS floor of at least $45 vs reaffirmed 2026 guidance of at least $30.45, built on low-end ranges with PBS flat; 2027 EPS growth still expected at least 10% (deck p.102, p.108, p.109; transcript 02:54:31, 03:18:08)",
+    "2026-2030 adjusted income CAGRs: Specialty and Care Services (~37% of earnings) 8-12%, reaffirmed (7-9% core + 1-3% distinct capabilities); Pharmacy Benefit Services (~23%) flat to 4%, assuming no share gains; Evernorth 5-8%, reaffirmed; Cigna Healthcare (~40%) 6-9% (4-6% core + 2-3%); Specialty to reach 40%+ of earnings by year-end 2030 (deck p.44, p.103, p.104; transcript 02:45:11, 03:24:02)",
+    "PBS growth is back-end loaded: margins \"somewhat depressed\" now by Signature investments, industry rebates declining in 2026-2027 and slower GLP-1 growth, reaching the higher end of 0-4% in outer years; rebate-free, fee-only Signature becomes standard January 2028, 50% of eligible lives by end of 2028, ~4.5% margin maintained in the client example (deck p.70, p.72, p.74; transcript 03:31:38, 03:41:03, 03:43:29)",
+    "Long-term average target margins: Evernorth 3.0-3.5%, updated to reflect three large client renewals and extensions; Cigna Healthcare 10.5-11.5%, consistent with the prior target, with 100 bps stop-loss margin recapture mostly in 2026; $3B Accelerate to One savings, cumulative over 2026-2030, part reinvested and part supporting the 10-14% (deck p.103, p.104, p.105; transcript 02:47:13, 02:49:33, 03:17:21, 03:57:41)",
+    "Capital: ~$50B operating cash flow over 2026-2030 (~70% of current market cap, Signature cash timing included), split ~20-25% capex and surplus for growth, ~20% dividends (~20% payout), ~55-60% M&A, buybacks and debt repayment; $6B+ repurchase authorization remains; debt-to-capitalization ~40% by year-end 2026; M&A stays bolt-on and is not needed to meet the commitments (deck p.106, p.107; transcript 02:51:58, 03:19:43)"
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "CI",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2026-09-29",
+      "prev_close": 275.26,
+      "day": "2026-09-30",
+      "close": 271.83,
+      "pct": -1.25,
+      "next_day": "2026-10-01",
+      "next_pct": -1.42
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2026-09-29",
+          "prev_close": 7670.8398,
+          "day": "2026-09-30",
+          "close": 7651.54,
+          "pct": -0.25,
+          "next_day": "2026-10-01",
+          "next_pct": 0.19
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2026-09-29",
+          "prev_close": 170.73,
+          "day": "2026-09-30",
+          "close": 168.42,
+          "pct": -1.35,
+          "next_day": "2026-10-01",
+          "next_pct": -1.32
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\CI_Cigna\\Company Docs"
+}

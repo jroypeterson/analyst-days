@@ -251,8 +251,26 @@ def prior_events(conn: sqlite3.Connection, event_row) -> list[tuple[str, str]]:
     return out
 
 
-def _last_held_line(event_row, prior) -> str:
+COVERAGE_PATH = Path(__file__).resolve().parents[2] / "exports" / "company_event_coverage.json"
+
+
+def event_list_coverage(ticker: str, path: Path | None = None) -> Optional[dict]:
+    """How far back this company's full event list goes (`scripts/import_event_history.py`),
+    so "none" can say how far back it looked instead of naming a 2-year window."""
+    try:
+        import json
+        return json.loads((path or COVERAGE_PATH).read_text(encoding="utf-8"))["coverage"].get(ticker)
+    except (OSError, ValueError, KeyError, TypeError):
+        return None
+
+
+def _last_held_line(event_row, prior, coverage: Optional[dict] = None) -> str:
+    if coverage is None:
+        coverage = event_list_coverage(event_row["ticker"])
     if not prior:
+        if coverage:
+            return (f"- Last held: none found back to {coverage['since'][:7]} "
+                    f"({coverage['events']} dated company events checked, Fiscal.ai list)")
         return (f"- Last held: none on record (records start {RECORDS_START}; "
                 "further back only where the company's calendar shows it)")
     day, etype = prior[0]

@@ -54,5 +54,48 @@
     "Track record cited as the base: 2016 pro forma to 2026 guidance midpoint, revenue $9,179M to $17,425M (7.1% constant-currency CAGR), adj. diluted EPS $3.91 to $12.95 (12.7% CAGR); 2026 margin +60 bps operationally, ~190 bps productivity gains offset by mix, pass-through and currency (p.4, p.7, p.28)",
     "Strategy restated around scale plus AI: ~$280B addressable opportunity (R&D Solutions ~$110B, Commercial ~$105B, Healthcare ~$65B), IQVIA.ai agents built on proprietary data and said to be in use at all top-20 pharma, largest global CRO; segments now reported as Clinical and Commercial (p.9, p.20, p.32)"
   ],
-  "takeaways_read": "2026-12-08"
+  "takeaways_read": "2026-12-08",
+  "reaction": {
+    "symbol": "IQV",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2026-11-30",
+      "prev_close": 254.69,
+      "day": "2026-12-01",
+      "close": 252.39,
+      "pct": -0.9,
+      "next_day": "2026-12-02",
+      "next_pct": 3.47
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2026-11-30",
+          "prev_close": 7344.73,
+          "day": "2026-12-01",
+          "close": 7404.2002,
+          "pct": 0.81,
+          "next_day": "2026-12-02",
+          "next_pct": -0.04
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2026-11-30",
+          "prev_close": 183.3,
+          "day": "2026-12-01",
+          "close": 180.79,
+          "pct": -1.37,
+          "next_day": "2026-12-02",
+          "next_pct": 1.69
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\IQV_IQVIA\\Company Docs"
 }

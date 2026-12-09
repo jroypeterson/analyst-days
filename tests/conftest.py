@@ -115,3 +115,33 @@ def _no_live_web_search(monkeypatch, tmp_path):
     monkeypatch.setattr(ir_feeds, "FEED_MAP_PATH", tmp_path / "no_feeds" / "ir_event_feeds.json")
     monkeypatch.setattr(ir_feeds, "HISTORY_PATH", tmp_path / "no_feeds" / "company_event_history.json")
     monkeypatch.setattr(ticktick, "BACKFILL_PATH", tmp_path / "no_feeds" / "backfill_last2yr.json")
+
+
+# --- a fixed "today" for tests built on a real dated event (2026-12-09) ---------------
+# Three tests replay Avantor's Investor Day (2026-12-08) as an UPCOMING event. They
+# passed on 2026-12-08 and failed on 2026-12-09, when the real clock put the day in the
+# past. A test about a dated event names its own date.
+@pytest.fixture
+def before_avtr_day(monkeypatch):
+    import datetime as _dt
+    import importlib
+
+    class _Date(_dt.date):
+        @classmethod
+        def today(cls):
+            return cls(2026, 11, 20)
+
+    for name in ("src.cli", "src.state.events_repo", "src.discovery.classify", "src.discovery.ir_feeds",
+                 "src.outputs.ticktick", "src.reminders", "src.digest"):
+        module = importlib.import_module(name)
+        if getattr(module, "date", None) is _dt.date:
+            monkeypatch.setattr(module, "date", _Date)
+    return _Date(2026, 11, 20)
+
+
+@pytest.fixture(autouse=True)
+def _no_production_event_coverage(monkeypatch, tmp_path):
+    """`ticktick._last_held_line` reads exports/company_event_coverage.json. A test that
+    reads the committed file changes its answer every time the history is refreshed."""
+    from src.outputs import ticktick
+    monkeypatch.setattr(ticktick, "COVERAGE_PATH", tmp_path / "no_coverage.json")

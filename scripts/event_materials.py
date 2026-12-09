@@ -67,7 +67,8 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
       "sec-ch-ua": '"Chromium";v="131", "Not_A Brand";v="24"', "sec-ch-ua-mobile": "?0",
       "sec-ch-ua-platform": '"Windows"', "Sec-Fetch-Dest": "document",
       "Sec-Fetch-Mode": "navigate", "Sec-Fetch-Site": "none"}
-_KEY = re.compile(re.escape(tt.KEY_MARKER) + r"([^|\s]+)\|([^|\s]+)\|(\d{4}-\d\d-\d\d)\|(\d{4}-\d\d-\d\d)?")
+# A Coverage Manager ticker can hold a space ("GN DC"); `[^|\s]+` skipped those tasks.
+_KEY = re.compile(re.escape(tt.KEY_MARKER) + r"([^|\n]+?)\|([^|\s]+)\|(\d{4}-\d\d-\d\d)\|(\d{4}-\d\d-\d\d)?")
 _DOCS = re.compile(r"^company\s*docs?$", re.I)
 
 
@@ -76,7 +77,7 @@ def parse_task(task: dict) -> dict | None:
     content = task.get("content") or ""
     m = _KEY.search(content.replace("\\_", "_"))   # a hand edit can escape the underscore
     if not m:
-        return None
+        return _parse_legacy(task)
     ticker, event_type, start, end = m.groups()
     top = content.find(tt.BODY_ANCHOR)
     company = re.search(r"^- Company: (.+)$", content, re.M)
@@ -84,6 +85,26 @@ def parse_task(task: dict) -> dict | None:
             "company": company.group(1).strip() if company else ticker,
             "has_takeaways": top > 0 and content[:top].lstrip().startswith(tt.TAKEAWAYS_HEADER),
             "task": task}
+
+
+_LEGACY_TITLE = re.compile(r"^\[(Investor Day|Analyst Day|R&D Day|Capital Markets Day)\] ([A-Z0-9.\- ]+)$")
+_LEGACY_TYPES = {"Investor Day": "investor_day", "Analyst Day": "analyst_day", "R&D Day": "rd_day",
+                 "Capital Markets Day": "capital_markets_day"}
+_LEGACY_BODY = re.compile(r"^[^\n]+\nConfidence: ", re.M)    # "Affirm Holdings Inc\nConfidence: 0.92"
+
+
+def _parse_legacy(task: dict) -> dict | None:
+    """A task this system wrote before 2026-10-04: `[Investor Day] AFRM`, no key line,
+    body `<Company>\\nConfidence: ...`. Still an event JP may want processed."""
+    title = _LEGACY_TITLE.match((task.get("title") or "").strip())
+    content = task.get("content") or ""
+    body = _LEGACY_BODY.search(content)
+    day = (task.get("dueDate") or "")[:10]
+    if not title or not body or not re.fullmatch(r"\d{4}-\d\d-\d\d", day):
+        return None
+    return {"ticker": title.group(2).strip(), "event_type": _LEGACY_TYPES[title.group(1)],
+            "start": day, "end": day, "company": content[body.start():].split("\n", 1)[0].strip(),
+            "has_takeaways": content.lstrip().startswith(tt.TAKEAWAYS_HEADER), "task": task}
 
 
 def manifest_path(ticker: str, start: str, root: Path | None = None) -> Path:
@@ -412,20 +433,159 @@ def material_lines(m: dict, today: date) -> list[str]:
     return out
 
 
+# --- Stock reaction and where the files are (JP 2026-12-09) --------------------------
+# "In the post-event update I want you to include the stock reaction to the event on
+# that day. Also include where the materials are stored so I can find them."
+_YAHOO_SUFFIX = {"DC": ".CO", "SS": ".ST", "LN": ".L", "FP": ".PA", "GY": ".DE", "DE": ".DE",
+                 "IM": ".MI", "CH": ".SW", "AU": ".AX", "JP": ".T"}
+_LOCAL_INDEX = {".AX": ("^AXJO", "ASX 200"), ".CO": ("^OMXC25", "OMX Copenhagen 25"),
+                ".ST": ("^OMX", "OMX Stockholm 30"), ".L": ("^FTSE", "FTSE 100"),
+                ".PA": ("^FCHI", "CAC 40"), ".DE": ("^GDAXI", "DAX"), ".SW": ("^SSMI", "SMI"),
+                ".T": ("^N225", "Nikkei 225"), ".MI": ("FTSEMIB.MI", "FTSE MIB")}
+US_BENCH = ("^GSPC", "S&P 500")
+HEALTHCARE_BENCH = ("XLV", "healthcare (XLV)")
+
+
+def yahoo_symbol(ticker: str) -> str:
+    """Coverage Manager writes `GN DC` / `COH.AX`; the price source wants `GN.CO` / `COH.AX`."""
+    parts = ticker.strip().split()
+    if len(parts) == 2 and parts[1].upper() in _YAHOO_SUFFIX:
+        return parts[0].replace("-", "") + _YAHOO_SUFFIX[parts[1].upper()]
+    return ticker.strip()
+
+
+def benchmarks(symbol: str, healthcare: bool) -> list[tuple[str, str]]:
+    for suffix, bench in _LOCAL_INDEX.items():
+        if symbol.upper().endswith(suffix.upper()):
+            return [bench]
+    return [US_BENCH] + ([HEALTHCARE_BENCH] if healthcare else [])
+
+
+def _closes(symbol: str, start: date, end: date) -> list[tuple[str, float]]:
+    """Unadjusted daily closes, oldest first. The only network call in this section."""
+    import yfinance as yf
+    frame = yf.Ticker(symbol).history(start=start.isoformat(), end=end.isoformat(),
+                                      auto_adjust=False)
+    return [(ix.date().isoformat(), float(row["Close"])) for ix, row in frame.iterrows()
+            if row["Close"] == row["Close"]]
+
+
+def _move(closes: list[tuple[str, float]], start: str, end: str) -> dict | None:
+    """Close before the event's first day -> close on its last day, and the next
+    trading day after that. None while the last day's close does not exist yet."""
+    before = [c for c in closes if c[0] < start]
+    during = [c for c in closes if start <= c[0] <= end]
+    after = [c for c in closes if c[0] > end]
+    if not before or not during or during[-1][0] != end:
+        return None
+    prev, last = before[-1], during[-1]
+    out = {"prev_day": prev[0], "prev_close": round(prev[1], 4), "day": last[0],
+           "close": round(last[1], 4), "pct": round((last[1] / prev[1] - 1) * 100, 2)}
+    if after:
+        out["next_day"] = after[0][0]
+        out["next_pct"] = round((after[0][1] / last[1] - 1) * 100, 2)
+    return out
+
+
+def stock_reaction(ticker: str, start: str, end: str, healthcare: bool, today: date,
+                   closes=_closes) -> dict:
+    symbol = yahoo_symbol(ticker)
+    lo, hi = date.fromisoformat(start) - timedelta(days=10), date.fromisoformat(end) + timedelta(days=8)
+    # A bar dated today is the LAST TRADE while the market is open, not a close
+    # (2026-12-09: Roivant's "close" was printed at midday). Only finished days count.
+    done = lambda sym: [c for c in closes(sym, lo, hi) if c[0] < today.isoformat()]
+    out = {"symbol": symbol, "checked": today.isoformat(), "source": "Yahoo Finance daily closes",
+           "stock": _move(done(symbol), start, end), "benchmarks": []}
+    for bench, label in benchmarks(symbol, healthcare):
+        out["benchmarks"].append({"symbol": bench, "label": label, "move": _move(done(bench), start, end)})
+    return out
+
+
+def _is_healthcare(ticker: str) -> bool:
+    import csv
+    path = Path(os.environ.get("COVERAGE_MANAGER_PATH", str(ROOT.parent / "Coverage Manager"))) / "exports" / "universe.csv"
+    try:
+        with path.open(encoding="utf-8-sig", newline="") as fh:
+            for row in csv.DictReader(fh):
+                if row.get("Ticker", "").upper() == ticker.upper():
+                    return row.get("YF Sector", "") == "Healthcare"
+    except OSError:
+        pass
+    return False
+
+
+def reaction_lines(m: dict) -> list[str]:
+    """Always printed, so a missing price is stated instead of the line vanishing."""
+    r = m.get("reaction")
+    if not r:
+        return ["- not looked up yet"]
+    s = r.get("stock")
+    if not s:
+        return [f"- no closing price for {r['symbol']} on {m['end']} yet (checked {r['checked']})"]
+    def pct(v): return f"{v:+.1f}%"
+    def versus(key):
+        return "".join(f"; {b['label']} {pct(b['move'][key])}" for b in r["benchmarks"]
+                       if b.get("move") and key in b["move"])
+    span = s["day"] if m["start"] == m["end"] else f"{m['start']} to {s['day']}"
+    out = [f"- {span}: {m['ticker']} {pct(s['pct'])} (close {s['close']:,.2f} from {s['prev_close']:,.2f} "
+           f"on {s['prev_day']}){versus('pct')}"]
+    if "next_pct" in s:
+        out.append(f"- Next trading day {s['next_day']}: {m['ticker']} {pct(s['next_pct'])}{versus('next_pct')}")
+    return out
+
+
+def ensure_reaction(m: dict, today: date, closes=_closes) -> bool:
+    """Look the move up once the event has ended, and again until the next trading
+    day's close is in. True when the record changed."""
+    r = m.get("reaction") or {}
+    if (r.get("stock") or {}).get("next_pct") is not None or date.fromisoformat(m["end"]) > today:
+        return False
+    if r.get("checked") == today.isoformat():
+        return False
+    try:
+        m["reaction"] = stock_reaction(m["ticker"], m["start"], m["end"], _is_healthcare(m["ticker"]), today, closes)
+    except Exception as exc:                     # a price outage must not block the takeaways
+        print(f"stock reaction not available for {m['ticker']}: {exc}", file=sys.stderr)
+        return False
+    return True
+
+
+def stored_in(m: dict) -> str | None:
+    """The folder the filed materials sit in, as JP would type it in Explorer.
+    Reads the disk, so `refresh` calls it and the renderer only prints `m["folder"]`."""
+    if not any(o["status"] == "filed" for o in m["materials"]):
+        return None
+    try:
+        docs = company_docs_folder(m["ticker"], m["company"])
+    except SystemExit:
+        return None
+    try:
+        return "Dropbox\\" + str(docs.relative_to(Path.home() / "Dropbox"))
+    except ValueError:
+        return str(docs)
+
+
 def render_block(m: dict, today: date) -> str:
     """What sits above the generated `- Company:` block: takeaways, then materials."""
     if len(m["takeaways"]) != N_TAKEAWAYS:
         raise SystemExit(f"need exactly {N_TAKEAWAYS} takeaways, got {len(m['takeaways'])}")
     body = [f"{tt.TAKEAWAYS_HEADER} (materials read {m['takeaways_read']})"]
     body += [f"- {b}" for b in m["takeaways"]]
-    body += ["", "Materials from the day"] + material_lines(m, today)
+    body += ["", "Stock reaction (close to close)"] + reaction_lines(m)
+    body += ["", "Materials from the day"]
+    if m.get("folder"):
+        body.append(f"- Stored in: {m['folder']}")
+    body += material_lines(m, today)
     return "\n".join(body) + "\n\n"
 
 
 def with_takeaways(content: str, block: str) -> str:
     top = content.find(tt.BODY_ANCHOR)
     if top < 0:
-        raise SystemExit("task has no '- Company:' line; let the weekly job reformat it first")
+        legacy = _LEGACY_BODY.search(content)
+        if not legacy:
+            raise SystemExit("task has no '- Company:' line; let the weekly job reformat it first")
+        top = legacy.start()
     return block + content[top:]
 
 
@@ -434,6 +594,12 @@ def refresh(ev: dict, manifest: dict) -> bool:
     the takeaways exist: materials alone never mark an event as processed."""
     if not manifest["takeaways"]:
         return False
+    changed = ensure_reaction(manifest, date.today())
+    where = stored_in(manifest)
+    if where and manifest.get("folder") != where:
+        manifest["folder"], changed = where, True
+    if changed:
+        save_manifest(manifest)
     task = dict(ev["task"])
     task["content"] = with_takeaways(task.get("content") or "", render_block(manifest, date.today()))
     if task["content"] == ev["task"].get("content"):

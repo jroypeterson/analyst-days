@@ -48,6 +48,7 @@ def test_real_feed_types_and_dates_the_investor_day_three_weeks_ahead(live_feed)
     assert "AVTR" not in scan.loose_hits
 
 
+@pytest.mark.usefixtures("before_avtr_day")
 def test_feed_candidate_confirms_through_the_unchanged_gates(live_feed, tmp_path):
     conn = init_db(tmp_path / "e.db")
     [event] = ir_feeds.scan_feeds([AVTR], MID_NOV, FEED).strict["AVTR"]
@@ -231,6 +232,7 @@ def test_history_file_is_a_union_not_a_snapshot(tmp_path):
     assert [e["date"] for e in ir_feeds.load_history(path)["AVTR"]] == ["2020-05-01", "2023-12-08"]
 
 
+@pytest.mark.usefixtures("before_avtr_day")
 def test_discover_confirms_from_the_calendar_with_no_search_hit_and_no_filing(
         live_feed, tmp_path, monkeypatch):
     """The whole miss, end to end: nothing from search, nothing on EDGAR, classifier

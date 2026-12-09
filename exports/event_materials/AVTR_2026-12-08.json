@@ -54,5 +54,42 @@
     "Cash and capital: more than $1.5B cumulative free cash flow 2027-2029 at ~90% conversion, capex rising to ~$200M a year; adj. net leverage below 3.0x by end of 2026; opportunistic buybacks; bolt-on M&A only once Revival milestones are on track (p.95-97)",
     "Strategy is the \"Revival\" program: integrate and simplify Avantor around two segments (VWR and BMP) with five pillars - manufacturing and supply-chain investment, talent, simplification, portfolio optimization, go-to-market; roadmap 2026 strengthen foundation, 2027 build momentum, 2028+ outperform (p.16-17, p.23)"
   ],
-  "takeaways_read": "2026-12-08"
+  "takeaways_read": "2026-12-08",
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\AVTR_Avantor\\Company Docs",
+  "reaction": {
+    "symbol": "AVTR",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2026-12-07",
+      "prev_close": 14.95,
+      "day": "2026-12-08",
+      "close": 14.32,
+      "pct": -4.21
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2026-12-07",
+          "prev_close": 7222.54,
+          "day": "2026-12-08",
+          "close": 7257.0801,
+          "pct": 0.48
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2026-12-07",
+          "prev_close": 185.34,
+          "day": "2026-12-08",
+          "close": 185.1,
+          "pct": -0.13
+        }
+      }
+    ]
+  }
 }

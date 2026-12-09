@@ -127,8 +127,48 @@ strategic changes or updates or reiteration of what the strategy is."*
   - An event stays pending while a transcript is neither filed nor ruled out
     (`--status none`), or while anything is marked `not_posted`; the daily due-check
     asks once a day. From day 7 with no transcript the task says so in capitals and
-    the job stays due: **making one from the audio is not built** (Fiscal.ai's page
-    has an audio player; the Mac Studio has no ffmpeg or Whisper installed yet).
+    the job stays due: make one with `scripts/transcribe_audio.py` (below).
+- **Fiscal.ai gives the whole day in one answer (found 2026-12-09).** Each company's
+  Investor Relations page embeds its full event list with exact dates, and opening one
+  event makes the app request `.../quartr-events/<id>/detail`: the slide deck, the
+  release, the audio file and the transcript with speakers and time stamps.
+  `scripts/fiscalai_events.js` (keep it in `localStorage`, `eval` it on each page):
+  `adFx.list(key)`, `adFx.detail(id)` records the APP's own detail answer (the request
+  needs the app's sign-in header, so the helper never issues it itself), `adFx.button`
+  saves the transcript by a real click. The PDFs and the audio on `files.quartr.com`
+  download with plain curl. The company key is Fiscal.ai's (`NYSE_JNJ`, `NASDAQ_IDXX`,
+  MIC codes abroad: `XASX_COH`). Its labels are not consistent: J&J's Enterprise
+  Business Review is "Investor update", Affirm's Investor Forum is "Status update".
+- **Own transcript from the audio: `python scripts/transcribe_audio.py T DATE AUDIO_URL`**
+  (JP 2026-12-09: *"See if you can direct and try it there"*). Run from JRazerP; over
+  Tailscale SSH the Mac Studio downloads the audio and runs `mlx_whisper`
+  (large-v3-turbo; installed 2026-12-09 with `uv tool install --python 3.12 mlx-whisper`,
+  ffmpeg was already there). Measured on J&J's 2026-12-08 day: 7.1 hours of audio in
+  4.3 minutes; against Fiscal.ai's transcript of the same audio, 94% of the words and
+  89% of the number tokens match. No speaker names. Whisper repeats a short line
+  through silences; runs are collapsed with a count. Its time stamps drop the hour
+  field in the first hour, which lost the first hour of the first run until
+  `parse_log` read both forms. Not wired to run by itself: the audio link still comes
+  from the logged-in browser.
+- **Stock reaction and storage folder in the block** (JP 2026-12-09: *"include the stock
+  reaction to the event on that day. Also include where the materials are stored"*).
+  `Stock reaction (close to close)`: prior close to the close of the event's last day,
+  then the next trading day, each beside the S&P 500 and, for a healthcare name, XLV
+  (a local index for a foreign listing). Yahoo daily closes through `yfinance`; a bar
+  dated today is a live price and is ignored. Looked up by `refresh` once the day has
+  ended and again until the next day's close is in. `- Stored in:` is the first line
+  under `Materials from the day`.
+- **Older events still on the list** (JP 2026-12-09: *"make the historical events
+  updated as well that are still in there. So from the last year"*): done 2026-12-09
+  for IDXX, WAY, CI, VEEV, RVTY, COH.AX and AFRM. A task in the pre-2026-10-04 format
+  (`[Investor Day] AFRM`, no key line) is still read as an event (`_parse_legacy`).
+- **"Last held" reads a deeper record.** `scripts/import_event_history.py` unions the
+  marquee days from the sibling project `company_events` (every dated event Fiscal.ai
+  lists per company, back to 2005 for the oldest) into
+  `exports/company_event_history.json`, and writes
+  `exports/company_event_coverage.json`, so "none" reads "none found back to 2005-04
+  (N dated company events checked)" instead of naming a 2-year window. Re-run it after
+  `company_events` is refreshed; the GitHub job reads only the committed files.
 - Learned on the first five (2026-12-08: AVTR, IQV, JNJ, ARE, LLY). When no calendar
   title names a marquee day, `fetch` takes the company's same-day entry and prints
   its title (J&J: "Enterprise Business Review"). An "online" attachment is a web page

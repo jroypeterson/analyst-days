@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "ticker": "IDXX",
+  "company": "IDEXX Laboratories Inc",
+  "event_type": "investor_day",
+  "start": "2026-08-13",
+  "end": "2026-08-13",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Presentation",
+      "url": "",
+      "file": "IDXX 2026 Investor Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "https://fiscal.ai/company/NASDAQ_IDXX/investor-relations/674071/",
+      "file": "IDXX 2026-08-13 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/73dd6756a418698be9766dcf0c36e4eb-2026-08-13-16-14-17.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "Long-term financial model reiterated unchanged (CFO: \"a slide that deliberately doesn't change\"): 10%+ organic revenue growth, 50-100 bps annual comparable operating margin expansion, 1%-2% capital allocation leverage and 15%+ EPS growth, excluding FX, share-based comp tax benefits and unusual items; 2026E is 9-10%, 70-90 bps, 13-15% versus 2020-2025 actuals of 10%, 100 bps, 16% (deck p.140, p.155; transcript 03:37:27)",
+    "CAG Diagnostics recurring revenue, over 80% of company revenue, has 11%-14% long-term organic growth potential (U.S. 10-13%, international 13-16%): net price 2.5%-4%, utilization and innovation 3.5%-4%+, new customers and installed base 2.5%-3%, or 8.5%-11% before any clinical-visit help; 2026E is ~10% despite a 1%-1.5% visit drag (deck p.141, p.150; transcript 00:11:36, 03:32:36)",
+    "Outside CAG Dx, the 10%+ total build assumes 15%+ recurring software and imaging growth, 5%+ CAG capital, and mid to high single digits for Water and LPD; operating margin rose from 18.7% in 2015 to 31.6% in 2025, with over 32% expected for 2026, funded by gross margin and G&A leverage (deck p.144, p.151; transcript 03:25:25, 03:26:31, 03:33:31)",
+    "Capital allocation: capex runs 4%-5% of revenue, about $400 million went to outside deals over five years, and excess cash goes to buybacks, which cut weighted average shares over 20% since 2015 at a $271 average price; free cash flow per share compounded 25% from $1.42 to $13.05 and 2025 ROIC was 50% (deck p.153, p.154; transcript 03:35:40, 03:36:31)",
+    "Strategy is innovation-led utilization growth: innovation adds 2%+ to CAG Dx recurring growth, the ~165K premium installed base has 10%+ annual growth potential toward a 550K+ opportunity, Cancer Dx (11,000+ practices, 20% competitive-lab customers) reaches 40% of canine cancers in 2026 at the same $15, and MultiCue Dx debuts at VMX January 2027 with launch timing and economics undisclosed (deck p.32, p.116, p.146; transcript 00:28:46, 03:39:30)"
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "IDXX",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2026-08-12",
+      "prev_close": 570.58,
+      "day": "2026-08-13",
+      "close": 566.93,
+      "pct": -0.64,
+      "next_day": "2026-08-14",
+      "next_pct": -2.82
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2026-08-12",
+          "prev_close": 7748.5,
+          "day": "2026-08-13",
+          "close": 7798.9902,
+          "pct": 0.65,
+          "next_day": "2026-08-14",
+          "next_pct": -0.17
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2026-08-12",
+          "prev_close": 168.44,
+          "day": "2026-08-13",
+          "close": 168.38,
+          "pct": -0.04,
+          "next_day": "2026-08-14",
+          "next_pct": -0.6
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\IDXX_IDEXX Laboratories\\Company Docs"
+}

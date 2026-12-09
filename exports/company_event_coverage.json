@@ -1,0 +1,1442 @@
+{
+ "schema_version": 1,
+ "source": "company_events (Fiscal.ai event lists)",
+ "coverage": {
+  "068270.KS": {
+   "since": "2023-08-17",
+   "events": 17
+  },
+  "1SXP.DE": {
+   "since": "2025-08-19",
+   "events": 3
+  },
+  "207940": {
+   "since": "2025-05-24",
+   "events": 1
+  },
+  "2269.HK": {
+   "since": "2020-10-19",
+   "events": 10
+  },
+  "4503.T": {
+   "since": "2022-10-17",
+   "events": 16
+  },
+  "4519": {
+   "since": "2023-11-28",
+   "events": 3
+  },
+  "4543.T": {
+   "since": "2025-08-27",
+   "events": 6
+  },
+  "4568.T": {
+   "since": "2017-12-13",
+   "events": 34
+  },
+  "4578.T": {
+   "since": "2026-04-10",
+   "events": 3
+  },
+  "6869.T": {
+   "since": "2024-03-08",
+   "events": 4
+  },
+  "7701.T": {
+   "since": "2026-09-04",
+   "events": 1
+  },
+  "7733.T": {
+   "since": "2022-01-10",
+   "events": 4
+  },
+  "A": {
+   "since": "2015-01-22",
+   "events": 66
+  },
+  "AAPL": {
+   "since": "2012-03-19",
+   "events": 39
+  },
+  "ABBV": {
+   "since": "2015-03-05",
+   "events": 79
+  },
+  "ABT": {
+   "since": "2002-03-27",
+   "events": 29
+  },
+  "ACH": {
+   "since": "2015-03-18",
+   "events": 41
+  },
+  "ACHC": {
+   "since": "2015-04-10",
+   "events": 60
+  },
+  "ACVA": {
+   "since": "2021-02-26",
+   "events": 34
+  },
+  "ADI": {
+   "since": "2015-01-29",
+   "events": 53
+  },
+  "ADPT": {
+   "since": "2019-05-30",
+   "events": 44
+  },
+  "ADSK": {
+   "since": "2011-06-16",
+   "events": 87
+  },
+  "ADUS": {
+   "since": "2015-04-30",
+   "events": 37
+  },
+  "AFRM": {
+   "since": "2020-11-18",
+   "events": 70
+  },
+  "AFX DE": {
+   "since": "2020-05-11",
+   "events": 17
+  },
+  "AGL": {
+   "since": "2021-03-18",
+   "events": 46
+  },
+  "AHCO": {
+   "since": "2017-12-29",
+   "events": 69
+  },
+  "AHR": {
+   "since": "2015-07-30",
+   "events": 36
+  },
+  "ALC": {
+   "since": "2022-01-12",
+   "events": 9
+  },
+  "ALGN": {
+   "since": "2015-04-01",
+   "events": 72
+  },
+  "ALHC": {
+   "since": "2021-03-03",
+   "events": 40
+  },
+  "ALMR": {
+   "since": "2026-03-27",
+   "events": 7
+  },
+  "ALNY": {
+   "since": "2015-03-10",
+   "events": 104
+  },
+  "AMBUB DC": {
+   "since": "2023-03-21",
+   "events": 5
+  },
+  "AMGN": {
+   "since": "2015-04-02",
+   "events": 124
+  },
+  "AMN": {
+   "since": "2015-03-11",
+   "events": 42
+  },
+  "AMP IM": {
+   "since": "2021-07-12",
+   "events": 3
+  },
+  "AMWL": {
+   "since": "2020-08-24",
+   "events": 37
+  },
+  "AMZN": {
+   "since": "2011-07-06",
+   "events": 50
+  },
+  "ANT": {
+   "since": "2026-10-26",
+   "events": 4
+  },
+  "AORT": {
+   "since": "2015-04-20",
+   "events": 53
+  },
+  "ARDT": {
+   "since": "2018-12-04",
+   "events": 31
+  },
+  "ARE": {
+   "since": "2015-04-07",
+   "events": 26
+  },
+  "ARGX": {
+   "since": "2017-04-21",
+   "events": 44
+  },
+  "ARWR": {
+   "since": "2015-01-13",
+   "events": 93
+  },
+  "ARXS": {
+   "since": "2026-03-24",
+   "events": 5
+  },
+  "ATEC": {
+   "since": "2015-04-30",
+   "events": 67
+  },
+  "ATR": {
+   "since": "2015-03-24",
+   "events": 42
+  },
+  "ATRC": {
+   "since": "2015-04-10",
+   "events": 63
+  },
+  "AUNA": {
+   "since": "2020-09-30",
+   "events": 11
+  },
+  "AVAH": {
+   "since": "2021-04-01",
+   "events": 37
+  },
+  "AVTR": {
+   "since": "2019-02-08",
+   "events": 54
+  },
+  "AZN": {
+   "since": "2014-11-18",
+   "events": 19
+  },
+  "AZTA": {
+   "since": "2015-12-11",
+   "events": 54
+  },
+  "BAX": {
+   "since": "2015-03-25",
+   "events": 69
+  },
+  "BAYN": {
+   "since": "2022-02-18",
+   "events": 24
+  },
+  "BBIO": {
+   "since": "2019-05-24",
+   "events": 102
+  },
+  "BBNX": {
+   "since": "2025-01-06",
+   "events": 18
+  },
+  "BDX": {
+   "since": "2015-12-17",
+   "events": 57
+  },
+  "BE": {
+   "since": "2018-06-12",
+   "events": 53
+  },
+  "BFLY": {
+   "since": "2020-05-01",
+   "events": 41
+  },
+  "BIIB": {
+   "since": "2015-04-30",
+   "events": 90
+  },
+  "BIM": {
+   "since": "2024-04-09",
+   "events": 5
+  },
+  "BIO": {
+   "since": "2015-04-01",
+   "events": 31
+  },
+  "BKD": {
+   "since": "2015-02-06",
+   "events": 85
+  },
+  "BLCO": {
+   "since": "2022-01-13",
+   "events": 24
+  },
+  "BLLN": {
+   "since": "2025-10-07",
+   "events": 11
+  },
+  "BMY": {
+   "since": "2015-03-12",
+   "events": 97
+  },
+  "BNTX": {
+   "since": "2019-09-09",
+   "events": 28
+  },
+  "BRKR": {
+   "since": "2015-04-14",
+   "events": 56
+  },
+  "BRO": {
+   "since": "2011-04-27",
+   "events": 49
+  },
+  "BSX": {
+   "since": "2015-03-24",
+   "events": 68
+  },
+  "BTSG": {
+   "since": "2021-10-18",
+   "events": 36
+  },
+  "CAH": {
+   "since": "2015-09-15",
+   "events": 71
+  },
+  "CAT": {
+   "since": "2015-04-20",
+   "events": 54
+  },
+  "CENTA": {
+   "since": "2015-06-11",
+   "events": 53
+  },
+  "CERT": {
+   "since": "2020-11-18",
+   "events": 50
+  },
+  "CHCT": {
+   "since": "2015-04-02",
+   "events": 37
+  },
+  "CHE": {
+   "since": "2015-04-07",
+   "events": 32
+  },
+  "CHWY": {
+   "since": "2019-04-29",
+   "events": 31
+  },
+  "CI": {
+   "since": "2019-03-15",
+   "events": 72
+  },
+  "CIGI": {
+   "since": "2019-04-09",
+   "events": 17
+  },
+  "CLOV": {
+   "since": "2020-02-28",
+   "events": 52
+  },
+  "CNC": {
+   "since": "2015-03-06",
+   "events": 69
+  },
+  "CNI": {
+   "since": "2013-04-23",
+   "events": 63
+  },
+  "CNMD": {
+   "since": "2015-04-17",
+   "events": 39
+  },
+  "COH.AX": {
+   "since": "2021-10-19",
+   "events": 9
+  },
+  "COIN": {
+   "since": "2021-02-25",
+   "events": 51
+  },
+  "COLOB DC": {
+   "since": "2014-06-04",
+   "events": 35
+  },
+  "CON": {
+   "since": "2024-06-14",
+   "events": 16
+  },
+  "COO": {
+   "since": "2015-01-30",
+   "events": 40
+  },
+  "COR": {
+   "since": "2015-01-23",
+   "events": 63
+  },
+  "CP": {
+   "since": "2013-05-01",
+   "events": 151
+  },
+  "CPRT": {
+   "since": "2015-10-16",
+   "events": 31
+  },
+  "CRL": {
+   "since": "2015-03-31",
+   "events": 55
+  },
+  "CROX": {
+   "since": "2012-05-23",
+   "events": 45
+  },
+  "CRSP": {
+   "since": "2016-09-09",
+   "events": 87
+  },
+  "CRWD": {
+   "since": "2019-05-14",
+   "events": 52
+  },
+  "CSL": {
+   "since": "2019-12-03",
+   "events": 24
+  },
+  "CSTL": {
+   "since": "2019-06-26",
+   "events": 59
+  },
+  "CSU": {
+   "since": "2010-03-03",
+   "events": 18
+  },
+  "CTEC LN": {
+   "since": "2022-11-10",
+   "events": 12
+  },
+  "CTRE": {
+   "since": "2015-04-28",
+   "events": 35
+  },
+  "CVNA": {
+   "since": "2017-03-31",
+   "events": 55
+  },
+  "CVS": {
+   "since": "2015-03-27",
+   "events": 88
+  },
+  "CVSG.L": {
+   "since": "2022-11-08",
+   "events": 14
+  },
+  "CYH": {
+   "since": "2015-04-03",
+   "events": 42
+  },
+  "CYTK": {
+   "since": "2015-03-30",
+   "events": 118
+  },
+  "DAE": {
+   "since": "2016-06-14",
+   "events": 5
+  },
+  "DBX": {
+   "since": "2018-02-23",
+   "events": 27
+  },
+  "DCGO": {
+   "since": "2020-09-25",
+   "events": 52
+  },
+  "DGX": {
+   "since": "2015-04-10",
+   "events": 53
+  },
+  "DH": {
+   "since": "2021-08-20",
+   "events": 29
+  },
+  "DHC": {
+   "since": "2015-03-02",
+   "events": 45
+  },
+  "DHR": {
+   "since": "2010-12-15",
+   "events": 73
+  },
+  "DIA.MI": {
+   "since": "2017-06-26",
+   "events": 8
+  },
+  "DOC": {
+   "since": "2015-03-17",
+   "events": 54
+  },
+  "DOCS": {
+   "since": "2021-05-28",
+   "events": 22
+  },
+  "DVA": {
+   "since": "2015-04-30",
+   "events": 49
+  },
+  "DXCM": {
+   "since": "2015-04-13",
+   "events": 50
+  },
+  "EHC": {
+   "since": "2015-03-16",
+   "events": 41
+  },
+  "ELAN": {
+   "since": "2018-08-02",
+   "events": 70
+  },
+  "ELV": {
+   "since": "2015-04-01",
+   "events": 55
+  },
+  "ENOV": {
+   "since": "2015-04-02",
+   "events": 55
+  },
+  "ENSG": {
+   "since": "2015-04-17",
+   "events": 28
+  },
+  "ERF FP": {
+   "since": "2020-12-15",
+   "events": 9
+  },
+  "ESTA": {
+   "since": "2018-06-21",
+   "events": 45
+  },
+  "EVH": {
+   "since": "2015-05-05",
+   "events": 51
+  },
+  "EW": {
+   "since": "2015-03-30",
+   "events": 75
+  },
+  "FDX": {
+   "since": "2012-09-24",
+   "events": 58
+  },
+  "FER": {
+   "since": "2019-04-05",
+   "events": 16
+  },
+  "FI": {
+   "since": "2015-04-06",
+   "events": 68
+  },
+  "FICO": {
+   "since": "2015-01-20",
+   "events": 22
+  },
+  "FIVE": {
+   "since": "2015-04-06",
+   "events": 41
+  },
+  "FLGT": {
+   "since": "2016-09-02",
+   "events": 35
+  },
+  "FMS": {
+   "since": "2018-05-17",
+   "events": 26
+  },
+  "FRE": {
+   "since": "2020-07-13",
+   "events": 41
+  },
+  "FRPT": {
+   "since": "2015-04-13",
+   "events": 66
+  },
+  "FTRE": {
+   "since": "2023-05-15",
+   "events": 28
+  },
+  "GALD.SW": {
+   "since": "2024-03-26",
+   "events": 5
+  },
+  "GDRX": {
+   "since": "2020-08-28",
+   "events": 35
+  },
+  "GEHC": {
+   "since": "2022-10-11",
+   "events": 43
+  },
+  "GETIB SS": {
+   "since": "2006-02-01",
+   "events": 37
+  },
+  "GH": {
+   "since": "2018-09-06",
+   "events": 74
+  },
+  "GILD": {
+   "since": "2015-03-27",
+   "events": 106
+  },
+  "GKOS": {
+   "since": "2015-05-12",
+   "events": 73
+  },
+  "GMED": {
+   "since": "2015-04-30",
+   "events": 29
+  },
+  "GMRS": {
+   "since": "2026-04-17",
+   "events": 9
+  },
+  "GN DC": {
+   "since": "2021-03-17",
+   "events": 10
+  },
+  "GRAL": {
+   "since": "2020-09-09",
+   "events": 35
+  },
+  "GSK": {
+   "since": "2017-04-03",
+   "events": 49
+  },
+  "GXI": {
+   "since": "2015-07-28",
+   "events": 8
+  },
+  "HAE": {
+   "since": "2015-06-11",
+   "events": 41
+  },
+  "HAPV3.SA": {
+   "since": "2026-04-14",
+   "events": 1
+  },
+  "HCA": {
+   "since": "2015-03-19",
+   "events": 69
+  },
+  "HCAT": {
+   "since": "2019-06-27",
+   "events": 36
+  },
+  "HCSG": {
+   "since": "2015-04-14",
+   "events": 18
+  },
+  "HIMS": {
+   "since": "2019-06-28",
+   "events": 31
+  },
+  "HLN": {
+   "since": "2022-07-28",
+   "events": 15
+  },
+  "HNGE": {
+   "since": "2025-03-10",
+   "events": 9
+  },
+  "HOOD": {
+   "since": "2021-07-01",
+   "events": 56
+  },
+  "HR": {
+   "since": "2015-04-30",
+   "events": 25
+  },
+  "HSIC": {
+   "since": "2015-04-24",
+   "events": 85
+  },
+  "HTFL": {
+   "since": "2025-07-17",
+   "events": 13
+  },
+  "HUM": {
+   "since": "2015-03-06",
+   "events": 45
+  },
+  "HYPR": {
+   "since": "2021-01-11",
+   "events": 32
+  },
+  "IART": {
+   "since": "2015-04-15",
+   "events": 64
+  },
+  "ICLR": {
+   "since": "2018-09-10",
+   "events": 23
+  },
+  "ICUI": {
+   "since": "2015-05-08",
+   "events": 41
+  },
+  "IDXX": {
+   "since": "2015-03-25",
+   "events": 56
+  },
+  "ILMN": {
+   "since": "2015-04-08",
+   "events": 90
+  },
+  "IMVT": {
+   "since": "2019-04-16",
+   "events": 69
+  },
+  "INCY": {
+   "since": "2015-04-13",
+   "events": 104
+  },
+  "INMD": {
+   "since": "2019-07-11",
+   "events": 30
+  },
+  "INSM": {
+   "since": "2015-04-15",
+   "events": 83
+  },
+  "INSP": {
+   "since": "2018-04-06",
+   "events": 57
+  },
+  "IONS": {
+   "since": "2015-05-15",
+   "events": 105
+  },
+  "IQV": {
+   "since": "2015-03-23",
+   "events": 50
+  },
+  "IRTC": {
+   "since": "2016-09-23",
+   "events": 62
+  },
+  "ISRG": {
+   "since": "2015-03-06",
+   "events": 39
+  },
+  "ITGR": {
+   "since": "2015-04-13",
+   "events": 56
+  },
+  "JAN": {
+   "since": "2026-02-27",
+   "events": 6
+  },
+  "JNJ": {
+   "since": "2013-10-17",
+   "events": 91
+  },
+  "JPM": {
+   "since": "2015-02-24",
+   "events": 110
+  },
+  "KARD": {
+   "since": "2026-05-26",
+   "events": 9
+  },
+  "KIDS": {
+   "since": "2016-06-16",
+   "events": 51
+  },
+  "KKR": {
+   "since": "2015-11-13",
+   "events": 69
+  },
+  "KLRA": {
+   "since": "2026-03-27",
+   "events": 12
+  },
+  "KRC": {
+   "since": "2015-04-10",
+   "events": 73
+  },
+  "KYMR": {
+   "since": "2020-07-31",
+   "events": 99
+  },
+  "LFST": {
+   "since": "2021-05-17",
+   "events": 25
+  },
+  "LH": {
+   "since": "2011-05-11",
+   "events": 57
+  },
+  "LIN": {
+   "since": "2019-03-01",
+   "events": 29
+  },
+  "LIVN": {
+   "since": "2016-05-03",
+   "events": 61
+  },
+  "LLY": {
+   "since": "2015-03-23",
+   "events": 74
+  },
+  "LMRI": {
+   "since": "2025-11-17",
+   "events": 9
+  },
+  "LNTH": {
+   "since": "2015-03-18",
+   "events": 70
+  },
+  "LONN CH": {
+   "since": "2019-06-03",
+   "events": 17
+  },
+  "LTC": {
+   "since": "2015-04-24",
+   "events": 25
+  },
+  "LULU": {
+   "since": "2013-12-10",
+   "events": 52
+  },
+  "MA": {
+   "since": "2011-09-15",
+   "events": 102
+  },
+  "MAIR": {
+   "since": "2026-03-09",
+   "events": 7
+  },
+  "MCK": {
+   "since": "2015-06-05",
+   "events": 67
+  },
+  "MCO": {
+   "since": "2012-09-12",
+   "events": 72
+  },
+  "MD": {
+   "since": "2015-03-20",
+   "events": 35
+  },
+  "MDA": {
+   "since": "2021-09-15",
+   "events": 22
+  },
+  "MDGL": {
+   "since": "2015-04-30",
+   "events": 70
+  },
+  "MDLN": {
+   "since": "2025-10-28",
+   "events": 15
+  },
+  "MDT": {
+   "since": "2015-07-24",
+   "events": 80
+  },
+  "MED": {
+   "since": "2026-06-04",
+   "events": 1
+  },
+  "MEDP": {
+   "since": "2016-06-24",
+   "events": 31
+  },
+  "MICC": {
+   "since": "2025-09-09",
+   "events": 5
+  },
+  "MMED": {
+   "since": "2025-12-19",
+   "events": 16
+  },
+  "MMSI": {
+   "since": "2015-03-16",
+   "events": 49
+  },
+  "MNKD": {
+   "since": "2015-04-10",
+   "events": 70
+  },
+  "MOBI": {
+   "since": "2026-04-17",
+   "events": 8
+  },
+  "MOH": {
+   "since": "2015-03-26",
+   "events": 41
+  },
+  "MOVE": {
+   "since": "2024-09-25",
+   "events": 3
+  },
+  "MPT": {
+   "since": "2015-04-15",
+   "events": 33
+  },
+  "MRK": {
+   "since": "2015-04-13",
+   "events": 102
+  },
+  "MRNA": {
+   "since": "2018-11-09",
+   "events": 111
+  },
+  "MRVI": {
+   "since": "2020-10-29",
+   "events": 41
+  },
+  "MSFT": {
+   "since": "2011-05-10",
+   "events": 108
+  },
+  "MTD": {
+   "since": "2015-03-16",
+   "events": 44
+  },
+  "MWH": {
+   "since": "2026-01-16",
+   "events": 6
+  },
+  "MYGN": {
+   "since": "2015-10-15",
+   "events": 64
+  },
+  "NEO": {
+   "since": "2015-05-08",
+   "events": 56
+  },
+  "NFLX": {
+   "since": "2015-04-10",
+   "events": 47
+  },
+  "NHI": {
+   "since": "2015-03-20",
+   "events": 33
+  },
+  "NHP": {
+   "since": "2026-01-20",
+   "events": 7
+  },
+  "NNOX": {
+   "since": "2020-07-30",
+   "events": 22
+  },
+  "NOVT": {
+   "since": "2015-03-09",
+   "events": 26
+  },
+  "NSIS-B.CO": {
+   "since": "2019-06-17",
+   "events": 15
+  },
+  "NTRA": {
+   "since": "2015-06-01",
+   "events": 80
+  },
+  "NVCR": {
+   "since": "2015-08-31",
+   "events": 59
+  },
+  "NVDA": {
+   "since": "2014-05-23",
+   "events": 184
+  },
+  "NVO": {
+   "since": "2019-03-21",
+   "events": 35
+  },
+  "NVS": {
+   "since": "2021-03-02",
+   "events": 40
+  },
+  "NVST": {
+   "since": "2019-07-22",
+   "events": 36
+  },
+  "OFIX": {
+   "since": "2015-04-30",
+   "events": 44
+  },
+  "OHI": {
+   "since": "2015-05-15",
+   "events": 54
+  },
+  "OMCL": {
+   "since": "2015-04-20",
+   "events": 36
+  },
+  "OMDA": {
+   "since": "2025-05-09",
+   "events": 11
+  },
+  "ONC": {
+   "since": "2015-10-16",
+   "events": 68
+  },
+  "ONT.L": {
+   "since": "2023-01-17",
+   "events": 26
+  },
+  "OPCH": {
+   "since": "2015-03-10",
+   "events": 97
+  },
+  "OSCR": {
+   "since": "2021-02-05",
+   "events": 38
+  },
+  "PACB": {
+   "since": "2015-04-06",
+   "events": 79
+  },
+  "PACS": {
+   "since": "2024-03-13",
+   "events": 14
+  },
+  "PAHC": {
+   "since": "2015-09-24",
+   "events": 37
+  },
+  "PBLS": {
+   "since": "2026-05-19",
+   "events": 12
+  },
+  "PCVX": {
+   "since": "2020-05-22",
+   "events": 72
+  },
+  "PEN": {
+   "since": "2015-08-14",
+   "events": 58
+  },
+  "PETS": {
+   "since": "2015-06-08",
+   "events": 27
+  },
+  "PFE": {
+   "since": "2015-03-12",
+   "events": 109
+  },
+  "PGNY": {
+   "since": "2019-09-27",
+   "events": 47
+  },
+  "PHG": {
+   "since": "2015-09-15",
+   "events": 22
+  },
+  "PHR": {
+   "since": "2019-06-21",
+   "events": 24
+  },
+  "PLSE": {
+   "since": "2015-12-22",
+   "events": 70
+  },
+  "PNTG": {
+   "since": "2019-05-06",
+   "events": 24
+  },
+  "PODD": {
+   "since": "2015-04-02",
+   "events": 70
+  },
+  "PRCT": {
+   "since": "2021-08-18",
+   "events": 47
+  },
+  "PRVA": {
+   "since": "2021-04-07",
+   "events": 25
+  },
+  "Q": {
+   "since": "2025-04-24",
+   "events": 15
+  },
+  "QDEL": {
+   "since": "2020-11-12",
+   "events": 34
+  },
+  "QGEN": {
+   "since": "2020-06-30",
+   "events": 73
+  },
+  "RDNT": {
+   "since": "2015-04-30",
+   "events": 49
+  },
+  "REGN": {
+   "since": "2015-03-16",
+   "events": 97
+  },
+  "RGEN": {
+   "since": "2015-04-17",
+   "events": 65
+  },
+  "RMD": {
+   "since": "2015-06-05",
+   "events": 58
+  },
+  "ROG.SW": {
+   "since": "2021-01-13",
+   "events": 91
+  },
+  "ROIV": {
+   "since": "2021-10-29",
+   "events": 76
+  },
+  "RPD": {
+   "since": "2015-06-11",
+   "events": 54
+  },
+  "RPRX": {
+   "since": "2020-05-22",
+   "events": 69
+  },
+  "RVMD": {
+   "since": "2020-01-17",
+   "events": 62
+  },
+  "RVTY": {
+   "since": "2015-03-11",
+   "events": 76
+  },
+  "RXST": {
+   "since": "2021-07-09",
+   "events": 48
+  },
+  "RYTM": {
+   "since": "2017-09-05",
+   "events": 69
+  },
+  "SBRA": {
+   "since": "2015-04-28",
+   "events": 30
+  },
+  "SCI": {
+   "since": "2015-03-17",
+   "events": 69
+  },
+  "SDGR": {
+   "since": "2020-01-10",
+   "events": 52
+  },
+  "SDZ": {
+   "since": "2023-09-30",
+   "events": 12
+  },
+  "SECARE SS": {
+   "since": "2021-09-27",
+   "events": 8
+  },
+  "SECTB SS": {
+   "since": "2019-09-26",
+   "events": 3
+  },
+  "SFZN.SW": {
+   "since": "2023-05-05",
+   "events": 4
+  },
+  "SGHT": {
+   "since": "2021-06-23",
+   "events": 37
+  },
+  "SGRY": {
+   "since": "2015-08-17",
+   "events": 38
+  },
+  "SHC": {
+   "since": "2020-10-23",
+   "events": 49
+  },
+  "SHL GY": {
+   "since": "2019-08-08",
+   "events": 28
+  },
+  "SIBN": {
+   "since": "2018-09-20",
+   "events": 46
+  },
+  "SMMT": {
+   "since": "2015-01-30",
+   "events": 59
+  },
+  "SNN": {
+   "since": "2020-09-08",
+   "events": 32
+  },
+  "SNY": {
+   "since": "2016-05-25",
+   "events": 54
+  },
+  "SOLV": {
+   "since": "2024-02-20",
+   "events": 23
+  },
+  "SOM.AX": {
+   "since": "2025-10-20",
+   "events": 3
+  },
+  "SOON": {
+   "since": "2020-02-18",
+   "events": 15
+  },
+  "SPCX": {
+   "since": "2026-05-20",
+   "events": 7
+  },
+  "SPGI": {
+   "since": "2011-04-27",
+   "events": 86
+  },
+  "SPOT": {
+   "since": "2018-02-28",
+   "events": 16
+  },
+  "SRRK": {
+   "since": "2018-04-27",
+   "events": 68
+  },
+  "SRT.DE": {
+   "since": "2021-03-26",
+   "events": 12
+  },
+  "SRTA": {
+   "since": "2019-08-23",
+   "events": 50
+  },
+  "STAA": {
+   "since": "2015-05-27",
+   "events": 84
+  },
+  "STE": {
+   "since": "2019-06-05",
+   "events": 24
+  },
+  "STMN.SW": {
+   "since": "2021-12-16",
+   "events": 3
+  },
+  "STRW": {
+   "since": "2022-03-28",
+   "events": 12
+  },
+  "STVN": {
+   "since": "2021-06-21",
+   "events": 35
+  },
+  "SUNPHARMA": {
+   "since": "2020-03-11",
+   "events": 28
+  },
+  "SYK": {
+   "since": "2015-03-19",
+   "events": 58
+  },
+  "TAK": {
+   "since": "2021-04-06",
+   "events": 31
+  },
+  "TCMD": {
+   "since": "2016-01-25",
+   "events": 44
+  },
+  "TDOC": {
+   "since": "2015-05-29",
+   "events": 56
+  },
+  "TECH": {
+   "since": "2015-09-18",
+   "events": 93
+  },
+  "TEM": {
+   "since": "2024-05-20",
+   "events": 22
+  },
+  "TEVA": {
+   "since": "2018-01-29",
+   "events": 73
+  },
+  "TFX": {
+   "since": "2015-03-17",
+   "events": 50
+  },
+  "THC": {
+   "since": "2015-03-27",
+   "events": 48
+  },
+  "TMDX": {
+   "since": "2019-04-05",
+   "events": 55
+  },
+  "TMO": {
+   "since": "2011-05-19",
+   "events": 77
+  },
+  "TNDM": {
+   "since": "2015-04-09",
+   "events": 108
+  },
+  "TPL": {
+   "since": "2020-12-14",
+   "events": 40
+  },
+  "TRUP": {
+   "since": "2015-04-23",
+   "events": 49
+  },
+  "TSLA": {
+   "since": "2012-01-17",
+   "events": 174
+  },
+  "TWST": {
+   "since": "2018-10-03",
+   "events": 55
+  },
+  "TXG": {
+   "since": "2019-08-19",
+   "events": 47
+  },
+  "U": {
+   "since": "2020-08-24",
+   "events": 25
+  },
+  "UBER": {
+   "since": "2019-04-11",
+   "events": 54
+  },
+  "UCB": {
+   "since": "2019-10-10",
+   "events": 16
+  },
+  "UFPT": {
+   "since": "2015-04-29",
+   "events": 37
+  },
+  "UHS": {
+   "since": "2015-04-09",
+   "events": 62
+  },
+  "ULS": {
+   "since": "2023-11-13",
+   "events": 26
+  },
+  "UNH": {
+   "since": "2010-11-30",
+   "events": 66
+  },
+  "UPS": {
+   "since": "2013-03-26",
+   "events": 46
+  },
+  "USPH": {
+   "since": "2015-04-09",
+   "events": 22
+  },
+  "UTHR": {
+   "since": "2015-04-30",
+   "events": 66
+  },
+  "V": {
+   "since": "2010-10-26",
+   "events": 93
+  },
+  "VCEL": {
+   "since": "2015-03-25",
+   "events": 47
+  },
+  "VCYT": {
+   "since": "2015-04-08",
+   "events": 71
+  },
+  "VEEV": {
+   "since": "2015-05-05",
+   "events": 71
+  },
+  "VETO.PA": {
+   "since": "2026-04-28",
+   "events": 4
+  },
+  "VIRP.PA": {
+   "since": "2026-03-05",
+   "events": 4
+  },
+  "VLTO": {
+   "since": "2023-08-03",
+   "events": 13
+  },
+  "VMD": {
+   "since": "2019-07-10",
+   "events": 35
+  },
+  "VREX": {
+   "since": "2016-08-11",
+   "events": 49
+  },
+  "VRTX": {
+   "since": "2015-04-17",
+   "events": 75
+  },
+  "VTR": {
+   "since": "2015-04-02",
+   "events": 78
+  },
+  "VTRS": {
+   "since": "2021-02-22",
+   "events": 43
+  },
+  "WAT": {
+   "since": "2015-04-01",
+   "events": 69
+  },
+  "WAY": {
+   "since": "2023-10-16",
+   "events": 29
+  },
+  "WELL": {
+   "since": "2015-03-27",
+   "events": 41
+  },
+  "WMT": {
+   "since": "2015-04-22",
+   "events": 83
+  },
+  "WOOF": {
+   "since": "2020-12-03",
+   "events": 25
+  },
+  "WST": {
+   "since": "2015-03-04",
+   "events": 67
+  },
+  "XE": {
+   "since": "2026-03-20",
+   "events": 7
+  },
+  "XRAY": {
+   "since": "2015-04-10",
+   "events": 61
+  },
+  "XRN": {
+   "since": "2016-04-01",
+   "events": 32
+  },
+  "YPSN": {
+   "since": "2025-04-22",
+   "events": 3
+  },
+  "ZBH": {
+   "since": "2015-03-23",
+   "events": 51
+  },
+  "ZTS": {
+   "since": "2015-03-20",
+   "events": 73
+  }
+ }
+}

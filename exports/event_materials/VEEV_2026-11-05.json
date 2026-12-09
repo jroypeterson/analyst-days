@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "ticker": "VEEV",
+  "company": "Veeva Systems Inc.",
+  "event_type": "investor_day",
+  "start": "2026-11-05",
+  "end": "2026-11-05",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Presentation",
+      "url": "",
+      "file": "VEEV 2026 Investor Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "https://fiscal.ai/company/NYSE_VEEV/investor-relations/771292/",
+      "file": "VEEV 2026-11-05 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/e83c7583735c65624a8116693a8f16ed-2026-11-05-23-53-48.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "$6B revenue run-rate goal for calendar year-end 2030 (roughly fiscal 2031), set in 2024, reiterated as on track from $3.7B annualized Q2 FY27: subscription $3,067M to $5,200M, services $645M to $800M; CFO: \"not a CAGR, not a forecast\"; CEO will not update it this year or next (deck p.48, p.49; transcript 01:01:12, 01:30:46, 02:12:56)",
+    "The $6B was built bottom-up on products existing when set and does not depend on Falcon, Vault AI (priced at a fixed 10% of the Vault) or Aspen, none with a financial target; TAM raised to $30B+ from $20B on industry AI, about 12% penetrated; $1B+ CRO Study Suite opportunity was already in TAM (deck p.42; transcript 02:00:56, 00:59:00, 00:03:34, 01:51:20)",
+    "2030 revenue mix goal is Development Cloud 40%, Quality Cloud 20%, Commercial Solutions 40% versus 38%, 18%, 44% today on $3.71B; Quality has 600+ customers and a $600M+ run rate and is reported separately from fiscal 2028; CFO: no material change to the 2030 view, the Commercial share shift is exhibit simplification around medtech (deck p.43, p.16; transcript 00:56:46, 01:41:40)",
+    "Margin floor of 35%+ within the 2030 goal is \"a floor, not a target\", with margin guided annually; fiscal 2027 guidance is $3.69B revenue and $1.64B non-GAAP operating income, about 44% margin, roughly flat year over year; Q3 FY27 expected to meet or exceed guidance of $932-935M revenue, results December 3 (deck p.49, p.50, p.39; transcript 01:01:53, 00:55:06)",
+    "Services guided above $600M in fiscal 2027 at non-GAAP margins typically above 25%; Business Consulting (about 20% of services) is the main services growth driver through 2030 while CRM-migration services taper toward 2029; capital priorities unchanged: organic product investment, disciplined M&A with no debt-funded deal anticipated, then share repurchase (deck p.47, p.36; transcript 00:59:47, 01:00:31, 01:58:32, 02:11:29)"
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "VEEV",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2026-11-04",
+      "prev_close": 310.63,
+      "day": "2026-11-05",
+      "close": 310.1,
+      "pct": -0.17,
+      "next_day": "2026-11-06",
+      "next_pct": -2.05
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2026-11-04",
+          "prev_close": 7688.6201,
+          "day": "2026-11-05",
+          "close": 7353.73,
+          "pct": -4.36,
+          "next_day": "2026-11-06",
+          "next_pct": 0.31
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2026-11-04",
+          "prev_close": 189.66,
+          "day": "2026-11-05",
+          "close": 184.91,
+          "pct": -2.5,
+          "next_day": "2026-11-06",
+          "next_pct": -0.06
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\VEEV_Veeva Systems\\Company Docs"
+}

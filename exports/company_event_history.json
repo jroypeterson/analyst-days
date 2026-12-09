@@ -2,6 +2,116 @@
  "schema_version": 1,
  "source": "company investor-site events feeds",
  "events": {
+  "068270.KS": [
+   {
+    "date": "2024-11-27",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/XKRX_068270/investor-relations/307561/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "2269.HK": [
+   {
+    "date": "2023-08-09",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/XHKG_2269/investor-relations/371434/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "4503.T": [
+   {
+    "date": "2026-03-31",
+    "event_type": "rd_day",
+    "title": "R&D Day 2026",
+    "url": "https://fiscal.ai/company/XJPX_4503/investor-relations/630996/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "4543.T": [
+   {
+    "date": "2026-06-11",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://fiscal.ai/company/XJPX_4543/investor-relations/621505/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "4568.T": [
+   {
+    "date": "2017-12-13",
+    "event_type": "rd_day",
+    "title": "R&D Day 2017",
+    "url": "https://fiscal.ai/company/XJPX_4568/investor-relations/386392/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2019-12-19",
+    "event_type": "rd_day",
+    "title": "R&D Day 2019",
+    "url": "https://fiscal.ai/company/XJPX_4568/investor-relations/386379/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2020-12-15",
+    "event_type": "rd_day",
+    "title": "R&D Day 2020",
+    "url": "https://fiscal.ai/company/XJPX_4568/investor-relations/386372/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-12-14",
+    "event_type": "rd_day",
+    "title": "R&D Day 2021",
+    "url": "https://fiscal.ai/company/XJPX_4568/investor-relations/386360/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-12-12",
+    "event_type": "rd_day",
+    "title": "R&D Day 2022",
+    "url": "https://fiscal.ai/company/XJPX_4568/investor-relations/386357/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-03-14",
+    "event_type": "investor_day",
+    "title": "Investor Briefing",
+    "url": "https://fiscal.ai/company/XJPX_4568/investor-relations/129450/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-06-06",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/XJPX_4568/investor-relations/129448/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-12-11",
+    "event_type": "rd_day",
+    "title": "R&D Day 2023",
+    "url": "https://fiscal.ai/company/XJPX_4568/investor-relations/145724/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "6869.T": [
+   {
+    "date": "2024-03-08",
+    "event_type": "rd_day",
+    "title": "R&D Day 2024",
+    "url": "https://fiscal.ai/company/XJPX_6869/investor-relations/169560/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-03-07",
+    "event_type": "rd_day",
+    "title": "R&D Day 2025",
+    "url": "https://fiscal.ai/company/XJPX_6869/investor-relations/359019/",
+    "source": "fiscal.ai"
+   }
+  ],
   "A": [
    {
     "date": "2015-05-22",
@@ -22,10 +132,185 @@
     "url": "https://investor.agilent.com/news-and-events/events/event-details/2018/Agilent-Technologies-Inc-Analyst-and-Investor-Meeting/default.aspx"
    },
    {
+    "date": "2020-12-09",
+    "event_type": "investor_day",
+    "title": "Investor Day 2020",
+    "url": "https://fiscal.ai/company/NYSE_A/investor-relations/403850/",
+    "source": "fiscal.ai"
+   },
+   {
     "date": "2024-12-17",
     "event_type": "investor_day",
     "title": "2024 Agilent Technologies Analyst and Investor Day",
     "url": "https://investor.agilent.com/news-and-events/events/event-details/2024/2024-Agilent-Technologies-Analyst-and-Investor-Day-2024-txGmVrgAp-/default.aspx"
+   }
+  ],
+  "ABBV": [
+   {
+    "date": "2016-06-03",
+    "event_type": "rd_day",
+    "title": "R&D Day 2016",
+    "url": "https://fiscal.ai/company/NYSE_ABBV/investor-relations/63872/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "ACH": [
+   {
+    "date": "2021-05-26",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_ACH/investor-relations/2367/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-12-06",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NYSE_ACH/investor-relations/146821/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "ACHC": [
+   {
+    "date": "2022-12-07",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_ACHC/investor-relations/46666/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "ACVA": [
+   {
+    "date": "2022-03-01",
+    "event_type": "analyst_day",
+    "title": "Analyst Day 2022",
+    "url": "https://fiscal.ai/company/NYSE_ACVA/investor-relations/15441/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-06-01",
+    "event_type": "analyst_day",
+    "title": "Analyst Day 2023",
+    "url": "https://fiscal.ai/company/NYSE_ACVA/investor-relations/77205/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-03-11",
+    "event_type": "analyst_day",
+    "title": "Analyst Day 2025",
+    "url": "https://fiscal.ai/company/NYSE_ACVA/investor-relations/363038/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "ADI": [
+   {
+    "date": "2022-04-05",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_ADI/investor-relations/18248/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "ADSK": [
+   {
+    "date": "2012-06-19",
+    "event_type": "investor_day",
+    "title": "Investor Day 2012",
+    "url": "https://fiscal.ai/company/NASDAQ_ADSK/investor-relations/172558/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2013-10-02",
+    "event_type": "investor_day",
+    "title": "Investor Day 2013",
+    "url": "https://fiscal.ai/company/NASDAQ_ADSK/investor-relations/172542/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2014-10-01",
+    "event_type": "investor_day",
+    "title": "Investor Day 2014",
+    "url": "https://fiscal.ai/company/NASDAQ_ADSK/investor-relations/172521/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2015-09-29",
+    "event_type": "investor_day",
+    "title": "Investor Day 2015",
+    "url": "https://fiscal.ai/company/NASDAQ_ADSK/investor-relations/77933/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2016-12-06",
+    "event_type": "investor_day",
+    "title": "Investor Day 2016",
+    "url": "https://fiscal.ai/company/NASDAQ_ADSK/investor-relations/77925/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2018-03-28",
+    "event_type": "investor_day",
+    "title": "Investor Day 2018",
+    "url": "https://fiscal.ai/company/NASDAQ_ADSK/investor-relations/77917/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2019-03-28",
+    "event_type": "investor_day",
+    "title": "Investor Day 2019",
+    "url": "https://fiscal.ai/company/NASDAQ_ADSK/investor-relations/24435/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2020-06-03",
+    "event_type": "investor_day",
+    "title": "Investor Day 2020",
+    "url": "https://fiscal.ai/company/NASDAQ_ADSK/investor-relations/24437/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-09-01",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_ADSK/investor-relations/24440/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-03-22",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_ADSK/investor-relations/58914/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-10-07",
+    "event_type": "investor_day",
+    "title": "Investor Day 2025",
+    "url": "https://fiscal.ai/company/NASDAQ_ADSK/investor-relations/381967/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "AFRM": [
+   {
+    "date": "2021-09-28",
+    "event_type": "investor_day",
+    "title": "Affirm Investor Forum",
+    "url": "https://fiscal.ai/company/NASDAQ_AFRM/investor-relations/38844/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-11-14",
+    "event_type": "investor_day",
+    "title": "Investor Forum 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_AFRM/investor-relations/130630/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-05-12",
+    "event_type": "investor_day",
+    "title": "Status update",
+    "url": "https://fiscal.ai/company/NASDAQ_AFRM/investor-relations/642603/",
+    "source": "fiscal.ai"
    }
   ],
   "AGL": [
@@ -40,6 +325,15 @@
     "event_type": "investor_day",
     "title": "agilon health 2023 Investor Day",
     "url": "https://investors.agilonhealth.com/events-and-presentations/events/event-details/2023/agilon-health-2023-Investor-Day-2023-9bw-XVU7lj/default.aspx"
+   }
+  ],
+  "AHCO": [
+   {
+    "date": "2022-09-16",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_AHCO/investor-relations/33582/",
+    "source": "fiscal.ai"
    }
   ],
   "ALC": [
@@ -74,7 +368,262 @@
     "url": "https://investor.alcon.com/news-and-events/events-and-presentations/event-details/2025/Alcons-2025-Capital-Markets-Day-2025-6w85_Spqte/default.aspx"
    }
   ],
+  "ALGN": [
+   {
+    "date": "2018-05-23",
+    "event_type": "analyst_day",
+    "title": "Analyst Day 2018",
+    "url": "https://fiscal.ai/company/NASDAQ_ALGN/investor-relations/113852/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2020-11-23",
+    "event_type": "investor_day",
+    "title": "Investor Day 2020",
+    "url": "https://fiscal.ai/company/NASDAQ_ALGN/investor-relations/398666/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-10-29",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_ALGN/investor-relations/398663/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-09-06",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_ALGN/investor-relations/90437/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-05-06",
+    "event_type": "investor_day",
+    "title": "Investor Day 2025",
+    "url": "https://fiscal.ai/company/NASDAQ_ALGN/investor-relations/334865/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "ALNY": [
+   {
+    "date": "2020-12-15",
+    "event_type": "rd_day",
+    "title": "R&D Day 2020",
+    "url": "https://fiscal.ai/company/NASDAQ_ALNY/investor-relations/538344/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2020-12-16",
+    "event_type": "rd_day",
+    "title": "R&D Day 2020",
+    "url": "https://fiscal.ai/company/NASDAQ_ALNY/investor-relations/538343/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-11-19",
+    "event_type": "rd_day",
+    "title": "R&D Day 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_ALNY/investor-relations/538300/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-10-21",
+    "event_type": "rd_day",
+    "title": "R&D Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_ALNY/investor-relations/538267/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-12-15",
+    "event_type": "rd_day",
+    "title": "R&D Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_ALNY/investor-relations/46688/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-12-13",
+    "event_type": "rd_day",
+    "title": "R&D Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_ALNY/investor-relations/147625/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-10-09",
+    "event_type": "investor_day",
+    "title": "TTR Investor Day",
+    "url": "https://fiscal.ai/company/NASDAQ_ALNY/investor-relations/237429/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "AMBUB DC": [
+   {
+    "date": "2023-03-21",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2023",
+    "url": "https://fiscal.ai/company/XCSE_AMBU.B/investor-relations/59758/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-10-01",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2025",
+    "url": "https://fiscal.ai/company/XCSE_AMBU.B/investor-relations/381024/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "AMP IM": [
+   {
+    "date": "2021-09-13",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2021",
+    "url": "https://fiscal.ai/company/XMIL_AMP/investor-relations/334082/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "AORT": [
+   {
+    "date": "2022-03-23",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NYSE_AORT/investor-relations/17725/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "ARE": [
+   {
+    "date": "2023-11-29",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NYSE_ARE/investor-relations/145701/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-12-04",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NYSE_ARE/investor-relations/265664/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-12-03",
+    "event_type": "investor_day",
+    "title": "Investor Day 2025",
+    "url": "https://fiscal.ai/company/NYSE_ARE/investor-relations/405103/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-12-02",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://fiscal.ai/company/NYSE_ARE/investor-relations/724093/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "ARGX": [
+   {
+    "date": "2021-07-20",
+    "event_type": "rd_day",
+    "title": "R&D Day 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_ARGX/investor-relations/335790/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-07-16",
+    "event_type": "rd_day",
+    "title": "R&D Day 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_ARGX/investor-relations/203454/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "ARWR": [
+   {
+    "date": "2015-09-24",
+    "event_type": "investor_day",
+    "title": "Investor Day 2015",
+    "url": "https://fiscal.ai/company/NASDAQ_ARWR/investor-relations/362612/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-05-26",
+    "event_type": "rd_day",
+    "title": "Pulmonary R&D Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_ARWR/investor-relations/22709/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-06-01",
+    "event_type": "rd_day",
+    "title": "R&D Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_ARWR/investor-relations/77211/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "ATEC": [
+   {
+    "date": "2022-10-25",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022 Presentation",
+    "url": "https://fiscal.ai/company/NASDAQ_ATEC/investor-relations/41688/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "ATR": [
+   {
+    "date": "2019-09-05",
+    "event_type": "analyst_day",
+    "title": "Analyst Day 2019",
+    "url": "https://fiscal.ai/company/NYSE_ATR/investor-relations/387601/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-09-10",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_ATR/investor-relations/387603/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-09-08",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NYSE_ATR/investor-relations/92730/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-09-09",
+    "event_type": "investor_day",
+    "title": "Investor Day 2025",
+    "url": "https://fiscal.ai/company/NYSE_ATR/investor-relations/380380/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "ATRC": [
+   {
+    "date": "2025-03-26",
+    "event_type": "investor_day",
+    "title": "Investor Day 2025",
+    "url": "https://fiscal.ai/company/NASDAQ_ATRC/investor-relations/309114/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "AUNA": [
+   {
+    "date": "2026-10-22",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://fiscal.ai/company/NYSE_AUNA/investor-relations/756752/",
+    "source": "fiscal.ai"
+   }
+  ],
   "AVTR": [
+   {
+    "date": "2021-09-09",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_AVTR/investor-relations/3608/",
+    "source": "fiscal.ai"
+   },
    {
     "date": "2023-12-08",
     "event_type": "investor_day",
@@ -88,6 +637,82 @@
     "url": "https://ir.avantorsciences.com/investors/news-and-events/events/events/event-details/2026/Avantor-Investor-Day/default.aspx"
    }
   ],
+  "AZN": [
+   {
+    "date": "2014-11-18",
+    "event_type": "investor_day",
+    "title": "Investor Day 2014",
+    "url": "https://fiscal.ai/company/NYSE_AZN/investor-relations/122691/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2020-06-01",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2020",
+    "url": "https://fiscal.ai/company/NYSE_AZN/investor-relations/4963/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-05-21",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2024",
+    "url": "https://fiscal.ai/company/NYSE_AZN/investor-relations/184779/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "AZTA": [
+   {
+    "date": "2016-06-01",
+    "event_type": "investor_day",
+    "title": "Investor Day 2016",
+    "url": "https://fiscal.ai/company/NASDAQ_AZTA/investor-relations/367934/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2018-05-22",
+    "event_type": "investor_day",
+    "title": "Investor Day 2018",
+    "url": "https://fiscal.ai/company/NASDAQ_AZTA/investor-relations/196927/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2019-09-17",
+    "event_type": "investor_day",
+    "title": "Investor Day 2019",
+    "url": "https://fiscal.ai/company/NASDAQ_AZTA/investor-relations/196917/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-11-16",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_AZTA/investor-relations/196906/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-03-14",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_AZTA/investor-relations/157383/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-12-10",
+    "event_type": "investor_day",
+    "title": "Investor Day 2025",
+    "url": "https://fiscal.ai/company/NASDAQ_AZTA/investor-relations/400538/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "BAYN": [
+   {
+    "date": "2024-03-05",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2024",
+    "url": "https://fiscal.ai/company/XETR_BAYN/investor-relations/166006/",
+    "source": "fiscal.ai"
+   }
+  ],
   "BBIO": [
    {
     "date": "2020-09-20",
@@ -96,10 +721,26 @@
     "url": "https://investor.bridgebio.com/events-and-presentations/event-details/2020/BridgeBio-Pharma-Inc-RD-Day/default.aspx"
    },
    {
+    "date": "2020-09-29",
+    "event_type": "rd_day",
+    "title": "R&D Day 2020",
+    "url": "https://fiscal.ai/company/NASDAQ_BBIO/investor-relations/179395/",
+    "source": "fiscal.ai"
+   },
+   {
     "date": "2021-10-12",
     "event_type": "rd_day",
     "title": "BridgeBio Pharma, Inc. R&D Day",
     "url": "https://investor.bridgebio.com/events-and-presentations/event-details/2021/BridgeBio-Pharma-Inc-RD-Day/default.aspx"
+   }
+  ],
+  "BDX": [
+   {
+    "date": "2021-11-12",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_BDX/investor-relations/5821/",
+    "source": "fiscal.ai"
    }
   ],
   "BE": [
@@ -118,6 +759,24 @@
     "url": "https://ir.butterflynetwork.com/events-and-presentations/events/event-details/2024/Butterfly-Network-Inc-Investor-Day/default.aspx"
    }
   ],
+  "BIIB": [
+   {
+    "date": "2021-09-21",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_BIIB/investor-relations/7300/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "BIM": [
+   {
+    "date": "2024-04-09",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2024",
+    "url": "https://fiscal.ai/company/XPAR_BIM/investor-relations/181211/",
+    "source": "fiscal.ai"
+   }
+  ],
   "BIO": [
    {
     "date": "2022-02-25",
@@ -126,12 +785,88 @@
     "url": "https://investors.bio-rad.com/events-and-presentations/events/event-details/2022/Bio-Rad-Investor-Day-2022/default.aspx"
    }
   ],
+  "BKD": [
+   {
+    "date": "2026-01-30",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://fiscal.ai/company/NYSE_BKD/investor-relations/543223/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "BLCO": [
+   {
+    "date": "2025-11-13",
+    "event_type": "investor_day",
+    "title": "Investor Day 2025",
+    "url": "https://fiscal.ai/company/NYSE_BLCO/investor-relations/381096/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-06-01",
+    "event_type": "rd_day",
+    "title": "R&D Day 2026",
+    "url": "https://fiscal.ai/company/NYSE_BLCO/investor-relations/663153/",
+    "source": "fiscal.ai"
+   }
+  ],
   "BMY": [
+   {
+    "date": "2021-11-16",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_BMY/investor-relations/25992/",
+    "source": "fiscal.ai"
+   },
    {
     "date": "2023-09-14",
     "event_type": "rd_day",
     "title": "Bristol Myers Squibb 2023 R&D Day",
     "url": "https://investor.bms.com/iframes/events-and-presentations/event-details/2023/BMS-2023-RD-Day/default.aspx"
+   }
+  ],
+  "BNTX": [
+   {
+    "date": "2022-06-29",
+    "event_type": "rd_day",
+    "title": "Innovation Series Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_BNTX/investor-relations/156014/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-11-07",
+    "event_type": "rd_day",
+    "title": "Innovation Series Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_BNTX/investor-relations/119023/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-10-01",
+    "event_type": "investor_day",
+    "title": "AI Day 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_BNTX/investor-relations/233101/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-11-14",
+    "event_type": "rd_day",
+    "title": "R&D Day 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_BNTX/investor-relations/251933/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-10-01",
+    "event_type": "investor_day",
+    "title": "AI Day 2025",
+    "url": "https://fiscal.ai/company/NASDAQ_BNTX/investor-relations/389480/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-11-11",
+    "event_type": "rd_day",
+    "title": "R&D Day",
+    "url": "https://fiscal.ai/company/NASDAQ_BNTX/investor-relations/405069/",
+    "source": "fiscal.ai"
    }
   ],
   "BRKR": [
@@ -152,6 +887,61 @@
     "event_type": "investor_day",
     "title": "Bruker Investor Day 2023",
     "url": "https://ir.bruker.com/events-and-presentations/event-details/2023/Bruker-Investor-Day-2023-2023-afuOYFPc2y/default.aspx"
+   }
+  ],
+  "BRO": [
+   {
+    "date": "2018-09-18",
+    "event_type": "investor_day",
+    "title": "Investor Day 2018",
+    "url": "https://fiscal.ai/company/NYSE_BRO/investor-relations/698901/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-09-14",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NYSE_BRO/investor-relations/90454/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "BSX": [
+   {
+    "date": "2019-06-26",
+    "event_type": "investor_day",
+    "title": "Investor Day 2019",
+    "url": "https://fiscal.ai/company/NYSE_BSX/investor-relations/179380/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-09-22",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_BSX/investor-relations/2296/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-09-20",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NYSE_BSX/investor-relations/90470/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-09-30",
+    "event_type": "investor_day",
+    "title": "Investor Day 2025",
+    "url": "https://fiscal.ai/company/NYSE_BSX/investor-relations/382631/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "BTSG": [
+   {
+    "date": "2026-03-17",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://fiscal.ai/company/NASDAQ_BTSG/investor-relations/560580/",
+    "source": "fiscal.ai"
    }
   ],
   "CAH": [
@@ -182,6 +972,13 @@
     "url": "https://investors.caterpillar.com/events-presentations/event-details/2017/Caterpillar-Investor-Day/default.aspx"
    },
    {
+    "date": "2019-05-02",
+    "event_type": "investor_day",
+    "title": "Investor Day 2019",
+    "url": "https://fiscal.ai/company/NYSE_CAT/investor-relations/25959/",
+    "source": "fiscal.ai"
+   },
+   {
     "date": "2022-05-17",
     "event_type": "investor_day",
     "title": "Caterpillar's 2022 Investor Day",
@@ -192,6 +989,24 @@
     "event_type": "investor_day",
     "title": "Caterpillar Investor Day 2025",
     "url": "https://investors.caterpillar.com/events-presentations/event-details/2025/Caterpillar-Investor-Day-2025/default.aspx"
+   }
+  ],
+  "CENTA": [
+   {
+    "date": "2020-12-03",
+    "event_type": "investor_day",
+    "title": "Investor Day 2020",
+    "url": "https://fiscal.ai/company/NASDAQ_CENTA/investor-relations/422824/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "CERT": [
+   {
+    "date": "2021-12-15",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_CERT/investor-relations/368496/",
+    "source": "fiscal.ai"
    }
   ],
   "CHWY": [
@@ -216,6 +1031,13 @@
     "url": "https://investors.thecignagroup.com/events-and-presentations/events/event-details/2021/Cigna-Virtual-Investor-Day/default.aspx"
    },
    {
+    "date": "2022-06-03",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NYSE_CI/investor-relations/23280/",
+    "source": "fiscal.ai"
+   },
+   {
     "date": "2024-03-07",
     "event_type": "investor_day",
     "title": "The Cigna Group Investor Day",
@@ -226,6 +1048,140 @@
     "event_type": "investor_day",
     "title": "The Cigna Group Investor Day",
     "url": "https://investors.thecignagroup.com/events-and-presentations/events/event-details/2026/The-Cigna-Group-Investor-Day-2026-nySVBBziOL/default.aspx"
+   }
+  ],
+  "CNC": [
+   {
+    "date": "2018-06-15",
+    "event_type": "investor_day",
+    "title": "Investor Day 2018",
+    "url": "https://fiscal.ai/company/NYSE_CNC/investor-relations/177830/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2020-06-12",
+    "event_type": "investor_day",
+    "title": "Investor Day 2020",
+    "url": "https://fiscal.ai/company/NYSE_CNC/investor-relations/177819/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2020-12-18",
+    "event_type": "investor_day",
+    "title": "Investor Day 2020",
+    "url": "https://fiscal.ai/company/NYSE_CNC/investor-relations/177818/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-06-16",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_CNC/investor-relations/4540/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-12-10",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_CNC/investor-relations/11855/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-12-16",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NYSE_CNC/investor-relations/46687/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-12-12",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NYSE_CNC/investor-relations/139043/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-12-12",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NYSE_CNC/investor-relations/294679/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "CNI": [
+   {
+    "date": "2017-06-14",
+    "event_type": "investor_day",
+    "title": "Investor Day 2017",
+    "url": "https://fiscal.ai/company/NYSE_CNI/investor-relations/547858/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-05-03",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NYSE_CNI/investor-relations/63966/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "COH.AX": [
+   {
+    "date": "2023-10-26",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2023",
+    "url": "https://fiscal.ai/company/XASX_COH/investor-relations/92113/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-11-12",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2026",
+    "url": "https://fiscal.ai/company/XASX_COH/investor-relations/759431/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "COLOB DC": [
+   {
+    "date": "2014-06-04",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2014",
+    "url": "https://fiscal.ai/company/XCSE_COLO.B/investor-relations/570082/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2016-06-22",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2016",
+    "url": "https://fiscal.ai/company/XCSE_COLO.B/investor-relations/569881/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2018-09-18",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2018",
+    "url": "https://fiscal.ai/company/XCSE_COLO.B/investor-relations/569629/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2020-09-29",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2020",
+    "url": "https://fiscal.ai/company/XCSE_COLO.B/investor-relations/8077/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-06-06",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2024",
+    "url": "https://fiscal.ai/company/XCSE_COLO.B/investor-relations/189141/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-09-02",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2025",
+    "url": "https://fiscal.ai/company/XCSE_COLO.B/investor-relations/334856/",
+    "source": "fiscal.ai"
    }
   ],
   "COR": [
@@ -280,10 +1236,31 @@
   ],
   "CP": [
    {
+    "date": "2014-10-01",
+    "event_type": "investor_day",
+    "title": "Investor Day 2014 (Day 1)",
+    "url": "https://fiscal.ai/company/NYSE_CP/investor-relations/550887/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2014-10-02",
+    "event_type": "investor_day",
+    "title": "Investor Day 2014 (Day 2)",
+    "url": "https://fiscal.ai/company/NYSE_CP/investor-relations/550891/",
+    "source": "fiscal.ai"
+   },
+   {
     "date": "2018-10-03",
     "event_type": "investor_day",
     "title": "CP 2018 Investor Day",
     "url": "https://investor.cpkcr.com/events/event-details/2018/2018-INVESTOR-DAY/default.aspx"
+   },
+   {
+    "date": "2018-10-04",
+    "event_type": "investor_day",
+    "title": "Investor Day 2018",
+    "url": "https://fiscal.ai/company/NYSE_CP/investor-relations/550739/",
+    "source": "fiscal.ai"
    },
    {
     "date": "2023-06-28",
@@ -292,12 +1269,215 @@
     "url": "https://investor.cpkcr.com/feed/Event.svc/GetEventList?LanguageId=1&eventSelection=3&eventDateFilter=3&includeTags=true&pageSize=-1&pageNumber=0&includePresentations=false&includePressReleases=false&sortOperator=1#1387"
    }
   ],
+  "CRL": [
+   {
+    "date": "2021-05-27",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_CRL/investor-relations/6580/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-09-21",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NYSE_CRL/investor-relations/92742/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-09-24",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://fiscal.ai/company/NYSE_CRL/investor-relations/727241/",
+    "source": "fiscal.ai"
+   }
+  ],
   "CROX": [
+   {
+    "date": "2012-05-23",
+    "event_type": "analyst_day",
+    "title": "Analyst Day 2012",
+    "url": "https://fiscal.ai/company/NASDAQ_CROX/investor-relations/230621/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2015-09-30",
+    "event_type": "investor_day",
+    "title": "Investor Day 2015",
+    "url": "https://fiscal.ai/company/NASDAQ_CROX/investor-relations/230604/",
+    "source": "fiscal.ai"
+   },
    {
     "date": "2021-09-14",
     "event_type": "investor_day",
     "title": "Crocs 2021 Investor Day",
     "url": "https://investors.crocs.com/news-and-events/event-details/2021/Crocs-2021-Investor-Day/default.aspx"
+   }
+  ],
+  "CRSP": [
+   {
+    "date": "2022-06-21",
+    "event_type": "rd_day",
+    "title": "Innovation Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_CRSP/investor-relations/23850/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "CRWD": [
+   {
+    "date": "2020-10-15",
+    "event_type": "investor_day",
+    "title": "Investor Briefing",
+    "url": "https://fiscal.ai/company/NASDAQ_CRWD/investor-relations/61903/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-04-08",
+    "event_type": "investor_day",
+    "title": "Investor Briefing",
+    "url": "https://fiscal.ai/company/NASDAQ_CRWD/investor-relations/61902/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-10-12",
+    "event_type": "investor_day",
+    "title": "Investor Briefing",
+    "url": "https://fiscal.ai/company/NASDAQ_CRWD/investor-relations/61901/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-04-07",
+    "event_type": "investor_day",
+    "title": "Investor Briefing",
+    "url": "https://fiscal.ai/company/NASDAQ_CRWD/investor-relations/18743/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-04-04",
+    "event_type": "investor_day",
+    "title": "Investor Briefing",
+    "url": "https://fiscal.ai/company/NASDAQ_CRWD/investor-relations/59843/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-09-01",
+    "event_type": "investor_day",
+    "title": "Fal.Con Investor Briefing",
+    "url": "https://fiscal.ai/company/NASDAQ_CRWD/investor-relations/742162/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-09-02",
+    "event_type": "investor_day",
+    "title": "Fal.Con Investor Briefing",
+    "url": "https://fiscal.ai/company/NASDAQ_CRWD/investor-relations/740315/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-09-03",
+    "event_type": "investor_day",
+    "title": "Fal.Con Investor Briefing",
+    "url": "https://fiscal.ai/company/NASDAQ_CRWD/investor-relations/742165/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "CSL": [
+   {
+    "date": "2020-10-19",
+    "event_type": "rd_day",
+    "title": "R&D Investor Briefing",
+    "url": "https://fiscal.ai/company/XASX_CSL/investor-relations/400659/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-10-19",
+    "event_type": "rd_day",
+    "title": "R&D Investor Briefing",
+    "url": "https://fiscal.ai/company/XASX_CSL/investor-relations/10339/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-11-02",
+    "event_type": "rd_day",
+    "title": "R&D Investor Briefing",
+    "url": "https://fiscal.ai/company/XASX_CSL/investor-relations/46321/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-05-29",
+    "event_type": "investor_day",
+    "title": "Shareholder Briefing",
+    "url": "https://fiscal.ai/company/XASX_CSL/investor-relations/400645/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-10-15",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2023",
+    "url": "https://fiscal.ai/company/XASX_CSL/investor-relations/123312/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-04-23",
+    "event_type": "investor_day",
+    "title": "Shareholder Briefing",
+    "url": "https://fiscal.ai/company/XASX_CSL/investor-relations/400660/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-05-09",
+    "event_type": "investor_day",
+    "title": "Shareholder Briefing",
+    "url": "https://fiscal.ai/company/XASX_CSL/investor-relations/343133/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-06-12",
+    "event_type": "investor_day",
+    "title": "Life Sciences Investor Forum",
+    "url": "https://fiscal.ai/company/XASX_CSL/investor-relations/354112/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-11-05",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2025 Part 1",
+    "url": "https://fiscal.ai/company/XASX_CSL/investor-relations/377174/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "CSTL": [
+   {
+    "date": "2022-09-20",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_CSTL/investor-relations/34026/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "CTEC LN": [
+   {
+    "date": "2022-11-17",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2022",
+    "url": "https://fiscal.ai/company/XLON_CTEC/investor-relations/34458/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-04-09",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2026",
+    "url": "https://fiscal.ai/company/XLON_CTEC/investor-relations/609232/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "CVNA": [
+   {
+    "date": "2018-11-29",
+    "event_type": "analyst_day",
+    "title": "Analyst Day 2018",
+    "url": "https://fiscal.ai/company/NYSE_CVNA/investor-relations/84071/",
+    "source": "fiscal.ai"
    }
   ],
   "CVS": [
@@ -306,6 +1486,13 @@
     "event_type": "analyst_day",
     "title": "Analyst Day 2016",
     "url": "https://investors.cvshealth.com/events-and-presentations/event-details/2016/Analyst-Day-2016/default.aspx"
+   },
+   {
+    "date": "2016-12-15",
+    "event_type": "investor_day",
+    "title": "Investor Day 2016",
+    "url": "https://fiscal.ai/company/NYSE_CVS/investor-relations/794237/",
+    "source": "fiscal.ai"
    },
    {
     "date": "2019-06-04",
@@ -330,6 +1517,70 @@
     "event_type": "investor_day",
     "title": "2025 Investor Day",
     "url": "https://investors.cvshealth.com/CVS-health-investor-day-2025"
+   }
+  ],
+  "CVSG.L": [
+   {
+    "date": "2022-11-08",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2022",
+    "url": "https://fiscal.ai/company/XLON_CVSG/investor-relations/146468/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "CYTK": [
+   {
+    "date": "2020-07-15",
+    "event_type": "investor_day",
+    "title": "Investor Day 2020",
+    "url": "https://fiscal.ai/company/NASDAQ_CYTK/investor-relations/178745/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-10-07",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_CYTK/investor-relations/178342/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-10-19",
+    "event_type": "analyst_day",
+    "title": "Investor & Analyst Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_CYTK/investor-relations/121016/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-10-16",
+    "event_type": "analyst_day",
+    "title": "Investor & Analyst Day 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_CYTK/investor-relations/239180/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "DAE": [
+   {
+    "date": "2023-11-10",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2023",
+    "url": "https://fiscal.ai/company/XSWX_DAE/investor-relations/124428/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-11-19",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2025",
+    "url": "https://fiscal.ai/company/XSWX_DAE/investor-relations/352592/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "DCGO": [
+   {
+    "date": "2023-06-20",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_DCGO/investor-relations/76875/",
+    "source": "fiscal.ai"
    }
   ],
   "DGX": [
@@ -358,12 +1609,186 @@
     "url": "https://ir.questdiagnostics.com/events-and-presentations/event-details/2025/Quest-Diagnostics-to-Host-Investor-Day-on-March-19-2025-2025-AwMzpojweF/default.aspx"
    }
   ],
+  "DHR": [
+   {
+    "date": "2010-12-15",
+    "event_type": "analyst_day",
+    "title": "Investor & analyst day 2010",
+    "url": "https://fiscal.ai/company/NYSE_DHR/investor-relations/760344/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2011-12-14",
+    "event_type": "analyst_day",
+    "title": "Investor & analyst day 2011",
+    "url": "https://fiscal.ai/company/NYSE_DHR/investor-relations/760340/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2012-12-12",
+    "event_type": "analyst_day",
+    "title": "Investor & analyst day 2012",
+    "url": "https://fiscal.ai/company/NYSE_DHR/investor-relations/760337/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2013-12-12",
+    "event_type": "analyst_day",
+    "title": "Investor & analyst day 2013",
+    "url": "https://fiscal.ai/company/NYSE_DHR/investor-relations/760334/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2014-12-11",
+    "event_type": "analyst_day",
+    "title": "Investor & Analyst Day 2014",
+    "url": "https://fiscal.ai/company/NYSE_DHR/investor-relations/167048/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2015-06-11",
+    "event_type": "investor_day",
+    "title": "Investor Day At Beckman Coulter 2015",
+    "url": "https://fiscal.ai/company/NYSE_DHR/investor-relations/114141/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2015-12-16",
+    "event_type": "analyst_day",
+    "title": "Investor & Analyst Day 2015",
+    "url": "https://fiscal.ai/company/NYSE_DHR/investor-relations/114138/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2016-05-26",
+    "event_type": "analyst_day",
+    "title": "Investor & Analyst Day At GVR 2016",
+    "url": "https://fiscal.ai/company/NYSE_DHR/investor-relations/114135/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2016-12-15",
+    "event_type": "analyst_day",
+    "title": "Investor & Analyst Day 2016",
+    "url": "https://fiscal.ai/company/NYSE_DHR/investor-relations/114132/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2017-12-14",
+    "event_type": "analyst_day",
+    "title": "Investor & Analyst Day 2017",
+    "url": "https://fiscal.ai/company/NYSE_DHR/investor-relations/114121/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2018-09-18",
+    "event_type": "analyst_day",
+    "title": "Pall Investor & Analyst Day 2018",
+    "url": "https://fiscal.ai/company/NYSE_DHR/investor-relations/114116/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2018-12-13",
+    "event_type": "analyst_day",
+    "title": "Investor & Analyst Day 2018",
+    "url": "https://fiscal.ai/company/NYSE_DHR/investor-relations/114112/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2019-09-17",
+    "event_type": "analyst_day",
+    "title": "Investor & Analyst Day 2019",
+    "url": "https://fiscal.ai/company/NYSE_DHR/investor-relations/25411/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-09-09",
+    "event_type": "analyst_day",
+    "title": "Investor & Analyst Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_DHR/investor-relations/8378/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-09-15",
+    "event_type": "analyst_day",
+    "title": "Investor & Analyst Day 2022",
+    "url": "https://fiscal.ai/company/NYSE_DHR/investor-relations/33577/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-09-06",
+    "event_type": "analyst_day",
+    "title": "Veralto Investor & Analyst Day 2023",
+    "url": "https://fiscal.ai/company/NYSE_DHR/investor-relations/91139/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-09-05",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NYSE_DHR/investor-relations/226341/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "DIA.MI": [
+   {
+    "date": "2017-06-26",
+    "event_type": "investor_day",
+    "title": "Investor Day 2017",
+    "url": "https://fiscal.ai/company/XMIL_DIA/investor-relations/183128/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2019-06-11",
+    "event_type": "investor_day",
+    "title": "Investor Day 2019 presentation",
+    "url": "https://fiscal.ai/company/XMIL_DIA/investor-relations/722138/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-12-17",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/XMIL_DIA/investor-relations/17911/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-12-15",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/XMIL_DIA/investor-relations/149587/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-05-20",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://fiscal.ai/company/XMIL_DIA/investor-relations/676342/",
+    "source": "fiscal.ai"
+   }
+  ],
   "DOCS": [
    {
     "date": "2023-06-06",
     "event_type": "investor_day",
     "title": "Doximity, Inc. Inaugural Investor Day",
     "url": "https://investors.doximity.com/news/events/event-details/2023/Doximity-Inaugural-Investor-Day/default.aspx"
+   }
+  ],
+  "DVA": [
+   {
+    "date": "2019-09-10",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2019",
+    "url": "https://fiscal.ai/company/NYSE_DVA/investor-relations/120562/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-11-16",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2021",
+    "url": "https://fiscal.ai/company/NYSE_DVA/investor-relations/403901/",
+    "source": "fiscal.ai"
    }
   ],
   "DXCM": [
@@ -400,12 +1825,79 @@
     "url": "https://investor.encompasshealth.com/events-and-presentations/events/event-details/2023/Investor-Day/default.aspx"
    }
   ],
+  "ELAN": [
+   {
+    "date": "2020-12-15",
+    "event_type": "investor_day",
+    "title": "Investor Day 2020",
+    "url": "https://fiscal.ai/company/NYSE_ELAN/investor-relations/539623/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-12-09",
+    "event_type": "investor_day",
+    "title": "Investor Day 2025",
+    "url": "https://fiscal.ai/company/NYSE_ELAN/investor-relations/400532/",
+    "source": "fiscal.ai"
+   }
+  ],
   "ELV": [
+   {
+    "date": "2019-03-07",
+    "event_type": "investor_day",
+    "title": "Investor Day 2019",
+    "url": "https://fiscal.ai/company/NYSE_ELV/investor-relations/185575/",
+    "source": "fiscal.ai"
+   },
    {
     "date": "2021-03-03",
     "event_type": "investor_day",
     "title": "Anthem 2021 Investor Day",
     "url": "https://ir.elevancehealth.com/events-and-presentations/event-details/2021/Anthem-2021-Investor-Day/default.aspx"
+   }
+  ],
+  "ERF FP": [
+   {
+    "date": "2023-10-25",
+    "event_type": "investor_day",
+    "title": "EU Investor Day 2023 Presentation",
+    "url": "https://fiscal.ai/company/XPAR_ERF/investor-relations/128535/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-10-23",
+    "event_type": "investor_day",
+    "title": "EU Investor Day 2024 presentation",
+    "url": "https://fiscal.ai/company/XPAR_ERF/investor-relations/256162/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-11-13",
+    "event_type": "investor_day",
+    "title": "NA Investor Day 2024 presentation",
+    "url": "https://fiscal.ai/company/XPAR_ERF/investor-relations/202587/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-10-24",
+    "event_type": "investor_day",
+    "title": "EU Investor Day 2025 presentation",
+    "url": "https://fiscal.ai/company/XPAR_ERF/investor-relations/637231/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-11-13",
+    "event_type": "investor_day",
+    "title": "NA Investor Day 2025 Presentation",
+    "url": "https://fiscal.ai/company/XPAR_ERF/investor-relations/637230/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-10-23",
+    "event_type": "investor_day",
+    "title": "EU Investor Day 2026 presentation",
+    "url": "https://fiscal.ai/company/XPAR_ERF/investor-relations/759768/",
+    "source": "fiscal.ai"
    }
   ],
   "ESTA": [
@@ -416,7 +1908,74 @@
     "url": "https://investors.establishmentlabs.com/events-and-presentations/event-details/2025/2025-Investor-Day/default.aspx"
    }
   ],
+  "EVH": [
+   {
+    "date": "2020-09-29",
+    "event_type": "analyst_day",
+    "title": "Investor & Analyst Day 2020",
+    "url": "https://fiscal.ai/company/NYSE_EVH/investor-relations/365408/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-05-23",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NYSE_EVH/investor-relations/65978/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "EW": [
+   {
+    "date": "2018-12-05",
+    "event_type": "investor_day",
+    "title": "Investor Day 2018 Part 1",
+    "url": "https://fiscal.ai/company/NYSE_EW/investor-relations/185659/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2019-12-05",
+    "event_type": "investor_day",
+    "title": "Investor Day 2019",
+    "url": "https://fiscal.ai/company/NYSE_EW/investor-relations/185644/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2020-12-10",
+    "event_type": "investor_day",
+    "title": "Investor Day 2020",
+    "url": "https://fiscal.ai/company/NYSE_EW/investor-relations/185640/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-12-08",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_EW/investor-relations/23548/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-12-08",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NYSE_EW/investor-relations/47777/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-12-04",
+    "event_type": "investor_day",
+    "title": "Investor Day 2025",
+    "url": "https://fiscal.ai/company/NYSE_EW/investor-relations/484681/",
+    "source": "fiscal.ai"
+   }
+  ],
   "FDX": [
+   {
+    "date": "2022-06-29",
+    "event_type": "investor_day",
+    "title": "Investors Meeting",
+    "url": "https://fiscal.ai/company/NYSE_FDX/investor-relations/24907/",
+    "source": "fiscal.ai"
+   },
    {
     "date": "2026-02-12",
     "event_type": "investor_day",
@@ -430,12 +1989,189 @@
     "url": "https://investor.fedex.com/feed/Event.svc/GetEventList?LanguageId=1&eventSelection=3&eventDateFilter=3&includeTags=true&pageSize=-1&pageNumber=0&includePresentations=false&includePressReleases=false&sortOperator=1#1407"
    }
   ],
+  "FER": [
+   {
+    "date": "2024-02-01",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_FER/investor-relations/163892/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "FI": [
+   {
+    "date": "2020-12-08",
+    "event_type": "investor_day",
+    "title": "Investor Day 2020",
+    "url": "https://fiscal.ai/company/NASDAQ_FISV/investor-relations/25838/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-05-14",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://fiscal.ai/company/NASDAQ_FISV/investor-relations/555344/",
+    "source": "fiscal.ai"
+   }
+  ],
   "FIVE": [
    {
     "date": "2022-03-30",
     "event_type": "analyst_day",
     "title": "Five Below Analyst Day 2022",
     "url": "https://investor.fivebelow.com/events/event-details/2022/Five-Below-Analyst-Day/default.aspx"
+   },
+   {
+    "date": "2022-03-30",
+    "event_type": "investor_day",
+    "title": "Q4 2022 & Investor Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_FIVE/investor-relations/18076/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "FMS": [
+   {
+    "date": "2020-10-08",
+    "event_type": "investor_day",
+    "title": "Investor Day 2020",
+    "url": "https://fiscal.ai/company/NYSE_FMS/investor-relations/367580/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-04-19",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2023",
+    "url": "https://fiscal.ai/company/NYSE_FMS/investor-relations/63998/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-06-17",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2025",
+    "url": "https://fiscal.ai/company/NYSE_FMS/investor-relations/355862/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "FRE": [
+   {
+    "date": "2023-05-25",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2023",
+    "url": "https://fiscal.ai/company/XETR_FRE/investor-relations/71072/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-06-05",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2024",
+    "url": "https://fiscal.ai/company/XETR_FRE/investor-relations/174068/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "FTRE": [
+   {
+    "date": "2023-06-06",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_FTRE/investor-relations/81773/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "GDRX": [
+   {
+    "date": "2024-05-15",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_GDRX/investor-relations/193901/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "GEHC": [
+   {
+    "date": "2022-12-08",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_GEHC/investor-relations/48399/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-11-21",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_GEHC/investor-relations/206313/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "GETIB SS": [
+   {
+    "date": "2006-02-01",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2006 presentation",
+    "url": "https://fiscal.ai/company/XSTO_GETI.B/investor-relations/783231/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2007-01-30",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2007 presentation",
+    "url": "https://fiscal.ai/company/XSTO_GETI.B/investor-relations/783227/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2008-01-30",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2008 presentation",
+    "url": "https://fiscal.ai/company/XSTO_GETI.B/investor-relations/783225/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2011-01-28",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2011 presentation",
+    "url": "https://fiscal.ai/company/XSTO_GETI.B/investor-relations/783152/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2012-01-31",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2012 presentation",
+    "url": "https://fiscal.ai/company/XSTO_GETI.B/investor-relations/783148/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2013-02-08",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2013 presentation",
+    "url": "https://fiscal.ai/company/XSTO_GETI.B/investor-relations/783143/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2015-09-02",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2015",
+    "url": "https://fiscal.ai/company/XSTO_GETI.B/investor-relations/558132/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2018-11-21",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2018",
+    "url": "https://fiscal.ai/company/XSTO_GETI.B/investor-relations/558065/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-11-22",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2021",
+    "url": "https://fiscal.ai/company/XSTO_GETI.B/investor-relations/3354/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-05-15",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2024",
+    "url": "https://fiscal.ai/company/XSTO_GETI.B/investor-relations/193894/",
+    "source": "fiscal.ai"
    }
   ],
   "GH": [
@@ -460,6 +2196,79 @@
     "url": "https://investors.glaukos.com/events-and-presentations/Events/event-details/2017/GLAUKOS-CORPORATION-2017-INVESTOR-DAY/default.aspx"
    }
   ],
+  "GN DC": [
+   {
+    "date": "2024-05-07",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2024",
+    "url": "https://fiscal.ai/company/XCSE_GN/investor-relations/181785/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "GRAL": [
+   {
+    "date": "2024-05-13",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_GRAL/investor-relations/365697/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-11-13",
+    "event_type": "analyst_day",
+    "title": "Analyst Day",
+    "url": "https://fiscal.ai/company/NASDAQ_GRAL/investor-relations/407309/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "GSK": [
+   {
+    "date": "2022-02-28",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2022",
+    "url": "https://fiscal.ai/company/NYSE_GSK/investor-relations/15993/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-10-27",
+    "event_type": "investor_day",
+    "title": "ESMO 2026 Investor Briefing",
+    "url": "https://fiscal.ai/company/NYSE_GSK/investor-relations/770333/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "GXI": [
+   {
+    "date": "2022-12-14",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2022",
+    "url": "https://fiscal.ai/company/XETR_GXI/investor-relations/46994/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "HAE": [
+   {
+    "date": "2016-05-10",
+    "event_type": "investor_day",
+    "title": "Investor Day 2016",
+    "url": "https://fiscal.ai/company/NYSE_HAE/investor-relations/370881/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2017-06-19",
+    "event_type": "investor_day",
+    "title": "Investor Day 2017",
+    "url": "https://fiscal.ai/company/NYSE_HAE/investor-relations/370877/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-06-29",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NYSE_HAE/investor-relations/24392/",
+    "source": "fiscal.ai"
+   }
+  ],
   "HCA": [
    {
     "date": "2023-11-09",
@@ -468,12 +2277,276 @@
     "url": "http://investor.hcahealthcare.com/investor-day"
    }
   ],
+  "HLN": [
+   {
+    "date": "2025-05-01",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2025",
+    "url": "https://fiscal.ai/company/NYSE_HLN/investor-relations/339050/",
+    "source": "fiscal.ai"
+   }
+  ],
   "HNGE": [
    {
     "date": "2026-06-10",
     "event_type": "investor_day",
     "title": "Movement Investor Day 2026",
     "url": "https://ir.hingehealth.com/events-presentations/event-details/2026/Movement-2026-2026-mXNn4TD9ni/default.aspx"
+   }
+  ],
+  "HOOD": [
+   {
+    "date": "2024-12-04",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_HOOD/investor-relations/258923/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "HR": [
+   {
+    "date": "2023-10-05",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NYSE_HR/investor-relations/385410/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "HSIC": [
+   {
+    "date": "2023-02-27",
+    "event_type": "investor_day",
+    "title": "Investor Meeting",
+    "url": "https://fiscal.ai/company/NASDAQ_HSIC/investor-relations/57613/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "HUM": [
+   {
+    "date": "2019-03-19",
+    "event_type": "investor_day",
+    "title": "Investor Day 2019",
+    "url": "https://fiscal.ai/company/NYSE_HUM/investor-relations/184124/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-06-15",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_HUM/investor-relations/1799/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-06-16",
+    "event_type": "investor_day",
+    "title": "Investor Day 2025",
+    "url": "https://fiscal.ai/company/NYSE_HUM/investor-relations/356236/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "IART": [
+   {
+    "date": "2021-05-20",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_IART/investor-relations/393451/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-05-04",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_IART/investor-relations/65938/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "ICLR": [
+   {
+    "date": "2018-09-10",
+    "event_type": "analyst_day",
+    "title": "Analyst Day 2018",
+    "url": "https://fiscal.ai/company/NASDAQ_ICLR/investor-relations/193980/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-03-17",
+    "event_type": "analyst_day",
+    "title": "Analyst Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_ICLR/investor-relations/193977/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-05-30",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_ICLR/investor-relations/196230/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "IDXX": [
+   {
+    "date": "2020-08-13",
+    "event_type": "investor_day",
+    "title": "Investor Day 2020",
+    "url": "https://fiscal.ai/company/NASDAQ_IDXX/investor-relations/393460/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-08-12",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_IDXX/investor-relations/59975/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-08-11",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_IDXX/investor-relations/31536/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-08-10",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_IDXX/investor-relations/79194/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-08-15",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_IDXX/investor-relations/206186/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-08-14",
+    "event_type": "investor_day",
+    "title": "Investor Day 2025",
+    "url": "https://fiscal.ai/company/NASDAQ_IDXX/investor-relations/349209/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-08-13",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://fiscal.ai/company/NASDAQ_IDXX/investor-relations/674071/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "ILMN": [
+   {
+    "date": "2022-10-03",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_ILMN/investor-relations/35214/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-10-28",
+    "event_type": "investor_day",
+    "title": "ESG Investor Event",
+    "url": "https://fiscal.ai/company/NASDAQ_ILMN/investor-relations/41043/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-05-13",
+    "event_type": "capital_markets_day",
+    "title": "GRAIL CMD 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_ILMN/investor-relations/193815/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "IMVT": [
+   {
+    "date": "2021-09-28",
+    "event_type": "rd_day",
+    "title": "R&D Day 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_IMVT/investor-relations/152531/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-03-30",
+    "event_type": "rd_day",
+    "title": "R&D Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_IMVT/investor-relations/152526/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-09-28",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_IMVT/investor-relations/152520/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-12-15",
+    "event_type": "investor_day",
+    "title": "Roivant Investor Day presentation",
+    "url": "https://fiscal.ai/company/NASDAQ_IMVT/investor-relations/759521/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-12-09",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://fiscal.ai/company/NASDAQ_IMVT/investor-relations/797979/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "INCY": [
+   {
+    "date": "2018-06-21",
+    "event_type": "investor_day",
+    "title": "Investor Day 2018",
+    "url": "https://fiscal.ai/company/NASDAQ_INCY/investor-relations/157281/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "INSM": [
+   {
+    "date": "2017-07-19",
+    "event_type": "investor_day",
+    "title": "Investor Day 2017",
+    "url": "https://fiscal.ai/company/NASDAQ_INSM/investor-relations/366482/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2020-09-30",
+    "event_type": "rd_day",
+    "title": "R&D Day 2020",
+    "url": "https://fiscal.ai/company/NASDAQ_INSM/investor-relations/185167/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-05-08",
+    "event_type": "rd_day",
+    "title": "R&D Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_INSM/investor-relations/113741/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "IONS": [
+   {
+    "date": "2021-12-09",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_IONS/investor-relations/18645/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-10-04",
+    "event_type": "rd_day",
+    "title": "Innovation Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_IONS/investor-relations/92757/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-10-07",
+    "event_type": "rd_day",
+    "title": "Innovation Day 2025",
+    "url": "https://fiscal.ai/company/NASDAQ_IONS/investor-relations/381033/",
+    "source": "fiscal.ai"
    }
   ],
   "IQV": [
@@ -502,6 +2575,13 @@
     "event_type": "investor_day",
     "title": "iRhythm Technologies 2022 Investor Day",
     "url": "https://investors.irhythmtech.com/events-and-presentations/events/event-details/2022/-iRhythm-Technologies-2022-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2022-09-21",
+    "event_type": "analyst_day",
+    "title": "Analyst Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_IRTC/investor-relations/388333/",
+    "source": "fiscal.ai"
    }
   ],
   "ITGR": [
@@ -512,7 +2592,306 @@
     "url": "https://investor.integer.net/event-details/2013/2013-Investor-Day-Presentation/default.aspx"
    }
   ],
+  "JNJ": [
+   {
+    "date": "2018-05-16",
+    "event_type": "investor_day",
+    "title": "Investor Day 2018",
+    "url": "https://fiscal.ai/company/NYSE_JNJ/investor-relations/61795/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-12-05",
+    "event_type": "investor_day",
+    "title": "Investor Update",
+    "url": "https://fiscal.ai/company/NYSE_JNJ/investor-relations/146680/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-12-08",
+    "event_type": "investor_day",
+    "title": "Investor update",
+    "url": "https://fiscal.ai/company/NYSE_JNJ/investor-relations/783792/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "JPM": [
+   {
+    "date": "2015-02-24",
+    "event_type": "investor_day",
+    "title": "Investor Day 2015",
+    "url": "https://fiscal.ai/company/NYSE_JPM/investor-relations/61824/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2016-02-23",
+    "event_type": "investor_day",
+    "title": "Investor Day 2016",
+    "url": "https://fiscal.ai/company/NYSE_JPM/investor-relations/61814/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2017-02-28",
+    "event_type": "investor_day",
+    "title": "Investor Day 2017",
+    "url": "https://fiscal.ai/company/NYSE_JPM/investor-relations/61803/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2018-02-27",
+    "event_type": "investor_day",
+    "title": "Investor Day 2018",
+    "url": "https://fiscal.ai/company/NYSE_JPM/investor-relations/61774/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2019-02-26",
+    "event_type": "investor_day",
+    "title": "Investor Day 2019",
+    "url": "https://fiscal.ai/company/NYSE_JPM/investor-relations/61725/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2020-02-25",
+    "event_type": "investor_day",
+    "title": "Investor Day 2020",
+    "url": "https://fiscal.ai/company/NYSE_JPM/investor-relations/37909/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-05-23",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NYSE_JPM/investor-relations/19004/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-05-22",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NYSE_JPM/investor-relations/65898/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-05-20",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NYSE_JPM/investor-relations/123201/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-05-19",
+    "event_type": "investor_day",
+    "title": "Investor Day 2025",
+    "url": "https://fiscal.ai/company/NYSE_JPM/investor-relations/309122/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-02-23",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://fiscal.ai/company/NYSE_JPM/investor-relations/388313/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "KIDS": [
+   {
+    "date": "2024-09-12",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_KIDS/investor-relations/228603/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "KKR": [
+   {
+    "date": "2021-04-13",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_KKR/investor-relations/25801/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-04-10",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NYSE_KKR/investor-relations/174009/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "KRC": [
+   {
+    "date": "2018-06-04",
+    "event_type": "investor_day",
+    "title": "Investor Day 2018",
+    "url": "https://fiscal.ai/company/NYSE_KRC/investor-relations/183842/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2019-11-11",
+    "event_type": "investor_day",
+    "title": "Investor Day 2019",
+    "url": "https://fiscal.ai/company/NYSE_KRC/investor-relations/175501/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "KYMR": [
+   {
+    "date": "2024-01-04",
+    "event_type": "rd_day",
+    "title": "R&D Day 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_KYMR/investor-relations/149018/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "LH": [
+   {
+    "date": "2018-02-27",
+    "event_type": "investor_day",
+    "title": "Investor Day 2018",
+    "url": "https://fiscal.ai/company/NYSE_LH/investor-relations/420399/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-06-06",
+    "event_type": "investor_day",
+    "title": "Fortrea Investor Day 2023",
+    "url": "https://fiscal.ai/company/NYSE_LH/investor-relations/77194/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-09-14",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NYSE_LH/investor-relations/90461/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-09-10",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://fiscal.ai/company/NYSE_LH/investor-relations/736074/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "LIVN": [
+   {
+    "date": "2021-12-07",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_LIVN/investor-relations/186273/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-11-12",
+    "event_type": "investor_day",
+    "title": "Investor Day 2025",
+    "url": "https://fiscal.ai/company/NASDAQ_LIVN/investor-relations/381093/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "LLY": [
+   {
+    "date": "2021-12-15",
+    "event_type": "investor_day",
+    "title": "Investor Meeting",
+    "url": "https://fiscal.ai/company/NYSE_LLY/investor-relations/11967/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-12-07",
+    "event_type": "rd_day",
+    "title": "Lilly Innovation Day 2026",
+    "url": "https://fiscal.ai/company/NYSE_LLY/investor-relations/788026/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "LNTH": [
+   {
+    "date": "2022-05-17",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_LNTH/investor-relations/22357/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "LONN CH": [
+   {
+    "date": "2021-10-12",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2021",
+    "url": "https://fiscal.ai/company/XSWX_LONN/investor-relations/17226/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-10-17",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2023",
+    "url": "https://fiscal.ai/company/XSWX_LONN/investor-relations/82027/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-10-14",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2026",
+    "url": "https://fiscal.ai/company/XSWX_LONN/investor-relations/706936/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "LULU": [
+   {
+    "date": "2014-04-17",
+    "event_type": "investor_day",
+    "title": "Investor Day 2014",
+    "url": "https://fiscal.ai/company/NASDAQ_LULU/investor-relations/230295/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2019-04-24",
+    "event_type": "analyst_day",
+    "title": "Analyst Day 2019",
+    "url": "https://fiscal.ai/company/NASDAQ_LULU/investor-relations/121058/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-04-20",
+    "event_type": "analyst_day",
+    "title": "Analyst Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_LULU/investor-relations/19129/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-10-10",
+    "event_type": "analyst_day",
+    "title": "Shanghai Analyst Meeting 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_LULU/investor-relations/244072/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "MA": [
+   {
+    "date": "2016-09-07",
+    "event_type": "investor_day",
+    "title": "Investor Meeting",
+    "url": "https://fiscal.ai/company/NYSE_MA/investor-relations/61202/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2019-09-12",
+    "event_type": "investor_day",
+    "title": "Investor Community Meeting 2019",
+    "url": "https://fiscal.ai/company/NYSE_MA/investor-relations/60846/",
+    "source": "fiscal.ai"
+   }
+  ],
   "MCK": [
+   {
+    "date": "2018-06-28",
+    "event_type": "investor_day",
+    "title": "Investor Day 2018",
+    "url": "https://fiscal.ai/company/NYSE_MCK/investor-relations/184503/",
+    "source": "fiscal.ai"
+   },
    {
     "date": "2021-12-08",
     "event_type": "investor_day",
@@ -528,10 +2907,52 @@
   ],
   "MCO": [
    {
+    "date": "2012-09-12",
+    "event_type": "investor_day",
+    "title": "Investor Day 2012",
+    "url": "https://fiscal.ai/company/NYSE_MCO/investor-relations/164535/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2013-09-24",
+    "event_type": "investor_day",
+    "title": "Investor Day 2013",
+    "url": "https://fiscal.ai/company/NYSE_MCO/investor-relations/164526/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2014-09-30",
+    "event_type": "investor_day",
+    "title": "Investor Day 2014",
+    "url": "https://fiscal.ai/company/NYSE_MCO/investor-relations/164520/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2015-09-30",
+    "event_type": "investor_day",
+    "title": "Investor Day 2015",
+    "url": "https://fiscal.ai/company/NYSE_MCO/investor-relations/115632/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2016-09-28",
+    "event_type": "investor_day",
+    "title": "Investor Day 2016",
+    "url": "https://fiscal.ai/company/NYSE_MCO/investor-relations/115631/",
+    "source": "fiscal.ai"
+   },
+   {
     "date": "2018-02-28",
     "event_type": "investor_day",
     "title": "Moody’s Corporation to Webcast 2018 Investor Day",
     "url": "https://ir.moodys.com/events-and-presentations/event-details/2018/Moodys-Corporation-to-Webcast-2018-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2020-03-11",
+    "event_type": "investor_day",
+    "title": "Investor Day 2020",
+    "url": "https://fiscal.ai/company/NYSE_MCO/investor-relations/25052/",
+    "source": "fiscal.ai"
    },
    {
     "date": "2022-03-10",
@@ -540,7 +2961,399 @@
     "url": "https://ir.moodys.com/feed/Event.svc/GetEventList?LanguageId=1&eventSelection=3&eventDateFilter=3&includeTags=true&pageSize=-1&pageNumber=0&includePresentations=false&includePressReleases=false&sortOperator=1#1122"
    }
   ],
+  "MDT": [
+   {
+    "date": "2018-06-05",
+    "event_type": "investor_day",
+    "title": "Investor Day 2018",
+    "url": "https://fiscal.ai/company/NYSE_MDT/investor-relations/184377/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2020-10-14",
+    "event_type": "investor_day",
+    "title": "Investor Day 2020",
+    "url": "https://fiscal.ai/company/NYSE_MDT/investor-relations/184346/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "MICC": [
+   {
+    "date": "2025-09-09",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2025",
+    "url": "https://fiscal.ai/company/NYSE_MICC/investor-relations/528628/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "MOH": [
+   {
+    "date": "2018-05-31",
+    "event_type": "investor_day",
+    "title": "Investor Day 2018",
+    "url": "https://fiscal.ai/company/NYSE_MOH/investor-relations/186455/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2019-05-30",
+    "event_type": "investor_day",
+    "title": "Investor Day 2019",
+    "url": "https://fiscal.ai/company/NYSE_MOH/investor-relations/186450/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-09-17",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_MOH/investor-relations/40347/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-05-15",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NYSE_MOH/investor-relations/63791/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-11-08",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NYSE_MOH/investor-relations/250628/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-05-08",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://fiscal.ai/company/NYSE_MOH/investor-relations/577144/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "MOVE": [
+   {
+    "date": "2024-09-25",
+    "event_type": "capital_markets_day",
+    "title": "H1 & CMD 2024",
+    "url": "https://fiscal.ai/company/XSWX_MOVE/investor-relations/189270/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "MRK": [
+   {
+    "date": "2019-06-20",
+    "event_type": "investor_day",
+    "title": "Investor Day 2019",
+    "url": "https://fiscal.ai/company/NYSE_MRK/investor-relations/186392/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-05-03",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_MRK/investor-relations/10349/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "MRNA": [
+   {
+    "date": "2019-05-07",
+    "event_type": "rd_day",
+    "title": "Science Day 2019",
+    "url": "https://fiscal.ai/company/NASDAQ_MRNA/investor-relations/18635/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2019-09-12",
+    "event_type": "rd_day",
+    "title": "R&D Day 2019",
+    "url": "https://fiscal.ai/company/NASDAQ_MRNA/investor-relations/18631/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2020-03-04",
+    "event_type": "investor_day",
+    "title": "Manufacturing & Digital Day 2020",
+    "url": "https://fiscal.ai/company/NASDAQ_MRNA/investor-relations/18627/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2020-04-14",
+    "event_type": "rd_day",
+    "title": "Vaccines Day 2020",
+    "url": "https://fiscal.ai/company/NASDAQ_MRNA/investor-relations/18625/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2020-06-02",
+    "event_type": "rd_day",
+    "title": "Science Day 2020",
+    "url": "https://fiscal.ai/company/NASDAQ_MRNA/investor-relations/18620/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2020-09-17",
+    "event_type": "rd_day",
+    "title": "R&D Day 2020",
+    "url": "https://fiscal.ai/company/NASDAQ_MRNA/investor-relations/18615/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-04-14",
+    "event_type": "rd_day",
+    "title": "Vaccines Day 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_MRNA/investor-relations/18610/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-05-27",
+    "event_type": "rd_day",
+    "title": "Science Day 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_MRNA/investor-relations/18608/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-09-09",
+    "event_type": "rd_day",
+    "title": "R&D Day 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_MRNA/investor-relations/5419/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-03-24",
+    "event_type": "rd_day",
+    "title": "Vaccines Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_MRNA/investor-relations/17735/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-05-17",
+    "event_type": "rd_day",
+    "title": "Science & Technology Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_MRNA/investor-relations/21430/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-09-08",
+    "event_type": "rd_day",
+    "title": "R&D Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_MRNA/investor-relations/32134/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-04-11",
+    "event_type": "rd_day",
+    "title": "Vaccines Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_MRNA/investor-relations/60407/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-09-13",
+    "event_type": "rd_day",
+    "title": "R&D Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_MRNA/investor-relations/94778/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-11-08",
+    "event_type": "investor_day",
+    "title": "AI Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_MRNA/investor-relations/125713/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-03-27",
+    "event_type": "rd_day",
+    "title": "Vaccines Day 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_MRNA/investor-relations/173753/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-09-12",
+    "event_type": "rd_day",
+    "title": "R&D Day 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_MRNA/investor-relations/224443/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-11-20",
+    "event_type": "analyst_day",
+    "title": "Analyst Day 2025",
+    "url": "https://fiscal.ai/company/NASDAQ_MRNA/investor-relations/352612/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-06-25",
+    "event_type": "rd_day",
+    "title": "Science Day 2026",
+    "url": "https://fiscal.ai/company/NASDAQ_MRNA/investor-relations/663170/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-11-12",
+    "event_type": "analyst_day",
+    "title": "Analyst Day 2026",
+    "url": "https://fiscal.ai/company/NASDAQ_MRNA/investor-relations/673573/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "MRVI": [
+   {
+    "date": "2022-01-28",
+    "event_type": "rd_day",
+    "title": "R&D Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_MRVI/investor-relations/13597/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-09-28",
+    "event_type": "rd_day",
+    "title": "R&D Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_MRVI/investor-relations/117017/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "MSFT": [
+   {
+    "date": "2013-09-19",
+    "event_type": "analyst_day",
+    "title": "Analyst Meeting",
+    "url": "https://fiscal.ai/company/NASDAQ_MSFT/investor-relations/164821/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2015-04-29",
+    "event_type": "analyst_day",
+    "title": "Analyst Day 2015",
+    "url": "https://fiscal.ai/company/NASDAQ_MSFT/investor-relations/62752/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2017-05-10",
+    "event_type": "analyst_day",
+    "title": "Analyst Day 2017",
+    "url": "https://fiscal.ai/company/NASDAQ_MSFT/investor-relations/62685/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "MTD": [
+   {
+    "date": "2026-11-09",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://fiscal.ai/company/NYSE_MTD/investor-relations/796538/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "MYGN": [
+   {
+    "date": "2021-05-04",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_MYGN/investor-relations/197257/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-08-11",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_MYGN/investor-relations/197236/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-09-19",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_MYGN/investor-relations/90469/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-10-09",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_MYGN/investor-relations/233282/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "NEO": [
+   {
+    "date": "2023-04-04",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_NEO/investor-relations/60938/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "NNOX": [
+   {
+    "date": "2021-10-27",
+    "event_type": "investor_day",
+    "title": "AI Day 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_NNOX/investor-relations/216902/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-12-04",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023 Presentation",
+    "url": "https://fiscal.ai/company/NASDAQ_NNOX/investor-relations/139079/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "NSIS-B.CO": [
+   {
+    "date": "2019-06-17",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2019",
+    "url": "https://fiscal.ai/company/XCSE_NSIS.B/investor-relations/133235/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-09-28",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2021",
+    "url": "https://fiscal.ai/company/XCSE_NSIS.B/investor-relations/4028/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-06-18",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2024",
+    "url": "https://fiscal.ai/company/XCSE_NSIS.B/investor-relations/196388/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "NVCR": [
+   {
+    "date": "2020-11-12",
+    "event_type": "rd_day",
+    "title": "R&D Day 2020",
+    "url": "https://fiscal.ai/company/NASDAQ_NVCR/investor-relations/536318/",
+    "source": "fiscal.ai"
+   }
+  ],
   "NVDA": [
+   {
+    "date": "2015-03-17",
+    "event_type": "investor_day",
+    "title": "Investor Day 2015",
+    "url": "https://fiscal.ai/company/NASDAQ_NVDA/investor-relations/63334/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2016-04-05",
+    "event_type": "investor_day",
+    "title": "Investor Day 2016",
+    "url": "https://fiscal.ai/company/NASDAQ_NVDA/investor-relations/63127/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2017-05-10",
+    "event_type": "investor_day",
+    "title": "Investor Day 2017",
+    "url": "https://fiscal.ai/company/NASDAQ_NVDA/investor-relations/63107/",
+    "source": "fiscal.ai"
+   },
    {
     "date": "2018-03-27",
     "event_type": "investor_day",
@@ -566,12 +3379,195 @@
     "url": "https://investor.nvidia.com/events-and-presentations/events-and-presentations/event-details/2022/NVIDIA-Annual-Investor-Day/default.aspx"
    }
   ],
+  "NVO": [
+   {
+    "date": "2019-11-20",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2019",
+    "url": "https://fiscal.ai/company/NYSE_NVO/investor-relations/25774/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-03-03",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2022",
+    "url": "https://fiscal.ai/company/NYSE_NVO/investor-relations/17739/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-03-07",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2024",
+    "url": "https://fiscal.ai/company/NYSE_NVO/investor-relations/150124/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-09-21",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2026",
+    "url": "https://fiscal.ai/company/NYSE_NVO/investor-relations/661900/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "NVS": [
+   {
+    "date": "2021-12-02",
+    "event_type": "rd_day",
+    "title": "R&D Day 2022",
+    "url": "https://fiscal.ai/company/NYSE_NVS/investor-relations/46619/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-06-08",
+    "event_type": "capital_markets_day",
+    "title": "Sandoz CMD 2023 Day 1",
+    "url": "https://fiscal.ai/company/NYSE_NVS/investor-relations/72655/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-06-12",
+    "event_type": "capital_markets_day",
+    "title": "Sandoz CMD 2023 Day 2",
+    "url": "https://fiscal.ai/company/NYSE_NVS/investor-relations/72692/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-11-28",
+    "event_type": "rd_day",
+    "title": "R&D Day 2023",
+    "url": "https://fiscal.ai/company/NYSE_NVS/investor-relations/133218/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-06-02",
+    "event_type": "investor_day",
+    "title": "ASCO Investor Event 2024",
+    "url": "https://fiscal.ai/company/NYSE_NVS/investor-relations/198278/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "NVST": [
+   {
+    "date": "2022-04-01",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NYSE_NVST/investor-relations/18079/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-03-05",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2025",
+    "url": "https://fiscal.ai/company/NYSE_NVST/investor-relations/321417/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-09-17",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://fiscal.ai/company/NYSE_NVST/investor-relations/719269/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "OFIX": [
+   {
+    "date": "2023-03-13",
+    "event_type": "analyst_day",
+    "title": "Analyst Teach-In Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_OFIX/investor-relations/57642/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "OHI": [
+   {
+    "date": "2018-05-16",
+    "event_type": "investor_day",
+    "title": "Investor Day 2018",
+    "url": "https://fiscal.ai/company/NYSE_OHI/investor-relations/186633/",
+    "source": "fiscal.ai"
+   }
+  ],
   "OMCL": [
+   {
+    "date": "2019-12-10",
+    "event_type": "analyst_day",
+    "title": "Investor Day & Analyst Day 2019",
+    "url": "https://fiscal.ai/company/NASDAQ_OMCL/investor-relations/363076/",
+    "source": "fiscal.ai"
+   },
    {
     "date": "2022-09-20",
     "event_type": "investor_day",
     "title": "Omnicell Investor Day",
     "url": "https://ir.omnicell.com/events-and-presentations/event-details/2022/Omnicell-Investor-Day/default.aspx"
+   }
+  ],
+  "OMDA": [
+   {
+    "date": "2026-09-10",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://fiscal.ai/company/NASDAQ_OMDA/investor-relations/710606/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "ONC": [
+   {
+    "date": "2023-07-18",
+    "event_type": "rd_day",
+    "title": "R&D Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_ONC/investor-relations/133401/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "ONT.L": [
+   {
+    "date": "2023-10-19",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2023",
+    "url": "https://fiscal.ai/company/XLON_ONT/investor-relations/108390/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "OSCR": [
+   {
+    "date": "2022-03-25",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NYSE_OSCR/investor-relations/17733/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-06-07",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NYSE_OSCR/investor-relations/200641/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-09-16",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://fiscal.ai/company/NYSE_OSCR/investor-relations/718779/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "PACB": [
+   {
+    "date": "2022-11-15",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_PACB/investor-relations/38819/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "PETS": [
+   {
+    "date": "2023-01-19",
+    "event_type": "analyst_day",
+    "title": "Analyst Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_PETS/investor-relations/50161/",
+    "source": "fiscal.ai"
    }
   ],
   "PFE": [
@@ -580,6 +3576,13 @@
     "event_type": "analyst_day",
     "title": "PFIZER ANALYST DAY 2008",
     "url": "https://investors.pfizer.com/Investors/news-events/event-details/2008/PFIZER-ANALYST-DAY-2008/default.aspx"
+   },
+   {
+    "date": "2019-04-25",
+    "event_type": "analyst_day",
+    "title": "Analyst Day 2019",
+    "url": "https://fiscal.ai/company/NYSE_PFE/investor-relations/25523/",
+    "source": "fiscal.ai"
    },
    {
     "date": "2020-09-14",
@@ -592,6 +3595,73 @@
     "event_type": "investor_day",
     "title": "PFIZER INVESTOR DAY 2020 - DAY 2",
     "url": "https://investors.pfizer.com/Investors/news-events/event-details/2020/PFIZER-INVESTOR-DAY-2020---DAY-2/default.aspx"
+   },
+   {
+    "date": "2021-04-09",
+    "event_type": "analyst_day",
+    "title": "Investor & Analyst Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_PFE/investor-relations/25475/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-02-29",
+    "event_type": "rd_day",
+    "title": "Oncology Innovation Day",
+    "url": "https://fiscal.ai/company/NYSE_PFE/investor-relations/167974/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "PGNY": [
+   {
+    "date": "2024-08-12",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_PGNY/investor-relations/218613/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "PHG": [
+   {
+    "date": "2015-09-15",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2015",
+    "url": "https://fiscal.ai/company/NYSE_PHG/investor-relations/75757/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2016-11-04",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2016",
+    "url": "https://fiscal.ai/company/NYSE_PHG/investor-relations/75737/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2017-11-02",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2017",
+    "url": "https://fiscal.ai/company/NYSE_PHG/investor-relations/75659/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2018-11-08",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2018",
+    "url": "https://fiscal.ai/company/NYSE_PHG/investor-relations/75642/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2020-11-06",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2020",
+    "url": "https://fiscal.ai/company/NYSE_PHG/investor-relations/75385/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-02-10",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2026",
+    "url": "https://fiscal.ai/company/NYSE_PHG/investor-relations/389488/",
+    "source": "fiscal.ai"
    }
   ],
   "PODD": [
@@ -600,6 +3670,31 @@
     "event_type": "investor_day",
     "title": "Insulet Investor Day 2025",
     "url": "https://investor.insulet.com/events-and-presentations/events/event-details/2025/Insulet-Investor-Day-2025-2025-B6zdktQTQa/default.aspx"
+   }
+  ],
+  "PRCT": [
+   {
+    "date": "2024-05-03",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_PRCT/investor-relations/189228/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-02-26",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://fiscal.ai/company/NASDAQ_PRCT/investor-relations/547559/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "Q": [
+   {
+    "date": "2025-09-18",
+    "event_type": "investor_day",
+    "title": "Investor Day 2025",
+    "url": "https://fiscal.ai/company/NYSE_Q/investor-relations/390209/",
+    "source": "fiscal.ai"
    }
   ],
   "QDEL": [
@@ -628,6 +3723,24 @@
     "url": "https://ir.quidelortho.com/events-and-presentations/recent-events-calendar/event-details/2022/QuidelOrtho-2022-Investor-Day/default.aspx"
    }
   ],
+  "QGEN": [
+   {
+    "date": "2024-06-17",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2024",
+    "url": "https://fiscal.ai/company/NYSE_QGEN/investor-relations/186774/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "RDNT": [
+   {
+    "date": "2025-11-11",
+    "event_type": "investor_day",
+    "title": "Investor Day 2025",
+    "url": "https://fiscal.ai/company/NASDAQ_RDNT/investor-relations/401715/",
+    "source": "fiscal.ai"
+   }
+  ],
   "RGEN": [
    {
     "date": "2022-09-20",
@@ -636,12 +3749,132 @@
     "url": "https://investors.repligen.com/events-and-presentations/events/event-details/2022/Repligen-Investor-Day-2022/default.aspx"
    }
   ],
+  "RMD": [
+   {
+    "date": "2015-06-05",
+    "event_type": "investor_day",
+    "title": "Investor Day 2015",
+    "url": "https://fiscal.ai/company/NYSE_RMD/investor-relations/116601/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-09-08",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_RMD/investor-relations/7921/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-09-30",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NYSE_RMD/investor-relations/233248/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "ROG.SW": [
+   {
+    "date": "2021-03-23",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/XSWX_RO/investor-relations/566252/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-09-14",
+    "event_type": "rd_day",
+    "title": "Pharma Day 2021",
+    "url": "https://fiscal.ai/company/XSWX_RO/investor-relations/46986/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-09-12",
+    "event_type": "rd_day",
+    "title": "Pharma Day 2022",
+    "url": "https://fiscal.ai/company/XSWX_RO/investor-relations/33878/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-09-11",
+    "event_type": "rd_day",
+    "title": "Pharma Day 2023",
+    "url": "https://fiscal.ai/company/XSWX_RO/investor-relations/84780/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-09-30",
+    "event_type": "rd_day",
+    "title": "Pharma Day 2024",
+    "url": "https://fiscal.ai/company/XSWX_RO/investor-relations/210861/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-05-27",
+    "event_type": "investor_day",
+    "title": "Diagnostics Investor Day 2025",
+    "url": "https://fiscal.ai/company/XSWX_RO/investor-relations/333987/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-09-22",
+    "event_type": "rd_day",
+    "title": "Roche’s Pharma Day 2025",
+    "url": "https://fiscal.ai/company/XSWX_RO/investor-relations/361353/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-09-28",
+    "event_type": "rd_day",
+    "title": "Pharma Day 2026",
+    "url": "https://fiscal.ai/company/XSWX_RO/investor-relations/734579/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "ROIV": [
+   {
+    "date": "2022-09-28",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_ROIV/investor-relations/90449/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-12-11",
+    "event_type": "investor_day",
+    "title": "Investor Day 2025",
+    "url": "https://fiscal.ai/company/NASDAQ_ROIV/investor-relations/399293/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-12-09",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://fiscal.ai/company/NASDAQ_ROIV/investor-relations/778795/",
+    "source": "fiscal.ai"
+   }
+  ],
   "RPD": [
    {
     "date": "2021-03-10",
     "event_type": "investor_day",
     "title": "Investor Day March 2021",
     "url": "https://investors.rapid7.com/events-and-presentations/events/event-details/2021/-Investor-Day-March-2021-/default.aspx"
+   }
+  ],
+  "RPRX": [
+   {
+    "date": "2022-05-17",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_RPRX/investor-relations/22358/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-09-11",
+    "event_type": "investor_day",
+    "title": "Investor Day 2025",
+    "url": "https://fiscal.ai/company/NASDAQ_RPRX/investor-relations/334894/",
+    "source": "fiscal.ai"
    }
   ],
   "RVTY": [
@@ -662,6 +3895,207 @@
     "event_type": "investor_day",
     "title": "Investor Day 2026",
     "url": "https://ir.revvity.com/events-and-presentations/events/event-details/2026/Investor-Day-2026/default.aspx"
+   }
+  ],
+  "RYTM": [
+   {
+    "date": "2023-12-06",
+    "event_type": "rd_day",
+    "title": "R&D Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_RYTM/investor-relations/146820/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "SCI": [
+   {
+    "date": "2018-02-20",
+    "event_type": "investor_day",
+    "title": "Investor Day 2018",
+    "url": "https://fiscal.ai/company/NYSE_SCI/investor-relations/116983/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-05-05",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NYSE_SCI/investor-relations/21532/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "SDGR": [
+   {
+    "date": "2023-12-14",
+    "event_type": "rd_day",
+    "title": "Pipeline Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_SDGR/investor-relations/130684/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "SDZ": [
+   {
+    "date": "2025-06-11",
+    "event_type": "investor_day",
+    "title": "Life Sciences Virtual Investor Forum",
+    "url": "https://fiscal.ai/company/XSWX_SDZ/investor-relations/355271/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-09-08",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2026",
+    "url": "https://fiscal.ai/company/XSWX_SDZ/investor-relations/698276/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "SECARE SS": [
+   {
+    "date": "2026-06-02",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2026",
+    "url": "https://fiscal.ai/company/XSTO_SECARE/investor-relations/567487/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "SECTB SS": [
+   {
+    "date": "2019-09-26",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2019",
+    "url": "https://fiscal.ai/company/XSTO_SECT.B/investor-relations/8779/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-01-27",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2023",
+    "url": "https://fiscal.ai/company/XSTO_SECT.B/investor-relations/47099/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-03-27",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2025",
+    "url": "https://fiscal.ai/company/XSTO_SECT.B/investor-relations/261666/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "SFZN.SW": [
+   {
+    "date": "2024-10-24",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2024",
+    "url": "https://fiscal.ai/company/XSWX_SFZN/investor-relations/210465/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "SHC": [
+   {
+    "date": "2024-11-20",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_SHC/investor-relations/255866/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "SHL GY": [
+   {
+    "date": "2021-11-17",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2021",
+    "url": "https://fiscal.ai/company/XETR_SHL/investor-relations/10366/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-11-17",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2025",
+    "url": "https://fiscal.ai/company/XETR_SHL/investor-relations/352589/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "SNN": [
+   {
+    "date": "2025-12-08",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2025",
+    "url": "https://fiscal.ai/company/NYSE_SNN/investor-relations/528846/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-12-11",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2025",
+    "url": "https://fiscal.ai/company/NYSE_SNN/investor-relations/396385/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "SNY": [
+   {
+    "date": "2021-02-05",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_SNY/investor-relations/392549/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-07-05",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_SNY/investor-relations/25672/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-12-07",
+    "event_type": "rd_day",
+    "title": "R&D Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_SNY/investor-relations/125648/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "SOLV": [
+   {
+    "date": "2024-03-19",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NYSE_SOLV/investor-relations/182878/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-03-20",
+    "event_type": "investor_day",
+    "title": "Investor Day 2025",
+    "url": "https://fiscal.ai/company/NYSE_SOLV/investor-relations/327458/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "SOON": [
+   {
+    "date": "2020-10-06",
+    "event_type": "analyst_day",
+    "title": "Investor & Analyst Day 2020",
+    "url": "https://fiscal.ai/company/XSWX_SOON/investor-relations/91372/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-09-14",
+    "event_type": "analyst_day",
+    "title": "Investor & Analyst Day 2021",
+    "url": "https://fiscal.ai/company/XSWX_SOON/investor-relations/91361/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-10-11",
+    "event_type": "analyst_day",
+    "title": "Investor & Analyst Day 2022",
+    "url": "https://fiscal.ai/company/XSWX_SOON/investor-relations/38330/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-08-27",
+    "event_type": "analyst_day",
+    "title": "Investor & Analyst Day 2024",
+    "url": "https://fiscal.ai/company/XSWX_SOON/investor-relations/206764/",
+    "source": "fiscal.ai"
    }
   ],
   "SPGI": [
@@ -716,7 +4150,103 @@
     "url": "https://investors.spotify.com/feed/Event.svc/GetEventList?LanguageId=1&eventSelection=3&eventDateFilter=3&includeTags=true&pageSize=-1&pageNumber=0&includePresentations=false&includePressReleases=false&sortOperator=1#1026"
    }
   ],
+  "SRRK": [
+   {
+    "date": "2024-05-22",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_SRRK/investor-relations/189374/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "SRT.DE": [
+   {
+    "date": "2024-05-16",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2024",
+    "url": "https://fiscal.ai/company/XETR_SRT/investor-relations/183542/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2026-03-17",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2026",
+    "url": "https://fiscal.ai/company/XETR_SRT/investor-relations/607316/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "SRTA": [
+   {
+    "date": "2025-11-17",
+    "event_type": "investor_day",
+    "title": "Investor Day 2025",
+    "url": "https://fiscal.ai/company/NASDAQ_SRTA/investor-relations/387856/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "STAA": [
+   {
+    "date": "2019-11-08",
+    "event_type": "investor_day",
+    "title": "Investor Day 2019",
+    "url": "https://fiscal.ai/company/NASDAQ_STAA/investor-relations/183828/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-09-14",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_STAA/investor-relations/113460/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "STMN.SW": [
+   {
+    "date": "2021-12-16",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2021",
+    "url": "https://fiscal.ai/company/XSWX_STMN/investor-relations/17235/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-11-25",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2025",
+    "url": "https://fiscal.ai/company/XSWX_STMN/investor-relations/419814/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "STVN": [
+   {
+    "date": "2023-09-27",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2023",
+    "url": "https://fiscal.ai/company/NYSE_STVN/investor-relations/115239/",
+    "source": "fiscal.ai"
+   }
+  ],
   "SYK": [
+   {
+    "date": "2016-11-09",
+    "event_type": "analyst_day",
+    "title": "Analyst Meeting",
+    "url": "https://fiscal.ai/company/NYSE_SYK/investor-relations/118121/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2018-11-08",
+    "event_type": "analyst_day",
+    "title": "Analyst Meeting",
+    "url": "https://fiscal.ai/company/NYSE_SYK/investor-relations/118110/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-11-18",
+    "event_type": "analyst_day",
+    "title": "Analyst Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_SYK/investor-relations/40598/",
+    "source": "fiscal.ai"
+   },
    {
     "date": "2023-11-08",
     "event_type": "investor_day",
@@ -728,6 +4258,15 @@
     "event_type": "investor_day",
     "title": "Stryker's 2025 Investor Day",
     "url": "https://investors.stryker.com/events-and-presentations/event-details/2025/Stryker-to-host-investor-day-2025-fRiAAOwxVX/default.aspx"
+   }
+  ],
+  "TAK": [
+   {
+    "date": "2021-07-12",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_TAK/investor-relations/537882/",
+    "source": "fiscal.ai"
    }
   ],
   "TDOC": [
@@ -756,6 +4295,22 @@
     "url": "https://ir.teladochealth.com/news-and-events/events-and-presentations/event-details/2021/Teladoc-Inc-Investor-Day/default.aspx"
    }
   ],
+  "TECH": [
+   {
+    "date": "2021-09-10",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_TECH/investor-relations/10182/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-09-08",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_TECH/investor-relations/92729/",
+    "source": "fiscal.ai"
+   }
+  ],
   "TEM": [
    {
     "date": "2026-05-29",
@@ -778,6 +4333,13 @@
     "url": "https://ir.tevapharm.com/Events-and-Presentations/events-and-presentations/event-details/2023/Teva-Pharmaceutical-Industries-2023-Investor-Day--2023-QP7tTiob5U/default.aspx"
    },
    {
+    "date": "2025-05-29",
+    "event_type": "investor_day",
+    "title": "Innovation & Strategy Day",
+    "url": "https://fiscal.ai/company/NYSE_TEVA/investor-relations/351372/",
+    "source": "fiscal.ai"
+   },
+   {
     "date": "2026-11-11",
     "event_type": "rd_day",
     "title": "Teva R&D Day",
@@ -790,14 +4352,137 @@
     "event_type": "analyst_day",
     "title": "Teleflex Analyst Day",
     "url": "https://investors.teleflex.com/events-and-presentations/event-details/2018/Teleflex-Analyst-Day/default.aspx"
+   },
+   {
+    "date": "2022-05-20",
+    "event_type": "analyst_day",
+    "title": "Investor & Analyst Day 2022",
+    "url": "https://fiscal.ai/company/NYSE_TFX/investor-relations/22375/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "TMDX": [
+   {
+    "date": "2024-12-10",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_TMDX/investor-relations/266663/",
+    "source": "fiscal.ai"
    }
   ],
   "TMO": [
+   {
+    "date": "2011-05-25",
+    "event_type": "analyst_day",
+    "title": "Analyst Meeting 2011",
+    "url": "https://fiscal.ai/company/NYSE_TMO/investor-relations/165121/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2013-05-22",
+    "event_type": "analyst_day",
+    "title": "Analyst Meeting 2013",
+    "url": "https://fiscal.ai/company/NYSE_TMO/investor-relations/165088/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2014-05-20",
+    "event_type": "analyst_day",
+    "title": "Analyst Meeting 2014",
+    "url": "https://fiscal.ai/company/NYSE_TMO/investor-relations/165081/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2015-05-20",
+    "event_type": "analyst_day",
+    "title": "Analyst Meeting 2015",
+    "url": "https://fiscal.ai/company/NYSE_TMO/investor-relations/165074/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2016-05-18",
+    "event_type": "analyst_day",
+    "title": "Analyst Meeting 2016",
+    "url": "https://fiscal.ai/company/NYSE_TMO/investor-relations/165068/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2017-05-17",
+    "event_type": "analyst_day",
+    "title": "Analyst Meeting 2017",
+    "url": "https://fiscal.ai/company/NYSE_TMO/investor-relations/164858/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2018-05-23",
+    "event_type": "analyst_day",
+    "title": "Analyst Meeting 2018",
+    "url": "https://fiscal.ai/company/NYSE_TMO/investor-relations/164785/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2019-05-22",
+    "event_type": "analyst_day",
+    "title": "Analyst Meeting 2019",
+    "url": "https://fiscal.ai/company/NYSE_TMO/investor-relations/164778/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2020-09-09",
+    "event_type": "analyst_day",
+    "title": "Analyst Day 2020",
+    "url": "https://fiscal.ai/company/NYSE_TMO/investor-relations/25429/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2021-09-17",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_TMO/investor-relations/1825/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-05-18",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NYSE_TMO/investor-relations/20331/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-05-24",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NYSE_TMO/investor-relations/65102/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-08-30",
+    "event_type": "rd_day",
+    "title": "Handelsbanken's 3rd Annual Life Science and Innovation Day",
+    "url": "https://fiscal.ai/company/NYSE_TMO/investor-relations/91654/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-09-19",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NYSE_TMO/investor-relations/206272/",
+    "source": "fiscal.ai"
+   },
    {
     "date": "2026-05-20",
     "event_type": "investor_day",
     "title": "Thermo Fisher Scientific Inc. 2026 Investor Day",
     "url": "https://ir.thermofisher.com/investors/news-events/events/event-details/2026/Title-Thermo-Fisher-Scientific-Inc-2026-Investor-Day/default.aspx"
+   }
+  ],
+  "TNDM": [
+   {
+    "date": "2021-12-09",
+    "event_type": "rd_day",
+    "title": "R&D Day 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_TNDM/investor-relations/11828/",
+    "source": "fiscal.ai"
    }
   ],
   "TRUP": [
@@ -812,6 +4497,38 @@
     "event_type": "investor_day",
     "title": "Trupanion 2025 Investor Day",
     "url": "https://investors.trupanion.com/news/events/event-details/2025/Save-the-Date-and-Registration-2025-Annual-Investor-Day-2025-FVjKyxz_Ws/default.aspx"
+   }
+  ],
+  "TSLA": [
+   {
+    "date": "2019-04-22",
+    "event_type": "investor_day",
+    "title": "Autonomy Investor Day 2019",
+    "url": "https://fiscal.ai/company/NASDAQ_TSLA/investor-relations/24777/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2022-10-01",
+    "event_type": "investor_day",
+    "title": "AI Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_TSLA/investor-relations/32847/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2023-03-01",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_TSLA/investor-relations/52895/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "TWST": [
+   {
+    "date": "2026-05-21",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://fiscal.ai/company/NASDAQ_TWST/investor-relations/653161/",
+    "source": "fiscal.ai"
    }
   ],
   "TXG": [
@@ -830,12 +4547,60 @@
     "url": "https://investor.uber.com/news-events/events-and-presentations/event-details/2022/Investor-Day/default.aspx"
    }
   ],
+  "UCB": [
+   {
+    "date": "2024-03-12",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2024 Presentation",
+    "url": "https://fiscal.ai/company/XBRU_UCB/investor-relations/186238/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2025-09-22",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2025 presentation",
+    "url": "https://fiscal.ai/company/XBRU_UCB/investor-relations/759491/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "UNH": [
+   {
+    "date": "2024-12-04",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NYSE_UNH/investor-relations/260908/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "UPS": [
+   {
+    "date": "2021-06-09",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_UPS/investor-relations/25892/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-03-26",
+    "event_type": "analyst_day",
+    "title": "Investor & Analyst Day 2024",
+    "url": "https://fiscal.ai/company/NYSE_UPS/investor-relations/174526/",
+    "source": "fiscal.ai"
+   }
+  ],
   "V": [
    {
     "date": "2010-03-11",
     "event_type": "investor_day",
     "title": "Visa Investor Day Afternoon Session",
     "url": "https://investor.visa.com/events-calendar/Event-Details/2010/Visa-Investor-Day-Afternoon-Session/default.aspx"
+   },
+   {
+    "date": "2013-06-06",
+    "event_type": "investor_day",
+    "title": "Investor Day 2013",
+    "url": "https://fiscal.ai/company/NYSE_V/investor-relations/165526/",
+    "source": "fiscal.ai"
    },
    {
     "date": "2017-06-22",
@@ -854,6 +4619,15 @@
     "event_type": "investor_day",
     "title": "Visa Investor Day 2025",
     "url": "https://investor.visa.com/events-calendar/Event-Details/2025/Visa-Investor-Day-2025/default.aspx"
+   }
+  ],
+  "VCYT": [
+   {
+    "date": "2020-12-16",
+    "event_type": "rd_day",
+    "title": "R&D Day 2020",
+    "url": "https://fiscal.ai/company/NASDAQ_VCYT/investor-relations/197977/",
+    "source": "fiscal.ai"
    }
   ],
   "VEEV": [
@@ -876,10 +4650,24 @@
     "url": "https://ir.veeva.com/events/event-details/2017/Veeva-Systems-Analyst-Investor-Day-2017/default.aspx"
    },
    {
+    "date": "2017-10-11",
+    "event_type": "analyst_day",
+    "title": "Analyst & Investor Day 2017",
+    "url": "https://fiscal.ai/company/NYSE_VEEV/investor-relations/148120/",
+    "source": "fiscal.ai"
+   },
+   {
     "date": "2018-10-04",
     "event_type": "investor_day",
     "title": "Veeva Systems Analyst & Investor Day",
     "url": "https://ir.veeva.com/events/event-details/2018/Veeva-Systems-Analyst--Investor-Day/default.aspx"
+   },
+   {
+    "date": "2018-10-04",
+    "event_type": "analyst_day",
+    "title": "Analyst & Investor Day 2018",
+    "url": "https://fiscal.ai/company/NYSE_VEEV/investor-relations/148114/",
+    "source": "fiscal.ai"
    },
    {
     "date": "2019-10-02",
@@ -900,10 +4688,24 @@
     "url": "https://ir.veeva.com/events/event-details/2021/Veeva-2021-Investor-Day/default.aspx"
    },
    {
+    "date": "2021-10-28",
+    "event_type": "analyst_day",
+    "title": "Investor & Analyst Day 2021",
+    "url": "https://fiscal.ai/company/NYSE_VEEV/investor-relations/23558/",
+    "source": "fiscal.ai"
+   },
+   {
     "date": "2022-11-03",
     "event_type": "investor_day",
     "title": "Veeva Systems' 2022 Investor Day",
     "url": "https://ir.veeva.com/events/event-details/2022/Veeva-Systems-2022-Investor-Day/default.aspx"
+   },
+   {
+    "date": "2022-11-03",
+    "event_type": "analyst_day",
+    "title": "Analyst & Investor Day 2022",
+    "url": "https://fiscal.ai/company/NYSE_VEEV/investor-relations/41262/",
+    "source": "fiscal.ai"
    },
    {
     "date": "2023-11-09",
@@ -930,12 +4732,53 @@
     "url": "https://ir.veeva.com/events/event-details/2026/Veeva-Systems-2026-Investor-Day-2026-ozGeDJO3l7/default.aspx"
    }
   ],
+  "VRTX": [
+   {
+    "date": "2020-12-09",
+    "event_type": "investor_day",
+    "title": "Investor Day 2020",
+    "url": "https://fiscal.ai/company/NASDAQ_VRTX/investor-relations/25972/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "VTR": [
+   {
+    "date": "2019-06-18",
+    "event_type": "investor_day",
+    "title": "Investor Day 2019",
+    "url": "https://fiscal.ai/company/NYSE_VTR/investor-relations/540244/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "VTRS": [
+   {
+    "date": "2021-03-01",
+    "event_type": "investor_day",
+    "title": "Investor Day 2021",
+    "url": "https://fiscal.ai/company/NASDAQ_VTRS/investor-relations/423406/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2024-03-27",
+    "event_type": "rd_day",
+    "title": "R&D Day 2024",
+    "url": "https://fiscal.ai/company/NASDAQ_VTRS/investor-relations/173782/",
+    "source": "fiscal.ai"
+   }
+  ],
   "WAT": [
    {
     "date": "2017-03-03",
     "event_type": "investor_day",
     "title": "2017 Investor Day Presentation",
     "url": "https://ir.waters.com/News--Events/events-and-presentations/events/event-details/2017/2017-Investor-Day-Presentation/default.aspx"
+   },
+   {
+    "date": "2019-02-28",
+    "event_type": "investor_day",
+    "title": "Investor Day 2019",
+    "url": "https://fiscal.ai/company/NYSE_WAT/investor-relations/532988/",
+    "source": "fiscal.ai"
    },
    {
     "date": "2022-05-19",
@@ -948,6 +4791,76 @@
     "event_type": "investor_day",
     "title": "Waters Corporation 2025 Investor Day",
     "url": "https://ir.waters.com/News--Events/events-and-presentations/events/event-details/2025/Waters-Corporation-2025-Investor-Day-2025-ZdLBAegrte/default.aspx"
+   }
+  ],
+  "WAY": [
+   {
+    "date": "2026-08-25",
+    "event_type": "investor_day",
+    "title": "Investor Day 2026",
+    "url": "https://fiscal.ai/company/NASDAQ_WAY/investor-relations/704663/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "WELL": [
+   {
+    "date": "2018-12-04",
+    "event_type": "investor_day",
+    "title": "Investor Day 2018",
+    "url": "https://fiscal.ai/company/NYSE_WELL/investor-relations/184032/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "WMT": [
+   {
+    "date": "2017-10-10",
+    "event_type": "investor_day",
+    "title": "Investor Community Meeting 2017",
+    "url": "https://fiscal.ai/company/NASDAQ_WMT/investor-relations/166463/",
+    "source": "fiscal.ai"
+   },
+   {
+    "date": "2018-10-16",
+    "event_type": "investor_day",
+    "title": "Investor Community Meeting 2018",
+    "url": "https://fiscal.ai/company/NASDAQ_WMT/investor-relations/166449/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "WOOF": [
+   {
+    "date": "2022-03-23",
+    "event_type": "investor_day",
+    "title": "Investor Day 2022",
+    "url": "https://fiscal.ai/company/NASDAQ_WOOF/investor-relations/17724/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "XRAY": [
+   {
+    "date": "2023-11-09",
+    "event_type": "investor_day",
+    "title": "Investor Day 2023",
+    "url": "https://fiscal.ai/company/NASDAQ_XRAY/investor-relations/117025/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "YPSN": [
+   {
+    "date": "2025-09-29",
+    "event_type": "capital_markets_day",
+    "title": "CMD 2025 Presentation",
+    "url": "https://fiscal.ai/company/XSWX_YPSN/investor-relations/356288/",
+    "source": "fiscal.ai"
+   }
+  ],
+  "ZBH": [
+   {
+    "date": "2024-05-29",
+    "event_type": "investor_day",
+    "title": "Investor Day 2024",
+    "url": "https://fiscal.ai/company/NYSE_ZBH/investor-relations/198024/",
+    "source": "fiscal.ai"
    }
   ],
   "ZTS": [
