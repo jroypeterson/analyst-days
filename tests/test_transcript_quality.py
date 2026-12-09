@@ -52,19 +52,30 @@ def test_numbers_are_compared_without_thousands_commas_and_a_wrong_one_is_missed
     assert r["ref_numbers"] == 2 and r["numbers_found"] == 0.5
 
 
-def test_the_log_is_appended_and_the_report_keeps_one_row_per_event_per_model(tmp_path):
+def test_the_log_is_appended_and_the_report_is_per_model_with_one_row_per_event(tmp_path):
     log = tmp_path / "q.jsonl"
-    base = {"ticker": "AAA", "event_date": "2026-01-01", "made_by": "Whisper (m1)", "speakers": "none", "note": "",
-            "ref_words": 1000, "word_accuracy": 0.90, "numbers_found": 0.80, "speaker_accuracy": None, "speaker_ceiling": None}
+    base = {"ticker": "AAA", "event_date": "2026-01-01", "made_by": "Whisper (m1) on Mac; 2.0 min for 4.0 hours of audio",
+            "speakers": "none", "note": "", "ref_words": 1000, "word_accuracy": 0.90, "numbers_found": 0.80,
+            "speaker_accuracy": None, "speaker_ceiling": None}
     tq.append_log(base, log)
     tq.append_log(dict(base, word_accuracy=0.92), log)                       # same event scored again: newest counts
-    tq.append_log(dict(base, ticker="BBB", ref_words=3000, word_accuracy=0.96), log)
-    tq.append_log(dict(base, made_by="Parakeet (m2)", word_accuracy=0.5), log)
+    tq.append_log(dict(base, ticker="BBB", ref_words=3000, word_accuracy=0.96, made_by="Whisper (m1) on Mac; 3.0 min for 3.0 hours of audio",
+                       speakers="sherpa; 5 voices; 4 named by Claude", speaker_accuracy=0.8, speaker_ceiling=0.9), log)
+    tq.append_log(dict(base, made_by="Parakeet (m2) on Mac; 1.0 min for 4.0 hours of audio", word_accuracy=0.5, note="bench"), log)
     rows = tq.read_log(log)
     assert len(rows) == 4
-    text = "\n".join(tq.summary(rows))
-    assert "2 events, 4,000 reference words: word accuracy 95.0%" in text     # (0.92*1000 + 0.96*3000) / 4000
-    assert "lowest: AAA 2026-01-01 at 92.0%" in text and "Parakeet (m2)" in text
+    text = tq.summary(rows)
+    assert len(text) == 2
+    assert "Whisper (m1) - transcripts filed\n  2 events, 4,000 reference words: word accuracy 95.0%" in text[0]   # (0.92*1000 + 0.96*3000) / 4000
+    assert "0.75 min per hour of audio" in text[0] and "speakers, 1 events with names: 80.0%" in text[0]
+    assert "lowest: AAA 2026-01-01 at 92.0%" in text[0]
+    assert text[1].startswith("Parakeet (m2) - model test on held recordings") and "speakers," not in text[1]
+
+
+def test_our_silence_notes_are_neither_words_nor_a_speaker():
+    own = _blocks(12, names=("",)) + [{"t": 999, "speaker": "(no speech)", "text": "thank you heard 9 times"}]
+    r = tq.score(own, _blocks(12))
+    assert r["extra"] == 0 and r["speaker_accuracy"] is None and r["own_speakers"] == 0
 
 
 def test_score_files_reads_how_ours_was_made_from_its_own_header(tmp_path):
@@ -98,3 +109,19 @@ def test_differences_of_style_are_not_counted_as_errors_and_the_raw_figure_is_ke
     # a real mishearing still counts
     wrong = tq.score([dict(own[0], text=own[0]["text"].replace("track", "truck"))], ref)
     assert wrong["substituted"] == 1
+
+
+def test_a_year_said_short_is_the_same_year_but_another_two_digit_number_is_not():
+    ref = [{"t": 0, "speaker": "A", "text": "x " * 250 + "in 2026 and 2028 we grow 2030 units"}]
+    own = [{"t": 0, "speaker": "A", "text": "x " * 250 + "in 26 and 28 we grow 31 units"}]
+    r = tq.score(own, ref)
+    assert r["ref_numbers"] == 3 and r["numbers_found"] == round(2 / 3, 4) and r["substituted"] == 1
+
+
+def test_the_reading_view_saved_before_time_stamps_is_still_a_reference():
+    text = ("Investor Day 2026 \u2013 December 1, 2026\n\nKerri Joseph\n\nSVP of Investor Relations, IQVIA\n\n"
+            "Thank you. Good morning, everyone.\n\nSecond paragraph of hers.\n\nAri Bousbib\n\nChairman and CEO, IQVIA\n\n"
+            "Good morning. It is great to see you all.\n\nAnalyst\n\nA question without a title line?\n")
+    got = tq.parse(text)
+    assert [(b["speaker"], b["text"][:12]) for b in got] == [("Kerri Joseph", "Thank you. G"), ("Kerri Joseph", "Second parag"),
+        ("Ari Bousbib", "Good morning"), ("Analyst", "A question w")]

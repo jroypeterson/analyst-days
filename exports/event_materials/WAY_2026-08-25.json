@@ -35,6 +35,16 @@
       "source": "Fiscal.ai (Quartr)",
       "detail": "",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "WAY 2026-08-25 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 96.2%, numbers found 96.0%, speakers right 95.6%",
+      "checked": "2026-12-09"
     }
   ],
   "takeaways": [
@@ -87,5 +97,31 @@
       }
     ]
   },
-  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\WAY_Waystar Holding\\Company Docs"
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\WAY_Waystar Holding\\Company Docs",
+  "transcript_quality": {
+    "scored": "2026-12-09",
+    "ticker": "WAY",
+    "event_date": "2026-08-25",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 1.7 min for 3.1 hours of audio",
+    "speakers": "sherpa-onnx (sherpa-onnx-pyannote-segmentation-3-0 + nemo_en_titanet_large.onnx, threshold 0.85); 24 voices; 17 named by Claude from the introductions",
+    "corrections": "WayStyle -> Waystar (2); Wastear -> Waystar (1)",
+    "ref_words": 26371,
+    "own_words": 26962,
+    "word_accuracy": 0.9615,
+    "raw_word_accuracy": 0.9362,
+    "words_found": 0.9885,
+    "substituted": 185,
+    "missed": 119,
+    "extra": 710,
+    "ref_numbers": 304,
+    "numbers_found": 0.9605,
+    "ref_speakers": 23,
+    "own_speakers": 24,
+    "speaker_accuracy": 0.9556,
+    "speaker_ceiling": 0.989,
+    "own_file": "WAY 2026-08-25 transcript (own, Whisper).txt",
+    "ref_file": "WAY 2026-08-25 Investor Day transcript (Fiscal.ai).txt",
+    "note": ""
+  }
 }

@@ -35,6 +35,16 @@
       "source": "",
       "detail": "Fiscal.ai lists the event with slides and release, no audio or text yet",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "not_posted",
+      "title": "",
+      "url": "",
+      "file": "",
+      "source": "",
+      "detail": "no recording on Fiscal.ai yet",
+      "checked": "2026-12-09"
     }
   ],
   "takeaways": [

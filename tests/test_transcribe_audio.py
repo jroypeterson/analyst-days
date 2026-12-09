@@ -81,3 +81,11 @@ def test_a_misheard_name_is_corrected_as_a_whole_word_and_counted():
     fixed, notes = ta.correct(blocks, {"Viva": "Veeva", "Crossics": "Crossix"})
     assert fixed[0]["text"] == "Veeva is growing. Veeva Vault revives survival." and fixed[1] == blocks[1]
     assert notes == ["Viva -> Veeva (2)"]
+
+
+def test_a_transcript_made_without_speakers_gets_no_speaker_score_rather_than_zero():
+    import transcript_quality as tq
+    blocks = ta.to_blocks(SEGS, [""] * len(SEGS))
+    parsed = tq.parse("\n".join(ta.render(blocks)))
+    assert parsed and all(b["speaker"] == "" for b in parsed)
+    assert "Welcome. I hand over to Ann. Thanks, Bo. Growth was 5%." == parsed[0]["text"]

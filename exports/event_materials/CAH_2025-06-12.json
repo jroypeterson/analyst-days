@@ -45,6 +45,16 @@
       "source": "Fiscal.ai (Quartr)",
       "detail": "",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "CAH 2025-06-12 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 97.8%, numbers found 94.5%",
+      "checked": "2026-12-09"
     }
   ],
   "takeaways": [
@@ -97,5 +107,31 @@
       }
     ]
   },
-  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\CAH_Cardinal Health\\Company Docs"
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\CAH_Cardinal Health\\Company Docs",
+  "transcript_quality": {
+    "scored": "2026-12-09",
+    "ticker": "CAH",
+    "event_date": "2025-06-12",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 1.7 min for 3.3 hours of audio",
+    "speakers": "none",
+    "corrections": "none",
+    "ref_words": 27690,
+    "own_words": 27874,
+    "word_accuracy": 0.9776,
+    "raw_word_accuracy": 0.9503,
+    "words_found": 0.9881,
+    "substituted": 222,
+    "missed": 107,
+    "extra": 291,
+    "ref_numbers": 564,
+    "numbers_found": 0.945,
+    "ref_speakers": 13,
+    "own_speakers": 0,
+    "speaker_accuracy": null,
+    "speaker_ceiling": null,
+    "own_file": "CAH 2025-06-12 transcript (own, Whisper).txt",
+    "ref_file": "CAH 2025-06-12 Investor Day transcript (Fiscal.ai).txt",
+    "note": ""
+  }
 }

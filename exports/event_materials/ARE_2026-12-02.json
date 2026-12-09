@@ -45,6 +45,16 @@
       "source": "",
       "detail": "replay not looked for",
       "checked": "2026-12-08"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "ARE 2026-12-02 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 95.9%, numbers found 92.6%, speakers right 95.3%",
+      "checked": "2026-12-09"
     }
   ],
   "takeaways": [
@@ -84,5 +94,31 @@
       }
     ]
   },
-  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\ARE_Alexandria Real Estate Equities\\Company Docs"
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\ARE_Alexandria Real Estate Equities\\Company Docs",
+  "transcript_quality": {
+    "scored": "2026-12-09",
+    "ticker": "ARE",
+    "event_date": "2026-12-02",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 1.3 min for 2.7 hours of audio",
+    "speakers": "sherpa-onnx (sherpa-onnx-pyannote-segmentation-3-0 + nemo_en_titanet_large.onnx, threshold 0.85); 21 voices; 12 named by Claude from the introductions",
+    "corrections": "none",
+    "ref_words": 21448,
+    "own_words": 21542,
+    "word_accuracy": 0.9592,
+    "raw_word_accuracy": 0.9342,
+    "words_found": 0.9734,
+    "substituted": 359,
+    "missed": 211,
+    "extra": 305,
+    "ref_numbers": 716,
+    "numbers_found": 0.926,
+    "ref_speakers": 20,
+    "own_speakers": 20,
+    "speaker_accuracy": 0.9533,
+    "speaker_ceiling": 0.9843,
+    "own_file": "ARE 2026-12-02 transcript (own, Whisper).txt",
+    "ref_file": "ARE 2026-12-02 Investor Day transcript (Fiscal.ai).txt",
+    "note": ""
+  }
 }

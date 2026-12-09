@@ -35,6 +35,16 @@
       "source": "Fiscal.ai (Quartr)",
       "detail": "",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "DGX 2025-03-19 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 96.7%, numbers found 96.9%",
+      "checked": "2026-12-09"
     }
   ],
   "takeaways": [
@@ -87,5 +97,31 @@
       }
     ]
   },
-  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\DGX_Quest Diagnostics\\Company Docs"
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\DGX_Quest Diagnostics\\Company Docs",
+  "transcript_quality": {
+    "scored": "2026-12-09",
+    "ticker": "DGX",
+    "event_date": "2025-03-19",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 1.7 min for 3.1 hours of audio",
+    "speakers": "none",
+    "corrections": "none",
+    "ref_words": 26821,
+    "own_words": 26881,
+    "word_accuracy": 0.9673,
+    "raw_word_accuracy": 0.9255,
+    "words_found": 0.9794,
+    "substituted": 287,
+    "missed": 265,
+    "extra": 325,
+    "ref_numbers": 700,
+    "numbers_found": 0.9686,
+    "ref_speakers": 18,
+    "own_speakers": 0,
+    "speaker_accuracy": null,
+    "speaker_ceiling": null,
+    "own_file": "DGX 2025-03-19 transcript (own, Whisper).txt",
+    "ref_file": "DGX 2025-03-19 Investor Day transcript (Fiscal.ai).txt",
+    "note": ""
+  }
 }

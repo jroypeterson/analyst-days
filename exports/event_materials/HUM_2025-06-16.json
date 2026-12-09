@@ -35,6 +35,16 @@
       "source": "Fiscal.ai (Quartr)",
       "detail": "",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "HUM 2025-06-16 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 97.4%, numbers found 97.5%",
+      "checked": "2026-12-09"
     }
   ],
   "takeaways": [
@@ -87,5 +97,31 @@
       }
     ]
   },
-  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\HUM_Humana\\Company Docs"
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\HUM_Humana\\Company Docs",
+  "transcript_quality": {
+    "scored": "2026-12-09",
+    "ticker": "HUM",
+    "event_date": "2025-06-16",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 2.0 min for 3.9 hours of audio",
+    "speakers": "none",
+    "corrections": "none",
+    "ref_words": 34147,
+    "own_words": 34335,
+    "word_accuracy": 0.9739,
+    "raw_word_accuracy": 0.9416,
+    "words_found": 0.9846,
+    "substituted": 348,
+    "missed": 177,
+    "extra": 365,
+    "ref_numbers": 521,
+    "numbers_found": 0.975,
+    "ref_speakers": 15,
+    "own_speakers": 0,
+    "speaker_accuracy": null,
+    "speaker_ceiling": null,
+    "own_file": "HUM 2025-06-16 transcript (own, Whisper).txt",
+    "ref_file": "HUM 2025-06-16 Investor Day transcript (Fiscal.ai).txt",
+    "note": ""
+  }
 }

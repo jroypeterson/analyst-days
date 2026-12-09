@@ -162,7 +162,8 @@ def correct(blocks: list[dict], fixes: dict) -> tuple[list[dict], list[str]]:
 def render(blocks: list[dict]) -> list[str]:
     out = []
     for b in blocks:
-        out += [f"[{stamp(b['t'])}] {b['speaker'] or 'Speaker not identified'}", b["text"], ""]
+        # no label at all (speakers not run) is left blank, so the scorer reports no speaker score
+        out += [f"[{stamp(b['t'])}] {b['speaker']}".rstrip(), b["text"], ""]
     return out
 
 

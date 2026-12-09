@@ -35,6 +35,16 @@
       "source": "Fiscal.ai (Quartr)",
       "detail": "",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "MCK 2025-09-23 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 96.8%, numbers found 96.3%",
+      "checked": "2026-12-09"
     }
   ],
   "takeaways": [
@@ -87,5 +97,31 @@
       }
     ]
   },
-  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\MCK_McKesson\\Company Docs"
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\MCK_McKesson\\Company Docs",
+  "transcript_quality": {
+    "scored": "2026-12-09",
+    "ticker": "MCK",
+    "event_date": "2025-09-23",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 1.6 min for 3.2 hours of audio",
+    "speakers": "none",
+    "corrections": "none",
+    "ref_words": 23968,
+    "own_words": 24206,
+    "word_accuracy": 0.9677,
+    "raw_word_accuracy": 0.9535,
+    "words_found": 0.9829,
+    "substituted": 283,
+    "missed": 126,
+    "extra": 364,
+    "ref_numbers": 406,
+    "numbers_found": 0.9631,
+    "ref_speakers": 17,
+    "own_speakers": 0,
+    "speaker_accuracy": null,
+    "speaker_ceiling": null,
+    "own_file": "MCK 2025-09-23 transcript (own, Whisper).txt",
+    "ref_file": "MCK 2025-09-23 Investor Day transcript (Fiscal.ai).txt",
+    "note": ""
+  }
 }

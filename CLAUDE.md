@@ -187,6 +187,18 @@ strategic changes or updates or reiteration of what the strategy is."*
     the same Fiscal.ai transcripts (`run --engine whisper|parakeet --model <hf id>`), and
     logs rows with note `bench`. Quarterly interactive job `transcription-model-review`
     (root `scripts/interactive_jobs.json`) is the cadence.
+  - **Measured 2026-12-09** (`python scripts/transcript_quality.py report`): 27 events,
+    757,302 reference words: word accuracy 95.8%, numbers found 95.8%, about half a minute
+    of Whisper per hour of audio. Speakers on the 8 events that were named: 76.9% of words
+    under the right person, ceiling 97.6% (range 47% on J&J's 7-hour, 73-voice day to 96% on
+    Waystar). The loss is naming, not voice separation: a voice introduced by first name
+    only, or holding two people, is left unnamed by rule. First model test, five events:
+    whisper-large-v3-turbo 95.3% / 96.3% numbers at 0.55 min per hour; whisper-large-v3
+    95.4% / 96.1% at 1.59; parakeet-tdt-0.6b-v3 91.5% / 92.3% at 0.56. Turbo stays.
+    Not yet tried: cohere-transcribe-2.0 and Qwen3-ASR (each needs its own runner).
+  - A transcript saved from Fiscal.ai's reading view on 2026-12-08 (AVTR, IQV, ARE, LLY) has
+    names and paragraphs but no time stamps; `parse_article` reads it as a reference.
+    IQVIA's 90.3% is against that form.
   - **A task JP typed by hand** ("HUM IR Day", no description) is an event only when listed
     in `exports/event_materials/_hand_tasks.json` with its real ticker, type and date; the
     16 from 2025 were registered 2026-12-09 on his yes. Three of his dates differed from the

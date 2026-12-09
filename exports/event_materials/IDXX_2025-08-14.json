@@ -35,6 +35,16 @@
       "source": "Fiscal.ai (Quartr)",
       "detail": "the file Fiscal.ai lists for this event is the 2024 deck (dated August 15, 2024; filed as IDXX 2024 Investor Day presentation.pdf); no 2025 deck on the company's calendar entry",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "IDXX 2025-08-14 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 96.5%, numbers found 96.9%",
+      "checked": "2026-12-09"
     }
   ],
   "takeaways": [
@@ -87,5 +97,31 @@
       }
     ]
   },
-  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\IDXX_IDEXX Laboratories\\Company Docs"
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\IDXX_IDEXX Laboratories\\Company Docs",
+  "transcript_quality": {
+    "scored": "2026-12-09",
+    "ticker": "IDXX",
+    "event_date": "2025-08-14",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 2.0 min for 4.0 hours of audio",
+    "speakers": "none",
+    "corrections": "none",
+    "ref_words": 29636,
+    "own_words": 29894,
+    "word_accuracy": 0.9653,
+    "raw_word_accuracy": 0.9379,
+    "words_found": 0.9797,
+    "substituted": 437,
+    "missed": 166,
+    "extra": 424,
+    "ref_numbers": 425,
+    "numbers_found": 0.9694,
+    "ref_speakers": 14,
+    "own_speakers": 0,
+    "speaker_accuracy": null,
+    "speaker_ceiling": null,
+    "own_file": "IDXX 2025-08-14 transcript (own, Whisper).txt",
+    "ref_file": "IDXX 2025-08-14 Investor Day transcript (Fiscal.ai).txt",
+    "note": ""
+  }
 }

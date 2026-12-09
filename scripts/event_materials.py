@@ -413,7 +413,11 @@ def score_transcripts(m: dict, docs: Path, today: date, log: Path | None = None)
     own_path, ref_path = docs / own[-1]["file"], docs / ref[-1]["file"]
     if not own_path.is_file() or not ref_path.is_file() or ref_path.suffix.lower() != ".txt":
         return None
-    row = tq.score_files(own_path, ref_path, m["ticker"], m["start"], today=today)
+    try:
+        row = tq.score_files(own_path, ref_path, m["ticker"], m["start"], today=today)
+    except SystemExit as exc:          # a reference we cannot read must not undo the filing
+        print(f"not scored: {exc}", file=sys.stderr)
+        return None
     same = lambda r: {k: r.get(k) for k in row if k != "scored"}
     if same(m.get("transcript_quality") or {}) == same(row):
         own[-1]["detail"] = f"against Fiscal.ai's: {quality_line(m['transcript_quality'])}"

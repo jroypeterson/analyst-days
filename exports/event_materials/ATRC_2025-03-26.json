@@ -35,6 +35,16 @@
       "source": "Fiscal.ai (Quartr)",
       "detail": "",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "ATRC 2025-03-26 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 96.3%, numbers found 95.1%",
+      "checked": "2026-12-09"
     }
   ],
   "takeaways": [
@@ -87,5 +97,31 @@
       }
     ]
   },
-  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\ATRC_AtriCure\\Company Docs"
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\ATRC_AtriCure\\Company Docs",
+  "transcript_quality": {
+    "scored": "2026-12-09",
+    "ticker": "ATRC",
+    "event_date": "2025-03-26",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 1.6 min for 3.1 hours of audio",
+    "speakers": "none",
+    "corrections": "none",
+    "ref_words": 29440,
+    "own_words": 29467,
+    "word_accuracy": 0.9629,
+    "raw_word_accuracy": 0.9275,
+    "words_found": 0.9733,
+    "substituted": 508,
+    "missed": 279,
+    "extra": 306,
+    "ref_numbers": 592,
+    "numbers_found": 0.951,
+    "ref_speakers": 17,
+    "own_speakers": 0,
+    "speaker_accuracy": null,
+    "speaker_ceiling": null,
+    "own_file": "ATRC 2025-03-26 transcript (own, Whisper).txt",
+    "ref_file": "ATRC 2025-03-26 Investor Day transcript (Fiscal.ai).txt",
+    "note": ""
+  }
 }

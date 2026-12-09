@@ -35,6 +35,16 @@
       "source": "Fiscal.ai (Quartr)",
       "detail": "",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "CI 2026-09-30 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 97.4%, numbers found 98.9%, speakers right 79.4%",
+      "checked": "2026-12-09"
     }
   ],
   "takeaways": [
@@ -87,5 +97,31 @@
       }
     ]
   },
-  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\CI_Cigna\\Company Docs"
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\CI_Cigna\\Company Docs",
+  "transcript_quality": {
+    "scored": "2026-12-09",
+    "ticker": "CI",
+    "event_date": "2026-09-30",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 1.9 min for 4.0 hours of audio",
+    "speakers": "sherpa-onnx (sherpa-onnx-pyannote-segmentation-3-0 + nemo_en_titanet_large.onnx, threshold 0.85); 28 voices; 10 named by Claude from the introductions",
+    "corrections": "none",
+    "ref_words": 30561,
+    "own_words": 30800,
+    "word_accuracy": 0.9743,
+    "raw_word_accuracy": 0.9263,
+    "words_found": 0.9859,
+    "substituted": 314,
+    "missed": 116,
+    "extra": 355,
+    "ref_numbers": 647,
+    "numbers_found": 0.9892,
+    "ref_speakers": 27,
+    "own_speakers": 27,
+    "speaker_accuracy": 0.7937,
+    "speaker_ceiling": 0.9848,
+    "own_file": "CI 2026-09-30 transcript (own, Whisper).txt",
+    "ref_file": "CI 2026-09-30 Investor Day transcript (Fiscal.ai).txt",
+    "note": ""
+  }
 }

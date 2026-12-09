@@ -35,6 +35,16 @@
       "source": "Fiscal.ai (Quartr)",
       "detail": "",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "VEEV 2025-10-16 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 95.8%, numbers found 95.9%",
+      "checked": "2026-12-09"
     }
   ],
   "takeaways": [
@@ -87,5 +97,31 @@
       }
     ]
   },
-  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\VEEV_Veeva Systems\\Company Docs"
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\VEEV_Veeva Systems\\Company Docs",
+  "transcript_quality": {
+    "scored": "2026-12-09",
+    "ticker": "VEEV",
+    "event_date": "2025-10-16",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 0.9 min for 1.6 hours of audio",
+    "speakers": "none",
+    "corrections": "none",
+    "ref_words": 14128,
+    "own_words": 14218,
+    "word_accuracy": 0.958,
+    "raw_word_accuracy": 0.9328,
+    "words_found": 0.973,
+    "substituted": 258,
+    "missed": 123,
+    "extra": 213,
+    "ref_numbers": 218,
+    "numbers_found": 0.9587,
+    "ref_speakers": 20,
+    "own_speakers": 0,
+    "speaker_accuracy": null,
+    "speaker_ceiling": null,
+    "own_file": "VEEV 2025-10-16 transcript (own, Whisper).txt",
+    "ref_file": "VEEV 2025-10-16 Investor Day transcript (Fiscal.ai).txt",
+    "note": ""
+  }
 }

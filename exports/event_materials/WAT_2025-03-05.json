@@ -35,6 +35,16 @@
       "source": "Fiscal.ai (Quartr)",
       "detail": "",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "WAT 2025-03-05 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 96.4%, numbers found 97.1%",
+      "checked": "2026-12-09"
     }
   ],
   "takeaways": [
@@ -87,5 +97,31 @@
       }
     ]
   },
-  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\WAT_Waters\\Company Docs"
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\WAT_Waters\\Company Docs",
+  "transcript_quality": {
+    "scored": "2026-12-09",
+    "ticker": "WAT",
+    "event_date": "2025-03-05",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 1.4 min for 2.7 hours of audio",
+    "speakers": "none",
+    "corrections": "none",
+    "ref_words": 22893,
+    "own_words": 22860,
+    "word_accuracy": 0.9644,
+    "raw_word_accuracy": 0.9547,
+    "words_found": 0.973,
+    "substituted": 387,
+    "missed": 230,
+    "extra": 197,
+    "ref_numbers": 630,
+    "numbers_found": 0.9714,
+    "ref_speakers": 17,
+    "own_speakers": 0,
+    "speaker_accuracy": null,
+    "speaker_ceiling": null,
+    "own_file": "WAT 2025-03-05 transcript (own, Whisper).txt",
+    "ref_file": "WAT 2025-03-05 Investor Day transcript (Fiscal.ai).txt",
+    "note": ""
+  }
 }

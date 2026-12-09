@@ -45,6 +45,16 @@
       "source": "",
       "detail": "no webcast link on the company's calendar entry; replay not looked for",
       "checked": "2026-12-08"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "IQV 2026-12-01 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 90.3%, numbers found 96.8%, speakers right 81.1%",
+      "checked": "2026-12-09"
     }
   ],
   "takeaways": [
@@ -97,5 +107,31 @@
       }
     ]
   },
-  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\IQV_IQVIA\\Company Docs"
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\IQV_IQVIA\\Company Docs",
+  "transcript_quality": {
+    "scored": "2026-12-09",
+    "ticker": "IQV",
+    "event_date": "2026-12-01",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 1.8 min for 3.5 hours of audio",
+    "speakers": "sherpa-onnx (sherpa-onnx-pyannote-segmentation-3-0 + nemo_en_titanet_large.onnx, threshold 0.85); 39 voices; 18 named by Claude from the introductions",
+    "corrections": "Icumia -> IQVIA (1); icuvia -> IQVIA (1)",
+    "ref_words": 25401,
+    "own_words": 27059,
+    "word_accuracy": 0.9027,
+    "raw_word_accuracy": 0.8687,
+    "words_found": 0.9762,
+    "substituted": 395,
+    "missed": 209,
+    "extra": 1867,
+    "ref_numbers": 592,
+    "numbers_found": 0.9679,
+    "ref_speakers": 33,
+    "own_speakers": 39,
+    "speaker_accuracy": 0.8114,
+    "speaker_ceiling": 0.9741,
+    "own_file": "IQV 2026-12-01 transcript (own, Whisper).txt",
+    "ref_file": "IQV 2026-12-01 Investor Day transcript (Fiscal.ai).txt",
+    "note": ""
+  }
 }

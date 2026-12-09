@@ -35,6 +35,16 @@
       "source": "Fiscal.ai (Quartr)",
       "detail": "",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "ATR 2025-09-09 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 96.1%, numbers found 97.8%",
+      "checked": "2026-12-09"
     }
   ],
   "takeaways": [
@@ -87,5 +97,31 @@
       }
     ]
   },
-  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\ATR_Aptargroup\\Company Docs"
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\ATR_Aptargroup\\Company Docs",
+  "transcript_quality": {
+    "scored": "2026-12-09",
+    "ticker": "ATR",
+    "event_date": "2025-09-09",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 1.6 min for 2.8 hours of audio",
+    "speakers": "none",
+    "corrections": "none",
+    "ref_words": 23860,
+    "own_words": 24125,
+    "word_accuracy": 0.9611,
+    "raw_word_accuracy": 0.9312,
+    "words_found": 0.9784,
+    "substituted": 368,
+    "missed": 147,
+    "extra": 412,
+    "ref_numbers": 460,
+    "numbers_found": 0.9783,
+    "ref_speakers": 12,
+    "own_speakers": 0,
+    "speaker_accuracy": null,
+    "speaker_ceiling": null,
+    "own_file": "ATR 2025-09-09 transcript (own, Whisper).txt",
+    "ref_file": "ATR 2025-09-09 Investor Day transcript (Fiscal.ai).txt",
+    "note": ""
+  }
 }

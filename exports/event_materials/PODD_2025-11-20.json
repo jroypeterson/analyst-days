@@ -35,6 +35,16 @@
       "source": "Fiscal.ai (Quartr)",
       "detail": "",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "PODD 2025-11-20 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 97.3%, numbers found 96.2%",
+      "checked": "2026-12-09"
     }
   ],
   "takeaways": [
@@ -87,5 +97,31 @@
       }
     ]
   },
-  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\PODD_Insulet\\Company Docs"
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\PODD_Insulet\\Company Docs",
+  "transcript_quality": {
+    "scored": "2026-12-09",
+    "ticker": "PODD",
+    "event_date": "2025-11-20",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 1.9 min for 3.7 hours of audio",
+    "speakers": "none",
+    "corrections": "none",
+    "ref_words": 30063,
+    "own_words": 30192,
+    "word_accuracy": 0.9727,
+    "raw_word_accuracy": 0.9444,
+    "words_found": 0.9822,
+    "substituted": 379,
+    "missed": 156,
+    "extra": 285,
+    "ref_numbers": 879,
+    "numbers_found": 0.9625,
+    "ref_speakers": 17,
+    "own_speakers": 0,
+    "speaker_accuracy": null,
+    "speaker_ceiling": null,
+    "own_file": "PODD 2025-11-20 transcript (own, Whisper).txt",
+    "ref_file": "PODD 2025-11-20 Investor Day transcript (Fiscal.ai).txt",
+    "note": ""
+  }
 }

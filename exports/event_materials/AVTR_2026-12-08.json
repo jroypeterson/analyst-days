@@ -45,6 +45,16 @@
       "source": "SEC",
       "detail": "exhibits not downloaded",
       "checked": "2026-12-08"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "AVTR 2026-12-08 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 96.4%, numbers found 97.7%, speakers right 75.5%",
+      "checked": "2026-12-09"
     }
   ],
   "takeaways": [
@@ -91,5 +101,31 @@
         }
       }
     ]
+  },
+  "transcript_quality": {
+    "scored": "2026-12-09",
+    "ticker": "AVTR",
+    "event_date": "2026-12-08",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 1.7 min for 3.5 hours of audio",
+    "speakers": "sherpa-onnx (sherpa-onnx-pyannote-segmentation-3-0 + nemo_en_titanet_large.onnx, threshold 0.85); 27 voices; 14 named by Claude from the introductions",
+    "corrections": "Aventor -> Avantor (18); Avantour -> Avantor (8); Advantor -> Avantor (3)",
+    "ref_words": 24806,
+    "own_words": 25009,
+    "word_accuracy": 0.9644,
+    "raw_word_accuracy": 0.9338,
+    "words_found": 0.978,
+    "substituted": 411,
+    "missed": 135,
+    "extra": 338,
+    "ref_numbers": 352,
+    "numbers_found": 0.9773,
+    "ref_speakers": 19,
+    "own_speakers": 26,
+    "speaker_accuracy": 0.7548,
+    "speaker_ceiling": 0.9898,
+    "own_file": "AVTR 2026-12-08 transcript (own, Whisper).txt",
+    "ref_file": "AVTR 2026-12-08 Investor Day transcript (Fiscal.ai).txt",
+    "note": ""
   }
 }

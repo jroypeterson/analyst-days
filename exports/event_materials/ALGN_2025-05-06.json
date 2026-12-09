@@ -25,6 +25,16 @@
       "source": "Fiscal.ai (Quartr)",
       "detail": "",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "ALGN 2025-05-06 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 93.4%, numbers found 90.8%",
+      "checked": "2026-12-09"
     }
   ],
   "takeaways": [
@@ -77,5 +87,31 @@
       }
     ]
   },
-  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\ALGN_Align Technology\\Company Docs"
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\ALGN_Align Technology\\Company Docs",
+  "transcript_quality": {
+    "scored": "2026-12-09",
+    "ticker": "ALGN",
+    "event_date": "2025-05-06",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 2.1 min for 4.0 hours of audio",
+    "speakers": "none",
+    "corrections": "none",
+    "ref_words": 36867,
+    "own_words": 37098,
+    "word_accuracy": 0.9338,
+    "raw_word_accuracy": 0.8965,
+    "words_found": 0.9576,
+    "substituted": 921,
+    "missed": 644,
+    "extra": 875,
+    "ref_numbers": 638,
+    "numbers_found": 0.9075,
+    "ref_speakers": 22,
+    "own_speakers": 0,
+    "speaker_accuracy": null,
+    "speaker_ceiling": null,
+    "own_file": "ALGN 2025-05-06 transcript (own, Whisper).txt",
+    "ref_file": "ALGN 2025-05-06 Investor Day transcript (Fiscal.ai).txt",
+    "note": ""
+  }
 }

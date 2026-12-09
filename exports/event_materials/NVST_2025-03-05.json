@@ -35,6 +35,16 @@
       "source": "Fiscal.ai (Quartr)",
       "detail": "",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "NVST 2025-03-05 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 96.4%, numbers found 98.3%",
+      "checked": "2026-12-09"
     }
   ],
   "takeaways": [
@@ -87,5 +97,31 @@
       }
     ]
   },
-  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\NVST_Envista\\Company Docs"
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\NVST_Envista\\Company Docs",
+  "transcript_quality": {
+    "scored": "2026-12-09",
+    "ticker": "NVST",
+    "event_date": "2025-03-05",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 1.4 min for 3.0 hours of audio",
+    "speakers": "none",
+    "corrections": "none",
+    "ref_words": 21517,
+    "own_words": 21612,
+    "word_accuracy": 0.9638,
+    "raw_word_accuracy": 0.956,
+    "words_found": 0.9749,
+    "substituted": 399,
+    "missed": 142,
+    "extra": 237,
+    "ref_numbers": 532,
+    "numbers_found": 0.9831,
+    "ref_speakers": 15,
+    "own_speakers": 0,
+    "speaker_accuracy": null,
+    "speaker_ceiling": null,
+    "own_file": "NVST 2025-03-05 transcript (own, Whisper).txt",
+    "ref_file": "NVST 2025-03-05 Capital Markets Day transcript (Fiscal.ai).txt",
+    "note": ""
+  }
 }

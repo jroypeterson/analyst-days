@@ -68,6 +68,23 @@ def parse(text: str) -> list[dict]:
         else:
             out.append({"t": t, "speaker": "", "text": _REPEAT_NOTE.sub("", m.group(4))})
         i = j
+    return out or parse_article(text)
+
+
+def parse_article(text: str) -> list[dict]:
+    """Fiscal.ai's reading view as saved on 2026-12-08, before the time-stamped form was
+    found: a name on its own line, a title line, then the paragraphs spoken. No times."""
+    short = lambda p: len(p) < 90 and "\n" not in p and not p.rstrip().endswith((".", "?", "!", ":"))
+    paras = [p.strip() for p in re.split(r"\n\s*\n", text) if p.strip()]
+    out, who, i = [], "", 1 if paras and short(paras[0]) and len(paras) > 1 and short(paras[1]) and \
+        len(paras) > 2 and short(paras[2]) else 0          # a title line above the first name
+    while i < len(paras):
+        if short(paras[i]):
+            who = paras[i]
+            i += 2 if i + 1 < len(paras) and short(paras[i + 1]) else 1     # skip the job title
+            continue
+        out.append({"t": 0, "speaker": who, "text": paras[i]})
+        i += 1
     return out
 
 
@@ -159,8 +176,13 @@ def same_person(a: str, b: str) -> bool:
     return len(a.split()) > 1 and len(b.split()) > 1 and fuzz.ratio(a, b) >= 88
 
 
+def _same_year(ref_word: str, own_word: str) -> bool:
+    return len(own_word) == 2 and own_word.isdigit() and ref_word == "20" + own_word
+
+
 def score(own_blocks: list[dict], ref_blocks: list[dict]) -> dict:
     from rapidfuzz.distance import Levenshtein
+    own_blocks = [b for b in own_blocks if b["speaker"] != "(no speech)"]      # our silence notes are not words
     hyp, hyp_who = words(own_blocks)
     ref, ref_who = words(ref_blocks)
     if len(ref) < 200 or len(hyp) < 200:
@@ -187,7 +209,13 @@ def score(own_blocks: list[dict], ref_blocks: list[dict]) -> dict:
                         agree[key] = same_person(*key)
                     same_speaker += agree[key]
         elif op.tag == "replace":
-            sub += min(n_ref, n_hyp); dele += max(0, n_ref - n_hyp); ins += max(0, n_hyp - n_ref)
+            # A speaker says "26"; Fiscal.ai prints "2026". Same year, not a wrong number
+            # (Humana's 2025 day: 70 of its 90 number differences were exactly this).
+            years = 0
+            if n_ref == n_hyp:
+                years = sum(_same_year(ref[op.src_start + k], hyp[op.dest_start + k]) for k in range(n_ref))
+            equal += years; numbers_found += years
+            sub += min(n_ref, n_hyp) - years; dele += max(0, n_ref - n_hyp); ins += max(0, n_hyp - n_ref)
         elif op.tag == "delete":
             dele += n_ref
         else:
@@ -252,26 +280,38 @@ def score_files(own: Path, ref: Path, ticker: str, day: str, note: str = "", tod
     return row
 
 
+def model_of(row: dict) -> str:
+    """`Whisper (org/model) on Jasons-Mac-Studio; 1.3 min for 2.3 hours` -> `Whisper (org/model)`."""
+    return (row.get("made_by") or "?").split(" on ")[0]
+
+
+def _minutes_per_hour(row: dict) -> float | None:
+    m = re.search(r"; ([\d.]+) min for ([\d.]+) hours", row.get("made_by") or "")
+    return float(m.group(1)) / float(m.group(2)) if m and float(m.group(2)) else None
+
+
 def summary(rows: list[dict]) -> list[str]:
-    """Per (model, speaker method): events, and the word-weighted mean of each measure."""
-    groups = defaultdict(list)
-    for r in rows:
-        groups[(r.get("made_by", "?"), r.get("speakers", "none"), r.get("note", ""))].append(r)
+    """Per model, filed transcripts and model tests apart: events and the word-weighted
+    mean of each measure. Speaker accuracy counts only transcripts whose voices were named."""
+    groups = defaultdict(dict)
+    for r in rows:                                      # one row per event: the newest scoring
+        groups[(r.get("note") == "bench", model_of(r))][(r["ticker"], r["event_date"])] = r
     out = []
-    for (made, spk, note), rs in sorted(groups.items()):
-        latest = {}
-        for r in rs:                                    # one row per event: the newest scoring
-            latest[(r["ticker"], r["event_date"])] = r
+    for (bench, model), latest in sorted(groups.items()):
         rs = list(latest.values())
-        total = sum(r["ref_words"] for r in rs)
-        mean = lambda k: (sum(r[k] * r["ref_words"] for r in rs if r.get(k) is not None)
-                          / max(1, sum(r["ref_words"] for r in rs if r.get(k) is not None)))
-        has = lambda k: any(r.get(k) is not None for r in rs)
-        line = (f"{made} | speakers: {spk}{' | ' + note if note else ''}\n"
-                f"  {len(rs)} events, {total:,} reference words: word accuracy {mean('word_accuracy'):.1%}, "
-                f"numbers found {mean('numbers_found'):.1%}")
-        if has("speaker_accuracy"):
-            line += f", speaker accuracy {mean('speaker_accuracy'):.1%} (ceiling {mean('speaker_ceiling'):.1%})"
+        def mean(key, pick=rs):
+            pick = [r for r in pick if r.get(key) is not None]
+            return sum(r[key] * r["ref_words"] for r in pick) / max(1, sum(r["ref_words"] for r in pick))
+        speeds = [v for v in map(_minutes_per_hour, rs) if v is not None]
+        line = (f"{model} - {'model test on held recordings' if bench else 'transcripts filed'}\n"
+                f"  {len(rs)} events, {sum(r['ref_words'] for r in rs):,} reference words: "
+                f"word accuracy {mean('word_accuracy'):.1%}, numbers found {mean('numbers_found'):.1%}")
+        if speeds:
+            line += f", {sum(speeds) / len(speeds):.2f} min per hour of audio"
+        named = [r for r in rs if "named by" in (r.get("speakers") or "") and r.get("speaker_accuracy") is not None]
+        if named:
+            line += (f"\n  speakers, {len(named)} events with names: {mean('speaker_accuracy', named):.1%} of words "
+                     f"under the right person (ceiling {mean('speaker_ceiling', named):.1%})")
         worst = min(rs, key=lambda r: r["word_accuracy"])
         line += f"\n  lowest: {worst['ticker']} {worst['event_date']} at {worst['word_accuracy']:.1%}"
         out.append(line)

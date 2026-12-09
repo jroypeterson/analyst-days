@@ -65,6 +65,16 @@
       "source": "Fiscal.ai (Quartr)",
       "detail": "",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "JNJ 2026-12-08 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 92.8%, numbers found 94.1%, speakers right 46.9%",
+      "checked": "2026-12-09"
     }
   ],
   "takeaways": [
@@ -111,5 +121,31 @@
         }
       }
     ]
+  },
+  "transcript_quality": {
+    "scored": "2026-12-09",
+    "ticker": "JNJ",
+    "event_date": "2026-12-08",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio for 7.1 hours of audio",
+    "speakers": "sherpa-onnx (sherpa-onnx-pyannote-segmentation-3-0 + nemo_en_titanet_large.onnx, threshold 0.85); 73 voices; 28 named by Claude from the introductions",
+    "corrections": "Otava -> Ottava (52); Abiumed -> Abiomed (9); Verapulse -> Varipulse (7); Inlexo -> Inlexzo (7); Amavi -> Imaavy (5); nipocalumab -> nipocalimab (9); nipicalumab -> nipocalimab (4)",
+    "ref_words": 46315,
+    "own_words": 46223,
+    "word_accuracy": 0.9279,
+    "raw_word_accuracy": 0.9028,
+    "words_found": 0.9439,
+    "substituted": 1761,
+    "missed": 836,
+    "extra": 744,
+    "ref_numbers": 1107,
+    "numbers_found": 0.9413,
+    "ref_speakers": 53,
+    "own_speakers": 70,
+    "speaker_accuracy": 0.469,
+    "speaker_ceiling": 0.9389,
+    "own_file": "JNJ 2026-12-08 transcript (own, Whisper).txt",
+    "ref_file": "JNJ 2026-12-08 Enterprise Business Review transcript (Fiscal.ai).txt",
+    "note": ""
   }
 }

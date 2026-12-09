@@ -95,6 +95,16 @@
       "source": "Lilly Innovation Day site",
       "detail": "",
       "checked": "2026-12-08"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "LLY 2026-12-07 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 95.6%, numbers found 92.5%, speakers right 79.7%",
+      "checked": "2026-12-09"
     }
   ],
   "takeaways": [
@@ -147,5 +157,31 @@
       }
     ]
   },
-  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\LLY_Eli Lilly\\Company Docs"
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\LLY_Eli Lilly\\Company Docs",
+  "transcript_quality": {
+    "scored": "2026-12-09",
+    "ticker": "LLY",
+    "event_date": "2026-12-07",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 2.2 min for 4.1 hours of audio",
+    "speakers": "sherpa-onnx (sherpa-onnx-pyannote-segmentation-3-0 + nemo_en_titanet_large.onnx, threshold 0.85); 43 voices; 35 named by Claude from the introductions",
+    "corrections": "terzepatide -> tirzepatide (15); trisepatide -> tirzepatide (10); aloralentide -> eloralintide (6); aloralintide -> eloralintide (6)",
+    "ref_words": 34281,
+    "own_words": 34584,
+    "word_accuracy": 0.9563,
+    "raw_word_accuracy": 0.933,
+    "words_found": 0.9717,
+    "substituted": 746,
+    "missed": 224,
+    "extra": 527,
+    "ref_numbers": 719,
+    "numbers_found": 0.9249,
+    "ref_speakers": 41,
+    "own_speakers": 42,
+    "speaker_accuracy": 0.7969,
+    "speaker_ceiling": 0.9919,
+    "own_file": "LLY 2026-12-07 transcript (own, Whisper).txt",
+    "ref_file": "LLY 2026-12-07 Innovation Day transcript (Fiscal.ai).txt",
+    "note": ""
+  }
 }

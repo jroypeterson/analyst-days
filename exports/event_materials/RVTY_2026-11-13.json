@@ -35,6 +35,16 @@
       "source": "Fiscal.ai (Quartr)",
       "detail": "",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "RVTY 2026-11-13 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 92.4%, numbers found 95.8%",
+      "checked": "2026-12-09"
     }
   ],
   "takeaways": [
@@ -87,5 +97,31 @@
       }
     ]
   },
-  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\RVTY_Revvity\\Company Docs"
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\RVTY_Revvity\\Company Docs",
+  "transcript_quality": {
+    "scored": "2026-12-09",
+    "ticker": "RVTY",
+    "event_date": "2026-11-13",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 1.6 min for 2.8 hours of audio",
+    "speakers": "none",
+    "corrections": "none",
+    "ref_words": 23083,
+    "own_words": 24107,
+    "word_accuracy": 0.9244,
+    "raw_word_accuracy": 0.8844,
+    "words_found": 0.9771,
+    "substituted": 336,
+    "missed": 192,
+    "extra": 1216,
+    "ref_numbers": 263,
+    "numbers_found": 0.9582,
+    "ref_speakers": 18,
+    "own_speakers": 0,
+    "speaker_accuracy": null,
+    "speaker_ceiling": null,
+    "own_file": "RVTY 2026-11-13 transcript (own, Whisper).txt",
+    "ref_file": "RVTY 2026-11-13 Investor Day transcript (Fiscal.ai).txt",
+    "note": ""
+  }
 }
