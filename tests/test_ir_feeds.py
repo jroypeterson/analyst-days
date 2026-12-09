@@ -315,3 +315,20 @@ def test_no_prior_event_says_how_far_back_it_looked(tmp_path):
     row = _event(conn, "2026-12-08")
     assert tt.prior_events(conn, row) == []
     assert "- Last held: none on record (records start 2024-11" in tt._task_content(row, None, None, (), [])
+
+
+def test_takeaways_written_above_the_generated_block_survive_a_rewrite(monkeypatch):
+    """JP 2026-12-08: post-event takeaways sit first in the description. The weekly
+    job regenerates everything from `- Company:` to the key line, and nothing else."""
+    posted = []
+    monkeypatch.setattr(tt.requests, "post", lambda *a, **k: posted.append(k["json"]) or SimpleNamespace(
+        status_code=200, text="", json=lambda: {}))
+    monkeypatch.setenv("TICKTICK_ACCESS_TOKEN", "x")
+    key = "analyst-days key: AVTR|investor_day|2026-12-08|2026-12-08"
+    head = "Takeaways (2026-12-08)\n- 3-5% organic growth from 2028\n\n"
+    task = {"id": "t1", "title": "AVTR (Avantor) - Investor Day", "tags": [],
+            "content": f"{head}- Company: Avantor\n- Why: old\n\n{key}\nJP note\n", "dueDate": "x"}
+    new = f"- Company: Avantor, Inc.\n- Why: new\n\n{key}"
+    assert tt.write_task(task, task["title"], new, "2026-12-08")
+    assert posted[0]["content"] == head + new + "\nJP note\n"
+    assert not tt.write_task(dict(posted[0]), task["title"], new, "2026-12-08")

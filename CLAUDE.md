@@ -88,6 +88,31 @@ platform problem. These changes supersede the older descriptions below:
   bracket titles and new titles are adoptable. Unmatched hand-made tasks and the
   pinned listing-link task are untouched; this change does not edit list headers.
 
+### After the day: file the materials, five takeaways in TickTick (2026-12-08)
+
+JP: *"After the day happens I want you to process the materials as well and also
+download them to the company specific folder. In the TickTick put in the description
+5 takeaways focused on updates to long-term financial targets, growth algorithm, any
+strategic changes or updates or reiteration of what the strategy is."*
+
+- **Local and interactive, never in GitHub Actions**: the company folders are in
+  Dropbox on JRazerP and Claude reads the materials. Interactive job
+  `analyst-day-materials` (root `scripts/interactive_jobs.json`); its due-check
+  `materials_check.bat` exits 10 while any event held in the last 21 days has no
+  takeaways, so the session-start card nags only when there is work.
+- `python scripts/event_materials.py pending | fetch T DATE [--url U] | takeaways T DATE --file F`.
+  `fetch` takes the files the company attached to its own Q4 calendar entry (the
+  100 mapped names) or explicit `--url`s, and files them under their downloaded
+  names in `<Ticker>_<Name>\Company Docs\` (`downloads_mover/CONVENTIONS.md` 4b),
+  never overwriting a different file of the same name.
+- **Exactly five bullets, written from the materials with page references**, never
+  from memory or press coverage. They go FIRST in the description, under
+  `Takeaways (materials read <date>)`; `ticktick.write_task` keeps everything above
+  its own `- Company:` line, so the weekly rewrite cannot erase them.
+- Limits: "pending" is read from the list's OPEN tasks, so an event JP ticks off
+  before it is processed is not picked up. Transcripts are not fetched. No
+  comparison with the previous event's targets is made unless the deck states one.
+
 ### Retype in production
 
 Monday workflow dispatch: `retype = LLY investor_day 2026-12-07 rd_day` (semicolon

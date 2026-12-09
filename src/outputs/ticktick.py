@@ -69,6 +69,8 @@ class TickTickNotFound(TickTickError):
 # content line. Same key as the Calendar extendedProperty (`gcal._event_key`):
 # ticker|event_type|start|end, so a rebuilt DB can re-attach (board #456).
 KEY_MARKER = "analyst-days key: "
+BODY_ANCHOR = "- Company:"      # first line of the generated block (`_task_content`)
+TAKEAWAYS_HEADER = "Takeaways"  # first word of the block event_materials.py writes above it
 
 
 @dataclass(frozen=True)
@@ -342,6 +344,11 @@ def write_task(task: dict, title: str, content: str, due_date: str, tags=()) -> 
     # BELOW the key line is his and is carried across every rewrite.
     old = task.get("content") or ""
     at = old.find(KEY_MARKER)
+    # Text ABOVE the generated block is kept too: the post-event takeaways live
+    # there (scripts/event_materials.py), where JP reads them first.
+    top = old.find(BODY_ANCHOR)
+    if 0 < top < at and content.startswith(BODY_ANCHOR):
+        content = old[:top] + content
     if at >= 0:
         line_end = old.find("\n", at)
         mine = old[line_end:] if line_end >= 0 else ""
