@@ -1,24 +1,15 @@
 {
   "schema_version": 1,
   "source": "analyst-days",
-  "generated_at": "2026-12-08T19:20:01Z",
+  "generated_at": "2026-12-09T01:04:17Z",
   "window": {
-    "start": "2026-12-08",
-    "end": "2027-02-06"
+    "start": "2026-12-09",
+    "end": "2027-02-07"
   },
   "counts": {
-    "events": 13
+    "events": 12
   },
   "events": [
-    {
-      "ticker": "JNJ",
-      "company_name": "Johnson & Johnson",
-      "event_type": "investor_day",
-      "start_date": "2026-12-08",
-      "end_date": null,
-      "multi_day": false,
-      "status": "day_of"
-    },
     {
       "ticker": "ROIV",
       "company_name": "Roivant Sciences Ltd",
