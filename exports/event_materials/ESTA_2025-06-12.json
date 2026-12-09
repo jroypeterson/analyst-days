@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "ticker": "ESTA",
+  "company": "Establishment Labs",
+  "event_type": "investor_day",
+  "start": "2025-06-12",
+  "end": "2025-06-12",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "ESTA 2025 Investor Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "ESTA 2025-06-12 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/11725-2025-11-09-04-30-30.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "Establishment Labs expects revenue growth of 20%+ a year for at least the next three years beyond 2025 and positive cash flow in 2026; the materials do not label either as new or changed (the CEO said the company expects to \"continue 20% growth over the next three years\"), and no long-term margin or EPS target was given (deck p.11; transcript 00:08:49, 00:09:46).",
+    "The profit path is United States (US) mix plus cost control: gross margin expected to rise 200-300 basis points driven by the US (listed under 2025), operating expenses outside the US and in corporate cut about 30% since 2023 while US commercial investment rises, and stable operating expenses leveraged in later quarters, giving positive EBITDA in 2025 (\"still on target\") and positive cash flow in 2026 (deck p.11; transcript 00:08:49, 00:09:46).",
+    "2025 revenue guidance is $205-210 million, in which management is \"very confident\", with US revenue to \"meaningfully exceed\" the $35 million target (first quarter 2025 $6.2 million, second quarter 2025 about $9.5-10.0 million) and mid-single-digit growth outside the US on stable underlying demand (deck p.11, p.13; transcript 00:07:58, 00:12:29).",
+    "Strategy is a US-led \"super cycle\" of one new technology or indication a year for about three years: Preservé minimally invasive tools filed with the FDA in early June 2025, early experience from third quarter 2025, US launch in first half 2026; reconstruction indication filing by end of 2025, approval expected in 2026, full launch early 2027; then Ergonomix2/Diamond enabling Mia; no M&A, buyback, dividend or leverage plan was discussed (deck p.25; transcript 00:21:02, 00:59:28).",
+    "US breast reconstruction is the main new segment driver: more than 100,000 device-based procedures a year growing about 2%, roughly 50% of total breast revenue, implant prices 25-30% above augmentation (over $1,000 versus about $650 on average in aesthetics) and per-case revenue up to 3 times; in US aesthetics, more than 1,000 surgeons have opened accounts and Ergonomix is about 60% of implant volume (deck p.13, p.67; transcript 00:59:28, 02:23:25, 02:27:54)."
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "ESTA",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2025-06-11",
+      "prev_close": 38.54,
+      "day": "2025-06-12",
+      "close": 37.12,
+      "pct": -3.68,
+      "next_day": "2025-06-13",
+      "next_pct": 0.86
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2025-06-11",
+          "prev_close": 6022.2402,
+          "day": "2025-06-12",
+          "close": 6045.2598,
+          "pct": 0.38,
+          "next_day": "2025-06-13",
+          "next_pct": -1.13
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2025-06-11",
+          "prev_close": 135.75,
+          "day": "2025-06-12",
+          "close": 136.81,
+          "pct": 0.78,
+          "next_day": "2025-06-13",
+          "next_pct": -0.5
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\ESTA_Establishment Labs\\Company Docs"
+}

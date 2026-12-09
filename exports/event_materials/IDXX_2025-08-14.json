@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "ticker": "IDXX",
+  "company": "IDEXX Laboratories",
+  "event_type": "investor_day",
+  "start": "2025-08-14",
+  "end": "2025-08-14",
+  "materials": [
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "IDXX 2025-08-14 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/283a2-2025-11-23-06-33-35.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "deck",
+      "status": "none",
+      "title": "",
+      "url": "",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "the file Fiscal.ai lists for this event is the 2024 deck (dated August 15, 2024; filed as IDXX 2024 Investor Day presentation.pdf); no 2025 deck on the company's calendar entry",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "Long-term model: organic revenue growth 10%+ a year and comparable operating margin gains of 50-100 basis points a year (goal \"maintains\"), but comparable EPS growth is now stated as 15%+ versus 15%-20% in the August 2024 deck; the CFO called this \"largely in line\" and not a major change, citing investment capacity; free cash flow 80%-90% of net income and capital spending 4%-5% of revenue unchanged (transcript 03:40:48, 03:41:44, 03:42:45, 03:44:21, 03:45:10; 2024 deck p.157, p.160).",
+    "Growth algorithm: Companion Animal Group (CAG) diagnostics recurring revenue (about 80% of the company, about $3 billion in 2024) can grow 8.5%-11% a year even with flat clinical visits, from net price of 2.5%-4%, innovation adding 2%+, and new customers and placements; each 50 basis points a year of US bloodwork inclusion adds 1%-1.5%; software grows faster, Water and Livestock mid to high single digits, giving 10%+ in total (transcript 03:26:55, 03:30:56, 03:33:06, 03:34:19, 03:35:24, 03:36:17).",
+    "Near term: 2025 comparable operating margin gain of 50-80 basis points per recent guidance; inVue Dx placement forecast for 2025 raised to 5,500 units on the Q2 call (2,400 placed in Q2 2025) with the 20,000-units-in-five-years goal not updated; Cancer Dx adds mast cell tumor plus one more test and starts international launch in 2026, covering the majority of common canine cancers in 2028; MultiCue Dx analyzer disclosed with no launch date (transcript 00:19:00, 00:20:47, 00:26:54, 01:54:47, 02:07:55, 03:40:48, 03:45:57).",
+    "Strategy and capital allocation restated as consistent: organic investment first (R&D to stay at 5%+ of revenue; $1.7 billion spent on R&D and M&A since 2017), M&A mostly in software with a return above cost of capital within five years, and excess free cash flow to share repurchases; four more commercial expansions announced (three international, one US) after nine in the last four years; no dividend or leverage target given (transcript 00:34:31, 03:37:27, 03:39:44, 03:41:44, 03:42:45).",
+    "Segment drivers: premium analyzer installed base above 155,000 (147,000 at end of 2024) against 400,000+ placement opportunities, about 3.5 times today; Cancer Dx used by about 3,400 practices in under five months, 15% of submissions from competitors' customers, in a $2.5 billion oncology opportunity; international bloodwork inclusion about 8% of visits versus 20% in the US; cloud to be about two-thirds of the software installed base exiting 2025 (transcript 00:15:21, 00:17:08, 00:28:48, 02:07:55, 02:09:07, 02:40:28, 03:49:37)."
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "IDXX",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2025-08-13",
+      "prev_close": 663.92,
+      "day": "2025-08-14",
+      "close": 653.95,
+      "pct": -1.5,
+      "next_day": "2025-08-15",
+      "next_pct": -0.48
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2025-08-13",
+          "prev_close": 6466.5801,
+          "day": "2025-08-14",
+          "close": 6468.54,
+          "pct": 0.03,
+          "next_day": "2025-08-15",
+          "next_pct": -0.29
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2025-08-13",
+          "prev_close": 133.29,
+          "day": "2025-08-14",
+          "close": 133.96,
+          "pct": 0.5,
+          "next_day": "2025-08-15",
+          "next_pct": 1.68
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\IDXX_IDEXX Laboratories\\Company Docs"
+}

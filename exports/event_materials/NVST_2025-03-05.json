@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "ticker": "NVST",
+  "company": "Envista",
+  "event_type": "capital_markets_day",
+  "start": "2025-03-05",
+  "end": "2025-03-05",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "NVST 2025 Capital Markets Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "NVST 2025-03-05 Capital Markets Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/ff32f-2025-03-05-08-30-59.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "New medium-term annual targets introduced at the event (labelled objectives, not guidance): core sales growth of 2% to 4%, adjusted EBITDA growth of 4% to 7%, adjusted EPS growth of 7% to 10% and free cash flow conversion of ~100% of adjusted net income; management said the 2022 medium-term guidance proved overly enthusiastic and was reset, and it now targets EBITDA dollar growth rather than EBITDA margin (deck p.17, p.56; transcript 00:05:44, 00:28:20, 01:42:30).",
+    "Growth algorithm: core growth moves from -1.5% reported in 2024 (about +1% adjusted for the Spark aligner revenue deferral and dealer inventory changes) to 2%-4% as the dental market returns toward its long-term 3%-5%; cost-of-goods and Spark productivity plus ~$20M of general and administrative savings lift that to 4%-7% EBITDA growth; a lower tax rate, the buyback and interest optimization lift it to 7%-10% EPS growth, with 2026 likely above the average (deck p.57-59; transcript 01:39:20, 01:44:22, 02:36:14).",
+    "2025 guidance (issued a month earlier on the Q4 call, repeated here): core sales growth of 1% to 3%, adjusted EBITDA margin of ~14% and adjusted EPS of $0.95 to $1.05; management said Q1 2025 was tracking in line with that guide, described the dental market as soft but stable, and committed to returning Spark to profitability in 2025 (deck p.17; transcript 00:27:19, 01:43:23, 03:01:08, 03:01:55).",
+    "Capital allocation is broadened, portfolio unchanged: a first buyback authorization of up to $250M (first use: offsetting $20M-$30M a year of dilution) joins organic investment and accretive M&A, which would be upside to the organic targets; year-end 2024 cash was $1.1B against $1.4B of debt (net debt/adjusted EBITDA 1.1x) and 2024 free cash flow was ~$300M; a fix for a ~$30M 2024 tax cost from intercompany loans is not expected in 2025 (deck p.60, p.61, p.63; transcript 01:46:07, 02:24:26, 02:28:14, 02:28:44, 02:36:14).",
+    "Segment drivers: implants (40% of $2.5B 2024 revenue; $12B category growing mid-single digits, challenger segment high single digits) returned to growth in Q4 2024 after eight quarters of decline following ~$25M of incremental 2024 investment focused on Nobel Biocare in North America; orthodontics (24% of revenue; $7B category growing mid-single digits) relies on Spark share gains and a 27% cut in cost per aligner over six quarters (deck p.11, p.25, p.27, p.35, p.42, p.52; transcript 01:01:24, 01:04:06, 01:31:57)."
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "NVST",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2025-03-04",
+      "prev_close": 18.62,
+      "day": "2025-03-05",
+      "close": 18.24,
+      "pct": -2.04,
+      "next_day": "2025-03-06",
+      "next_pct": -2.25
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2025-03-04",
+          "prev_close": 5778.1499,
+          "day": "2025-03-05",
+          "close": 5842.6299,
+          "pct": 1.12,
+          "next_day": "2025-03-06",
+          "next_pct": -1.78
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2025-03-04",
+          "prev_close": 148.19,
+          "day": "2025-03-05",
+          "close": 149.68,
+          "pct": 1.01,
+          "next_day": "2025-03-06",
+          "next_pct": -0.27
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\NVST_Envista\\Company Docs"
+}

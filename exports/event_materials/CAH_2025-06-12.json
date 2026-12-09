@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "ticker": "CAH",
+  "company": "Cardinal Health",
+  "event_type": "investor_day",
+  "start": "2025-06-12",
+  "end": "2025-06-12",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "CAH 2025 Investor Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "CAH 2025-06-12 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/13a45-2025-11-10-03-02-01.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "press_release",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "CAH 2025 Investor Day press release.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "Long-term targets for fiscal years (June year-end) FY26-FY28, off the FY25 guidance baseline: non-GAAP EPS CAGR of 12-14% confirmed and extended through FY28; Pharmaceutical and Specialty Solutions normalized segment profit growth raised to 5-7% (from 4-6%); Other normalized profit growth raised to ~10% (from 8-10%); Global Medical Products and Distribution (GMPD) updated to $50M+ of profit growth per year after FY26 (prior target was $300M of segment profit in FY26); adjusted FCF at least $10B in total (press release; deck p.10, p.97; transcript 02:18:36, 02:19:29, 02:20:24).",
+    "Growth algorithm for FY26-FY28: Pharmaceutical and Specialty Solutions revenue CAGR 8-10% and reported profit CAGR 7-9% (about 2 points from the GI Alliance and Integrated Oncology Network acquisitions), Other reported revenue 16-18% and profit 15-17% (normalized 10-12% and ~10%), GMPD revenue 2-4%, plus at least $750M per year of buybacks, underpin the 12-14% EPS CAGR with adjusted FCF conversion above 125%; operating earnings growth mix shifts to 60% Pharma, 29% Other, 11% GMPD (deck p.24, p.53, p.99-101, p.103; transcript 02:24:46, 02:26:33, 02:29:07; press release).",
+    "Near-term guidance: FY25 non-GAAP EPS raised to $8.15-$8.20 (from $8.05-$8.15) and adjusted FCF to ~$2B (from ~$1.5B); preliminary FY26 EPS $9.10-$9.30 (+13% at mid-points), operating earnings ~14% growth to $3.2B from $2.8B, adjusted FCF $2.75B-$3.25B, capital expenditures ~$600M, Pharmaceutical and Specialty Solutions profit growth 10-12% reported (5-7% normalized), Other 25-27% reported (~10% normalized), GMPD profit $140M+ after a $50M-$75M net tariff impact (press release; deck p.89, p.94, p.98-102; transcript 02:21:25, 02:26:33).",
+    "Strategy and capital allocation framework are unchanged: of $11B+ deployable in FY26-FY28, ~$3.75B is baseline shareholder return (dividend plus buybacks raised to at least $750M per year from $500M), ~$1B opioid litigation payments, about $1B debt paydown to bring leverage from 3.5x back to 2.75x-3.25x during FY26, and $5B+ opportunistic; the plan assumes ~$1B of tuck-in M&A and capital expenditures of at least $600M per year (deck p.104-108; transcript 02:31:46, 02:32:40, 02:35:56, 02:36:53; press release).",
+    "Segment drivers: Specialty revenue is $40B+ in FY25 (14% 3-year CAGR); Biopharma Solutions revenue is expected to grow from ~$550M in FY25 to ~$1B by FY28 (about 20% a year); managed services organization (MSO) platforms have ~2,200 providers and ~$3B of revenue; Other (nuclear, at-Home, OptiFreight) is $5.3B revenue and >$500M profit at a 9.5% margin in FY25, with $150M+ of nuclear investment over three years (deck p.35, p.36, p.45, p.52, p.54, p.79; transcript 00:55:41, 01:36:21)."
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "CAH",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2025-06-11",
+      "prev_close": 153.53,
+      "day": "2025-06-12",
+      "close": 160.52,
+      "pct": 4.55,
+      "next_day": "2025-06-13",
+      "next_pct": 0.55
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2025-06-11",
+          "prev_close": 6022.2402,
+          "day": "2025-06-12",
+          "close": 6045.2598,
+          "pct": 0.38,
+          "next_day": "2025-06-13",
+          "next_pct": -1.13
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2025-06-11",
+          "prev_close": 135.75,
+          "day": "2025-06-12",
+          "close": 136.81,
+          "pct": 0.78,
+          "next_day": "2025-06-13",
+          "next_pct": -0.5
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\CAH_Cardinal Health\\Company Docs"
+}

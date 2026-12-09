@@ -145,3 +145,11 @@ def _no_production_event_coverage(monkeypatch, tmp_path):
     reads the committed file changes its answer every time the history is refreshed."""
     from src.outputs import ticktick
     monkeypatch.setattr(ticktick, "COVERAGE_PATH", tmp_path / "no_coverage.json")
+
+
+@pytest.fixture(autouse=True)
+def _no_production_hand_task_registry(monkeypatch, tmp_path):
+    """`event_materials._parse_hand` reads exports/event_materials/_hand_tasks.json; a
+    test must not change its answer when JP's hand-made tasks are registered there."""
+    from scripts import event_materials
+    monkeypatch.setattr(event_materials, "HAND_TASKS", tmp_path / "no_hand_tasks.json")

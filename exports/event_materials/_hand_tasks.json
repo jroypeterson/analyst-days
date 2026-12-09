@@ -1,0 +1,133 @@
+{
+ "note": "Tasks JP typed by hand that are processed as events. title + due must match the task exactly; start is the day the event was really held (Fiscal.ai's date).",
+ "tasks": [
+  {
+   "title": "SOLV",
+   "due": "2025-03-02",
+   "ticker": "SOLV",
+   "company": "Solventum",
+   "event_type": "investor_day",
+   "start": "2025-03-20"
+  },
+  {
+   "title": "NVST",
+   "due": "2025-03-04",
+   "ticker": "NVST",
+   "company": "Envista",
+   "event_type": "capital_markets_day",
+   "start": "2025-03-05"
+  },
+  {
+   "title": "WAT",
+   "due": "2025-03-04",
+   "ticker": "WAT",
+   "company": "Waters",
+   "event_type": "investor_day",
+   "start": "2025-03-05"
+  },
+  {
+   "title": "DGX",
+   "due": "2025-03-19",
+   "ticker": "DGX",
+   "company": "Quest Diagnostics",
+   "event_type": "investor_day",
+   "start": "2025-03-19"
+  },
+  {
+   "title": "ATRC",
+   "due": "2025-03-26",
+   "ticker": "ATRC",
+   "company": "AtriCure",
+   "event_type": "investor_day",
+   "start": "2025-03-26"
+  },
+  {
+   "title": "ALGN",
+   "due": "2025-05-06",
+   "ticker": "ALGN",
+   "company": "Align Technology",
+   "event_type": "investor_day",
+   "start": "2025-05-06"
+  },
+  {
+   "title": "PODD",
+   "due": "2025-06-05",
+   "ticker": "PODD",
+   "company": "Insulet",
+   "event_type": "investor_day",
+   "start": "2025-11-20"
+  },
+  {
+   "title": "CAH IR day",
+   "due": "2025-06-12",
+   "ticker": "CAH",
+   "company": "Cardinal Health",
+   "event_type": "investor_day",
+   "start": "2025-06-12"
+  },
+  {
+   "title": "HUM IR Day",
+   "due": "2025-06-16",
+   "ticker": "HUM",
+   "company": "Humana",
+   "event_type": "investor_day",
+   "start": "2025-06-16"
+  },
+  {
+   "title": "ESTA anlayst day",
+   "due": "2025-06-26",
+   "ticker": "ESTA",
+   "company": "Establishment Labs",
+   "event_type": "investor_day",
+   "start": "2025-06-12"
+  },
+  {
+   "title": "IDXX Analyst day",
+   "due": "2025-08-15",
+   "ticker": "IDXX",
+   "company": "IDEXX Laboratories",
+   "event_type": "investor_day",
+   "start": "2025-08-14"
+  },
+  {
+   "title": "Aptar",
+   "due": "2025-09-09",
+   "ticker": "ATR",
+   "company": "AptarGroup",
+   "event_type": "investor_day",
+   "start": "2025-09-09"
+  },
+  {
+   "title": "MCK",
+   "due": "2025-09-23",
+   "ticker": "MCK",
+   "company": "McKesson",
+   "event_type": "investor_day",
+   "start": "2025-09-23"
+  },
+  {
+   "title": "YPSN",
+   "due": "2025-09-29",
+   "ticker": "YPSN",
+   "company": "Ypsomed",
+   "event_type": "capital_markets_day",
+   "start": "2025-09-29"
+  },
+  {
+   "title": "BSX",
+   "due": "2025-09-30",
+   "ticker": "BSX",
+   "company": "Boston Scientific",
+   "event_type": "investor_day",
+   "start": "2025-09-30"
+  },
+  {
+   "title": "VEEV",
+   "due": "2025-10-16",
+   "ticker": "VEEV",
+   "company": "Veeva Systems",
+   "event_type": "investor_day",
+   "start": "2025-10-16"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "ticker": "MCK",
+  "company": "McKesson",
+  "event_type": "investor_day",
+  "start": "2025-09-23",
+  "end": "2025-09-23",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "MCK 2025 Investor Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "MCK 2025-09-23 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/d7fae-2025-09-23-05-00-24.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "Long-term adjusted EPS growth target updated to 13-16% a year (called \"raising\" and \"elevated\" by management; the prior figure is not stated), with long-term adjusted operating profit (AOP) growth of 5-8% in North American Pharmaceutical, 13-16% in Oncology & Multispecialty and 10-13% in Prescription Technology Solutions (a \"modest adjustment\" from 11-12%); no end year is given (deck p.8, p.99; transcript 02:38:00, 02:39:10).",
+    "Growth algorithm: revenue growth at or above market, margin efficiency and operating expense leverage (adjusted operating expenses fell from 69% of gross profit in FY21 to 57% in FY26F, about 1,200 bps) plus free cash flow deployment; the CFO said the 13-16% EPS target is reached through segment AOP growth \"but more likely through deployment of capital\", and gave no capital deployment contribution because the Medical-Surgical exit timing is uncertain (deck p.92, p.98; transcript 02:29:05, 02:47:13).",
+    "FY26 guidance raised: adjusted EPS $38.05-$38.55 (from $37.10-$37.90; 15-17% growth), AOP growth 10-14% (from 9-13%), free cash flow $4.4-$4.8 billion unchanged; segment AOP growth 3-7% North American Pharmaceutical, 49-53% Oncology & Multispecialty, 11-15% Prescription Technology Solutions (from 9-13%), Medical-Surgical at the low end of 2-6%; the three continuing segments are guided to $5.7-$5.9 billion of AOP (deck p.85-87; transcript 02:18:43, 02:19:45, 02:20:41, 02:21:45, 02:23:46).",
+    "Portfolio and capital: Medical-Surgical (FY25 revenue $11.4 billion, adjusted EBITDA $1.1 billion) is to exit via IPO then spin-off and/or split-off, possibly complete by the second half of calendar 2027, tax-free with dividend maintained; FY21-FY26F deployment is $4.2 billion organic, $6.3 billion M&A, $1.9 billion dividends and $16.6 billion buybacks; future M&A aims at oncology, multispecialty and biopharma services (deck p.26-27, p.94; transcript 00:40:59, 03:08:16).",
+    "Segment drivers: FY25 specialty revenue was about $180 billion, of which specialty distribution about $90 billion growing at an 18% CAGR FY21-FY25; Oncology & Multispecialty's long-term AOP growth is \"primarily organic\"; in Prescription Technology Solutions, access solutions are about 25% of FY25 revenue but about 65% of AOP, and GLP-1 related solutions about 11% of revenue (deck p.74, p.83; transcript 02:06:35, 02:07:48, 02:17:30, 03:08:16)."
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "MCK",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2025-09-22",
+      "prev_close": 697.0,
+      "day": "2025-09-23",
+      "close": 741.31,
+      "pct": 6.36,
+      "next_day": "2025-09-24",
+      "next_pct": 2.6
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2025-09-22",
+          "prev_close": 6693.75,
+          "day": "2025-09-23",
+          "close": 6656.9199,
+          "pct": -0.55,
+          "next_day": "2025-09-24",
+          "next_pct": -0.28
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2025-09-22",
+          "prev_close": 136.63,
+          "day": "2025-09-23",
+          "close": 136.94,
+          "pct": 0.23,
+          "next_day": "2025-09-24",
+          "next_pct": -0.4
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\MCK_McKesson\\Company Docs"
+}

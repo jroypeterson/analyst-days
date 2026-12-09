@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "ticker": "BSX",
+  "company": "Boston Scientific",
+  "event_type": "investor_day",
+  "start": "2025-09-30",
+  "end": "2025-09-30",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "BSX 2025 Investor Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "BSX 2025-09-30 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/bcfba-2025-09-30-05-31-45.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "Long-range plan goals for 2026E-2028E: organic revenue CAGR of 10%+ (given as a floor instead of the ranges used at past investor days), adjusted operating margin expansion of about 50 bps a year, leveraged double-digit adjusted EPS growth and free cash flow conversion of about 70-80%, with a long-term goal of 30%+ adjusted operating margin; the materials do not label these as raised or lowered versus the prior plan (deck p.12, p.19, p.110; transcript 00:07:34, 03:26:58).",
+    "Growth algorithm: 10%+ organic growth against a roughly $70 billion served market growing about 9%; margin gains from gross margin (product mix, cost reductions, partly offset by tariffs) and SG&A leverage with R&D held at about 9-10% of sales, taking adjusted operating margin from about 28.0% in 2025E to \"the doorstep of 30%\" exiting 2028; EPS grows faster than revenue and free cash flow of about $3.5 billion in 2025 grows double-digit to $13 billion+ cumulative (deck p.15, p.111, p.113; transcript 03:28:06, 03:30:19, 03:33:26).",
+    "2025 guidance (issued 23 July 2025, restated): net sales about $20 billion, organic growth 14-15%, adjusted operating margin 27.75-28.0% (+75 to +100 bps versus 2024), adjusted EPS $2.95-$2.99 (+18-19%) and free cash flow conversion about 75%; first half 2025 organic growth was 18% and adjusted EPS growth 28%; the 10%+ is a three-year average with no year singled out as stronger or weaker (deck p.11, p.110; transcript 04:18:44, 04:20:39).",
+    "Capital allocation is unchanged: strategic tuck-in M&A first, then share repurchase (M&A has \"crowded out\" buybacks in recent years); since the last investor day the company closed 12 acquisitions (7 Cardiovascular, 5 MedSurg), 3 of them from its venture portfolio, and added 16 venture investments; China revenue of about $1.2 billion in 2025E is targeted to grow at a mid-teens CAGR to 2028E, with international at about 35% of 2025E revenue (deck p.22, p.23, p.113, p.114; transcript 00:25:08, 03:34:33).",
+    "Segment goals for 2026E-2028E: Cardiovascular double-digit CAGR on a $50 billion market growing about 9%, MedSurg high-single-digit on a $20 billion market growing about 7%; Electrophysiology targets above-market growth in a $13 billion market growing about 15% as pulsed field ablation rises from about 50% to about 80% of atrial fibrillation procedures; WATCHMAN in line with a $2 billion market growing about 20%, with CHAMPION-AF data due first half 2026 (deck p.18, p.52, p.85, p.96, p.117; transcript 02:44:14, 02:51:24, 03:25:23)."
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "BSX",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2025-09-29",
+      "prev_close": 97.04,
+      "day": "2025-09-30",
+      "close": 97.63,
+      "pct": 0.61,
+      "next_day": "2025-10-01",
+      "next_pct": -1.82
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2025-09-29",
+          "prev_close": 6661.21,
+          "day": "2025-09-30",
+          "close": 6688.46,
+          "pct": 0.41,
+          "next_day": "2025-10-01",
+          "next_pct": 0.34
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2025-09-29",
+          "prev_close": 135.9,
+          "day": "2025-09-30",
+          "close": 139.17,
+          "pct": 2.41,
+          "next_day": "2025-10-01",
+          "next_pct": 3.09
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\BSX_Boston Scientific\\Company Docs"
+}

@@ -150,6 +150,50 @@ strategic changes or updates or reiteration of what the strategy is."*
   field in the first hour, which lost the first hour of the first run until
   `parse_log` read both forms. Not wired to run by itself: the audio link still comes
   from the logged-in browser.
+- **Our own transcript first, Fiscal.ai's when it comes, and a score for ours** (JP
+  2026-12-09: *"why don't you just do a local processing on mac studio for all of them as
+  soon as the recording is out? And then we can grab the official transcript later if
+  available ... assume the fiscal.ai is the source of truth and keep a log of how well our
+  model is doing ... enrich it with speaker if possible and then at some cadence ... see if
+  there is a newer model or better workflow"*). This replaces the 7-day wait above.
+  - **Two transcript lines on every task**: `Transcript` (Fiscal.ai's) and `Own transcript`
+    (kind `own_transcript`). An event is pending until BOTH are filed or ruled out; an own
+    transcript is owed from day 0. `mark --kind own_transcript --status not_posted` means the
+    recording is not out yet (asked again tomorrow), `--status none` means there never will
+    be one. Only a file we made is ever overwritten (`file_into(replace=True)`).
+  - **`transcribe_audio.py`** runs Whisper for the words and `scripts/mac/diarize.py`
+    (sherpa-onnx: pyannote segmentation 3.0 + NeMo TitaNet-large voice prints, open
+    downloads, no account) for who spoke when, joins them here, and writes the transcript in
+    Fiscal.ai's own layout (`[HH:MM:SS] Speaker` then the text). The recording stays on the
+    Mac in `~/work/event_transcribe/<T>_<date>/`. Speaker labelling takes about 6 minutes
+    for a 2.3-hour day; clustering threshold 0.85, tuned on Veeva's 2026 day against
+    Fiscal.ai's 22 speakers (0.5 heard 76 voices, 1.0 merged people).
+  - **Names are put on by Claude, with evidence**: the script writes a "speakers to name"
+    sheet (each voice's first turns and the words just before them); Claude reads it with
+    the deck agenda and writes `{"speakers": {"Speaker 1": "Full Name"}, "corrections":
+    {"Viva": "Veeva"}}`; `--reuse --names` applies it. Corrections are whole-word, counted,
+    and printed in the transcript's header.
+  - **`transcript_quality.py`** scores ours against Fiscal.ai's and appends
+    `exports/transcription_quality.jsonl` (never rewritten). `event_materials.py add` calls
+    it the moment both transcripts are filed and prints the result on the task's `Own
+    transcript` line. Fiscal.ai is the reference by JP's instruction; it is itself a machine
+    transcript. Three measures: word accuracy (1 minus word error rate), numbers found,
+    speaker accuracy (with `speaker_ceiling` = what perfect naming of our voices would give).
+  - **Style is not counted as error.** Fiscal.ai writes "it is" for "it's", drops "you know"
+    and opening "and"/"so", prints "6" for "six". Both sides are put into one style before
+    comparing; `raw_word_accuracy` keeps the unadjusted figure (Veeva 2026: 90.9% raw,
+    95.8% in one style).
+  - **`transcript_bench.py`** tries another model on the recordings already held, against
+    the same Fiscal.ai transcripts (`run --engine whisper|parakeet --model <hf id>`), and
+    logs rows with note `bench`. Quarterly interactive job `transcription-model-review`
+    (root `scripts/interactive_jobs.json`) is the cadence.
+  - **A task JP typed by hand** ("HUM IR Day", no description) is an event only when listed
+    in `exports/event_materials/_hand_tasks.json` with its real ticker, type and date; the
+    16 from 2025 were registered 2026-12-09 on his yes. Three of his dates differed from the
+    day held (SOLV 2025-03-20, ESTA 2025-06-12, PODD 2025-11-20); the block uses the day
+    held and his due date is left alone.
+  - Fiscal.ai's file for an event can be the wrong year's: its "2025" IDEXX deck is dated
+    August 15, 2024. Check the deck's own date before filing.
 - **Stock reaction and storage folder in the block** (JP 2026-12-09: *"include the stock
   reaction to the event on that day. Also include where the materials are stored"*).
   `Stock reaction (close to close)`: prior close to the close of the event's last day,

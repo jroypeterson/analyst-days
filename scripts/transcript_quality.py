@@ -1,0 +1,302 @@
+"""Score our own transcript of an event against Fiscal.ai's, and keep the log.
+
+    python scripts/transcript_quality.py score OWN.txt FISCAL.txt --ticker T --date D [--note N] [--no-log]
+    python scripts/transcript_quality.py report
+
+JP 2026-12-09: "lets assume the fiscal.ai is the source of truth and keep a log of how
+well our model is doing on this task ... at some cadence it would be good to see if
+there is a newer model or better workflow we can try so we can improve our own
+transcription if the quality is not 100% vs fiscal.ai."
+
+Fiscal.ai's text is the reference BY ASSUMPTION: it is also a machine transcript
+(Quartr), so a disagreement is not always our error. Measures, all on words lowered,
+stripped of punctuation and put into one style (contractions written out, "you know"
+and other fillers removed, number words as digits; `raw_word_accuracy` skips that step):
+- word accuracy = 1 - (substituted + missed + extra words) / reference words. The usual
+  word error rate, subtracted from one. Extra words count against us, so it can be
+  below the share of reference words we got right (`words_found`).
+- numbers found = share of the reference's tokens that contain a digit and appear,
+  identical, at the aligned place in ours.
+- speaker accuracy = of the words both transcripts agree on, the share we put under the
+  same person as Fiscal.ai (a spelling variant of a full name counts as the same person). `speaker_ceiling` is the same share if every one of our
+  speaker groups were given its best possible name: the gap between the two is naming
+  error, the gap from the ceiling to 100% is voices merged or split.
+The log is `exports/transcription_quality.jsonl`, one line per (event, model, settings),
+appended, never rewritten.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from collections import Counter, defaultdict
+from datetime import date
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+LOG = ROOT / "exports" / "transcription_quality.jsonl"
+_STAMP = re.compile(r"^\[(\d\d):(\d\d):(\d\d)\]\s*(.*)$")
+_REPEAT_NOTE = re.compile(r"\s*\[same line repeated \d+ times to [\d:]+: [^\]]*\]\s*$")
+_WORD = re.compile(r"[a-z0-9]+(?:[.,'][a-z0-9]+)*")
+_HEAD_KEYS = ("Made by:", "Speakers:", "Corrections:")
+
+
+def parse(text: str) -> list[dict]:
+    """Both layouts -> [{"t": seconds, "speaker": name or "", "text": ...}].
+    Block layout (Fiscal.ai's, and ours once speakers are labelled):
+        [00:01:12] Peter Gassner
+        Thanks, Gunnar ...
+    Line layout (ours without speakers):  [00:01:12] Thanks, Gunnar ...
+    A stamped line is a block header only when the NEXT line is unstamped text."""
+    lines = text.splitlines()
+    out, i = [], 0
+    while i < len(lines):
+        m = _STAMP.match(lines[i])
+        if not m:
+            i += 1
+            continue
+        t = int(m.group(1)) * 3600 + int(m.group(2)) * 60 + int(m.group(3))
+        body, j = [], i + 1
+        while j < len(lines) and lines[j].strip() and not _STAMP.match(lines[j]):
+            body.append(lines[j].strip())
+            j += 1
+        if body and m.group(4).strip() == "(no speech)":
+            pass                                        # our note about a silence, not words
+        elif body:
+            out.append({"t": t, "speaker": m.group(4).strip(), "text": " ".join(body)})
+        else:
+            out.append({"t": t, "speaker": "", "text": _REPEAT_NOTE.sub("", m.group(4))})
+        i = j
+    return out
+
+
+def header(text: str) -> dict:
+    """`Made by:` and `Speakers:` lines from the top of one of our own transcripts."""
+    out = {}
+    for line in text.splitlines()[:12]:
+        for key in _HEAD_KEYS:
+            if line.startswith(key):
+                out[key.rstrip(":").lower().replace(" ", "_")] = line[len(key):].strip()
+    return out
+
+
+# Differences of STYLE, not of hearing, measured on Veeva's 2026 day (2026-12-09): Fiscal.ai
+# writes "it is" where the speaker said "it's" (about 200 words), drops "you know", "um" and
+# sentence-opening "and"/"so" (about 600), and prints "6" for "six". Left in, they cost four
+# points of "accuracy" that no better model could win back. So both sides are put into one
+# style first; `raw_word_accuracy` keeps the unadjusted figure.
+_CONTRACTIONS = {"its": "it is", "thats": "that is", "theres": "there is", "heres": "here is", "whats": "what is",
+                 "lets": "let us", "im": "i am", "ive": "i have", "ill": "i will", "id": "i would",
+                 "youre": "you are", "youve": "you have", "youll": "you will", "youd": "you would",
+                 "were": "we are", "weve": "we have", "well": "we will", "wed": "we would",
+                 "theyre": "they are", "theyve": "they have", "theyll": "they will", "theyd": "they would",
+                 "hes": "he is", "shes": "she is", "dont": "do not", "doesnt": "does not", "didnt": "did not",
+                 "cant": "can not", "cannot": "can not", "couldnt": "could not", "wouldnt": "would not",
+                 "shouldnt": "should not", "wont": "will not", "isnt": "is not", "arent": "are not",
+                 "wasnt": "was not", "werent": "were not", "havent": "have not", "hasnt": "has not",
+                 "hadnt": "had not", "gonna": "going to", "wanna": "want to", "gotta": "got to"}
+# "were" and "well" are also plain words; they are expanded only where an apostrophe was written.
+_ONLY_WITH_APOSTROPHE = {"were", "well", "id", "ill", "its", "wed", "hes", "shes", "lets"}
+_FILLERS = {"um", "uh", "uhm", "erm", "hmm", "mhm", "yeah", "okay", "ok", "and", "so", "like", "right"}
+_NUMBER_WORDS = {w: str(n) for n, w in enumerate(
+    "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen "
+    "sixteen seventeen eighteen nineteen twenty".split())}
+
+
+def _style(tokens: list[tuple[str, bool]]) -> list[str]:
+    """`(word, had_apostrophe)` -> one common style: contractions written out, number words
+    as digits, fillers and "you know" removed."""
+    out = []
+    for w, apostrophe in tokens:
+        if w in _CONTRACTIONS and (apostrophe or w not in _ONLY_WITH_APOSTROPHE):
+            out += _CONTRACTIONS[w].split()
+        else:
+            out.append(_NUMBER_WORDS.get(w, w))
+    kept, i = [], 0
+    while i < len(out):
+        if out[i] == "you" and i + 1 < len(out) and out[i + 1] == "know":
+            i += 2
+        elif out[i] in _FILLERS:
+            i += 1
+        else:
+            kept.append(out[i])
+            i += 1
+    return kept
+
+
+def words(blocks: list[dict], style: bool = True) -> tuple[list[str], list[str]]:
+    """Normalized words and, in step, the speaker each sits under."""
+    toks, who = [], []
+    for b in blocks:
+        text = b["text"].lower().replace("%", " percent ").replace("$", " ").replace("\u2019", "'")
+        raw = []
+        for w in _WORD.findall(text):
+            apostrophe = "'" in w
+            w = w.replace(",", "") if any(c.isdigit() for c in w) else w.replace("'", "").rstrip(".,")
+            if w:
+                raw.append((w, apostrophe))
+        mine = _style(raw) if style else [w for w, _ in raw]
+        toks += mine
+        who += [b["speaker"]] * len(mine)
+    return toks, who
+
+
+def _name(s: str) -> str:
+    """`Peter Gassner (CEO)` and `peter gassner` are one person."""
+    return re.sub(r"[^a-z ]", "", re.sub(r"\(.*?\)", "", s.lower())).strip()
+
+
+def same_person(a: str, b: str) -> bool:
+    """Equal names, or one spelling of the same name: Whisper hears "Van Wagner" where
+    Fiscal.ai prints "Van Wagener". A first name alone ("Nitsa") is not the person."""
+    a, b = _name(a), _name(b)
+    if not a or not b:
+        return False
+    if a == b:
+        return True
+    from rapidfuzz import fuzz
+    return len(a.split()) > 1 and len(b.split()) > 1 and fuzz.ratio(a, b) >= 88
+
+
+def score(own_blocks: list[dict], ref_blocks: list[dict]) -> dict:
+    from rapidfuzz.distance import Levenshtein
+    hyp, hyp_who = words(own_blocks)
+    ref, ref_who = words(ref_blocks)
+    if len(ref) < 200 or len(hyp) < 200:
+        raise SystemExit(f"too little text to score ({len(hyp)} own / {len(ref)} reference words)")
+    vocab = {w: n for n, w in enumerate(set(ref) | set(hyp))}
+    ops = Levenshtein.opcodes([vocab[w] for w in ref], [vocab[w] for w in hyp])
+    equal = sub = dele = ins = 0
+    numbers_found = same_speaker = spoken = 0
+    pair = defaultdict(Counter)                      # our label -> Fiscal's name -> agreed words
+    agree = {}
+    for op in ops:
+        n_ref, n_hyp = op.src_end - op.src_start, op.dest_end - op.dest_start
+        if op.tag == "equal":
+            equal += n_ref
+            for k in range(n_ref):
+                r, h = op.src_start + k, op.dest_start + k
+                if any(c.isdigit() for c in ref[r]):
+                    numbers_found += 1
+                if ref_who[r]:
+                    spoken += 1
+                    pair[hyp_who[h]][_name(ref_who[r])] += 1
+                    key = (hyp_who[h], ref_who[r])
+                    if key not in agree:
+                        agree[key] = same_person(*key)
+                    same_speaker += agree[key]
+        elif op.tag == "replace":
+            sub += min(n_ref, n_hyp); dele += max(0, n_ref - n_hyp); ins += max(0, n_hyp - n_ref)
+        elif op.tag == "delete":
+            dele += n_ref
+        else:
+            ins += n_hyp
+    numbers = sum(any(c.isdigit() for c in w) for w in ref)
+    labelled = any(b["speaker"] for b in own_blocks)
+    raw_hyp, raw_ref = words(own_blocks, style=False)[0], words(ref_blocks, style=False)[0]
+    raw_vocab = {w: n for n, w in enumerate(set(raw_ref) | set(raw_hyp))}
+    raw_distance = Levenshtein.distance([raw_vocab[w] for w in raw_ref], [raw_vocab[w] for w in raw_hyp])
+    out = {"ref_words": len(ref), "own_words": len(hyp),
+           "word_accuracy": round(1 - (sub + dele + ins) / len(ref), 4),
+           "raw_word_accuracy": round(1 - raw_distance / len(raw_ref), 4),
+           "words_found": round(equal / len(ref), 4),
+           "substituted": sub, "missed": dele, "extra": ins,
+           "ref_numbers": numbers, "numbers_found": round(numbers_found / numbers, 4) if numbers else None,
+           "ref_speakers": len({_name(b["speaker"]) for b in ref_blocks if b["speaker"]}),
+           "own_speakers": len({b["speaker"] for b in own_blocks if b["speaker"]}) if labelled else 0,
+           "speaker_accuracy": None, "speaker_ceiling": None}
+    if labelled and spoken:
+        out["speaker_accuracy"] = round(same_speaker / spoken, 4)
+        out["speaker_ceiling"] = round(sum(c.most_common(1)[0][1] for c in pair.values()) / spoken, 4)
+    return out
+
+
+def best_names(own_blocks: list[dict], ref_blocks: list[dict]) -> dict:
+    """Our speaker label -> the Fiscal.ai name it most often coincides with. For
+    MEASURING the ceiling and for tuning only: a transcript named this way has copied
+    its answer from the reference and must never be logged as our own naming."""
+    from rapidfuzz.distance import Levenshtein
+    hyp, hyp_who = words(own_blocks)
+    ref, ref_who = words(ref_blocks)
+    vocab = {w: n for n, w in enumerate(set(ref) | set(hyp))}
+    pair = defaultdict(Counter)
+    for op in Levenshtein.opcodes([vocab[w] for w in ref], [vocab[w] for w in hyp]):
+        if op.tag == "equal":
+            for k in range(op.src_end - op.src_start):
+                if ref_who[op.src_start + k]:
+                    pair[hyp_who[op.dest_start + k]][ref_who[op.src_start + k]] += 1
+    return {label: c.most_common(1)[0][0] for label, c in pair.items()}
+
+
+def append_log(row: dict, path: Path | None = None) -> None:
+    path = path or LOG
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("a", encoding="utf-8", newline="\n") as fh:
+        fh.write(json.dumps(row, ensure_ascii=False) + "\n")
+
+
+def read_log(path: Path | None = None) -> list[dict]:
+    path = path or LOG
+    if not path.exists():
+        return []
+    return [json.loads(ln) for ln in path.read_text(encoding="utf-8").splitlines() if ln.strip()]
+
+
+def score_files(own: Path, ref: Path, ticker: str, day: str, note: str = "", today: date | None = None) -> dict:
+    own_text = own.read_text(encoding="utf-8")
+    row = {"scored": (today or date.today()).isoformat(), "ticker": ticker, "event_date": day,
+           "reference": "Fiscal.ai (Quartr)", **header(own_text),
+           **score(parse(own_text), parse(ref.read_text(encoding="utf-8"))),
+           "own_file": own.name, "ref_file": ref.name, "note": note}
+    return row
+
+
+def summary(rows: list[dict]) -> list[str]:
+    """Per (model, speaker method): events, and the word-weighted mean of each measure."""
+    groups = defaultdict(list)
+    for r in rows:
+        groups[(r.get("made_by", "?"), r.get("speakers", "none"), r.get("note", ""))].append(r)
+    out = []
+    for (made, spk, note), rs in sorted(groups.items()):
+        latest = {}
+        for r in rs:                                    # one row per event: the newest scoring
+            latest[(r["ticker"], r["event_date"])] = r
+        rs = list(latest.values())
+        total = sum(r["ref_words"] for r in rs)
+        mean = lambda k: (sum(r[k] * r["ref_words"] for r in rs if r.get(k) is not None)
+                          / max(1, sum(r["ref_words"] for r in rs if r.get(k) is not None)))
+        has = lambda k: any(r.get(k) is not None for r in rs)
+        line = (f"{made} | speakers: {spk}{' | ' + note if note else ''}\n"
+                f"  {len(rs)} events, {total:,} reference words: word accuracy {mean('word_accuracy'):.1%}, "
+                f"numbers found {mean('numbers_found'):.1%}")
+        if has("speaker_accuracy"):
+            line += f", speaker accuracy {mean('speaker_accuracy'):.1%} (ceiling {mean('speaker_ceiling'):.1%})"
+        worst = min(rs, key=lambda r: r["word_accuracy"])
+        line += f"\n  lowest: {worst['ticker']} {worst['event_date']} at {worst['word_accuracy']:.1%}"
+        out.append(line)
+    return out
+
+
+def main(argv=None) -> int:
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    s = sub.add_parser("score")
+    s.add_argument("own"); s.add_argument("ref")
+    s.add_argument("--ticker", required=True); s.add_argument("--date", required=True)
+    s.add_argument("--note", default=""); s.add_argument("--no-log", action="store_true")
+    sub.add_parser("report")
+    args = ap.parse_args(argv)
+    if args.cmd == "report":
+        rows = read_log()
+        print("\n".join(summary(rows)) if rows else "no scored transcripts yet")
+        return 0
+    row = score_files(Path(args.own), Path(args.ref), args.ticker, args.date, args.note)
+    if not args.no_log:
+        append_log(row)
+    print(json.dumps(row, indent=1))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "ticker": "SOLV",
+  "company": "Solventum",
+  "event_type": "investor_day",
+  "start": "2025-03-20",
+  "end": "2025-03-20",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "SOLV 2025 Investor Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "SOLV 2025-03-20 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/7234f-2025-03-20-08-15-33.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "New three-year long-range plan (issued the morning of the event, 2025 as base year, assumes the Purification & Filtration (P&F) sale): organic sales growth of 4% to 5% by 2028, operating margin of 23% to 25% by 2028 (25% to 27% excluding a ~200bps 3M cost-of-goods increase), adjusted EPS growth of 10% CAGR over 2026-2028, and free cash flow conversion of 80%+ by 2028 (deck p.87-91; transcript 00:00:00, 02:16:22, 02:17:01).",
+    "Growth algorithm: organic growth climbs from 1.2% in 2024 and 1%-2% in 2025 to the 4%-5% market rate by 2028 on a more linear, purely organic path (M&A would be upside); operating margin rises from 20%-21% in 2025 via volume leverage, programmatic supply-chain savings and $120M of annual restructuring savings, net of a second ~1% 3M cost step-up in 2027 that puts more pressure on 2027 margins and EPS against the 10%-a-year goal (deck p.73, p.86, p.88; transcript 02:10:41, 02:25:56, 02:27:35, 02:37:41, 02:56:04).",
+    "2025 guidance, unchanged from the Q4 call and before the P&F divestiture: organic sales growth +1.0% to +2.0% (+1.5% to +2.5% excluding ~50bps of SKU exits), adjusted EPS $5.45 to $5.65, free cash flow $450M to $550M, operating margin 20% to 21%, tax rate 20% to 21%, net interest expense ~$450M, capex $350M to $450M; 2025 is the peak year for separation costs, which step down in 2026 and again in 2027 (deck p.86; transcript 02:10:41, 02:11:31).",
+    "Portfolio and capital allocation: the P&F sale for $4.1B (signed February 25, 2025, close expected by end of 2025) yields ~$3.4B of net proceeds, used primarily to pay down debt (~50% of original debt), and adds ~200bps to gross margin, ~100bps to operating margin and $0.15-$0.20 of annualized EPS (neutral to 2025); priorities are unchanged from last year: debt paydown, then tuck-in M&A, with buybacks and dividends considered over time (deck p.21, p.93-95; transcript 02:17:51, 02:18:46, 02:20:20).",
+    "Five growth drivers are to supply 80% of revenue growth: negative pressure wound therapy (~$2B category growing 3-4%), IV site management (~$2B, 5-6%) and sterilization assurance (~$4B, 4-5%) in Medical Surgical ($4.6B of 2024 revenue, 64% of sales), core restoratives in Dental ($1.3B) and revenue cycle management in Health Information Systems ($1.3B); the new-product vitality index rises from 2% to 10% in the plan (deck p.20, p.25, p.31, p.38, p.43, p.45, p.49, p.60; transcript 00:25:13)."
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "SOLV",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2025-03-19",
+      "prev_close": 76.31,
+      "day": "2025-03-20",
+      "close": 74.99,
+      "pct": -1.73,
+      "next_day": "2025-03-21",
+      "next_pct": -1.36
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2025-03-19",
+          "prev_close": 5675.29,
+          "day": "2025-03-20",
+          "close": 5662.8901,
+          "pct": -0.22,
+          "next_day": "2025-03-21",
+          "next_pct": 0.08
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2025-03-19",
+          "prev_close": 146.92,
+          "day": "2025-03-20",
+          "close": 147.01,
+          "pct": 0.06,
+          "next_day": "2025-03-21",
+          "next_pct": -0.28
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\SOLV_Solventum\\Company Docs"
+}

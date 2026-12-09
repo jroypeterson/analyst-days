@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "ticker": "ATR",
+  "company": "AptarGroup",
+  "event_type": "investor_day",
+  "start": "2025-09-09",
+  "end": "2025-09-09",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "ATR 2025 Investor Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "ATR 2025-09-09 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/140b9-2025-09-09-04-08-08.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "Long-term targets (no end year given) were kept except one: return on invested capital (ROIC) raised by 100 basis points to 12-14% from the 11-13% set at the 2023 investor day, while core sales growth 4-7%, adjusted EBITDA margin 21-23%, dividend payout 30-40% of adjusted EPS and leverage of 1-3x were maintained; the CFO said they chose not to lift the margin range yet (deck p.14, p.18, p.111; transcript 00:14:36, 02:38:23).",
+    "Growth algorithm is EPS growing faster than revenue: 4-7% core sales growth plus mix and cost cuts lift adjusted EBITDA margin from 21.7% in 1H 2025 to about 23% long term, after sales +8% versus adjusted EPS +49% in 2022-2024 and about $110M of structural savings from 2022 to 1H 2025; FCF is to rise from about 40% toward 50% of adjusted EBITDA with capex at 7-9% of revenue (deck p.100, p.101, p.104, p.106, p.107; transcript 02:20:31).",
+    "No 2026 guidance was given; 1H 2025 ran below the long-term range with core sales +2% (Pharma +3% versus its 7-11% target), adjusted EBITDA margin 21.7% and adjusted EPS $2.86, as Narcan/naloxone destocks (emergency medicine was 5% of 2024 sales), cough and cold normalizes by Q4 2025, fragrance destocking ends by year-end 2025, and doubling injectables revenue by 2027 slips \"a couple of years\" (deck p.16, p.35, p.51; transcript 00:08:59, 01:30:09, 02:34:23, 02:35:31).",
+    "Strategy restates the existing framework: about 70% of capital reinvested and 30% returned (2017-2024: capex $2.1B, acquisitions $1.1B, dividends $0.8B, repurchases $0.6B), bolt-on M&A that must add to EPS in year 1 and earn ROIC above cost of capital within 3 years, dividend raised nearly 7% to $1.92 per share annually, $313M left of the $500M buyback at June 30, 2025, and leverage of 1.2x (deck p.29, p.31, p.109, p.110, p.111; transcript 02:23:47).",
+    "Pharma (46% of 2024 sales, 67% of adjusted EBITDA) carries the targets at 7-11% core growth and 32-36% margin (35.1% in 1H 2025), with launches adding 7-10% of revenue a year on about 90% repeat business and biologics/GLP-1 injectables revenue up over 50% in 2022-2024; Beauty targets 3-6% and 15-17% versus -1% and 13.1% in 1H 2025, Closures 4-7% and 16-18% versus 3% and 16.4% (deck p.18, p.35, p.40, p.65, p.71, p.83; transcript 01:11:39)."
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "ATR",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2025-09-08",
+      "prev_close": 138.3,
+      "day": "2025-09-09",
+      "close": 137.05,
+      "pct": -0.9,
+      "next_day": "2025-09-10",
+      "next_pct": -0.58
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2025-09-08",
+          "prev_close": 6495.1499,
+          "day": "2025-09-09",
+          "close": 6512.6099,
+          "pct": 0.27,
+          "next_day": "2025-09-10",
+          "next_pct": 0.3
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2025-09-08",
+          "prev_close": 137.85,
+          "day": "2025-09-09",
+          "close": 138.59,
+          "pct": 0.54,
+          "next_day": "2025-09-10",
+          "next_pct": -0.91
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\ATR_Aptargroup\\Company Docs"
+}

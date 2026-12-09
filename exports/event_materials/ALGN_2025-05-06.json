@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "ticker": "ALGN",
+  "company": "Align Technology",
+  "event_type": "investor_day",
+  "start": "2025-05-06",
+  "end": "2025-05-06",
+  "materials": [
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "ALGN 2025-05-06 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/0bb8b-2025-11-22-01-01-03.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "Align's 2026-2028 framework is 5%-15% growth in both revenue and clear aligner volume, assuming the macro environment does not improve, with gross margin \"in the future\" above 73% and operating margin of about 25% as the long-term aim; the speakers do not call these new, raised or lowered, and no number was spoken for the 2029 column of the outlook slide (transcript 03:15:42, 03:21:25, 03:22:51, 03:34:04, 03:34:19).",
+    "Growth algorithm: more submitting doctors times higher utilization drives volume, then revenue, profit and free cash flow; average selling price (ASP) is expected down \"a couple of points\" over 2026-2028 on mix, offset by productivity on a roughly $1 billion manufacturing cost base and operating expense leverage, lifting revenue growth plus operating margin (Rule of 40) from 26%-28% in 2025 to 28%-40% in 2026-2028 (transcript 03:17:00, 03:22:08, 03:24:17, 03:25:52, 03:34:19).",
+    "2025 guidance was \"officially\" reiterated: revenue growth 3.5%-5.5%, clear aligner volume up about 5%, operating margin 22.5% (70 basis points above 2024), capital expenditure $100-$150 million and tariffs of about $1 million a month; growth should exit 2025 a little above mid-single digits year over year, and direct 3D-printed products dilute margin in 2025 and 2026 before scaling in 2027 (transcript 03:14:57, 03:20:05, 03:21:25, 03:32:49, 03:35:49, 03:36:50).",
+    "Strategy is a restatement: make tooth movement the standard of care by converting wires and brackets (22 million orthodontic case starts a year, about 10% share) through scanners, software and direct 3D printing; cash funds the business, level capital expenditure and occasional cash acquisitions (exocad, Cubicure), the rest is returned through buybacks, with a $1 billion repurchase announced that day and shares down from about 82-83 million to 73-74 million (transcript 00:35:39, 03:26:38, 03:27:20, 03:57:21, 03:58:06).",
+    "Segment drivers: Asia-Pacific and Europe/Middle East/Africa (EMEA) were each called double-digit growth regions; teens grew 13.3% in Q1 2025 versus Q1 2024 and teens were 35% of aligner volume in 2024 versus 27% in 2018; scanner revenue should stay 15%-20% of the total; orthodontic-plus-restorative work through exocad labs was sized at $10 billion of incremental revenue ($4 billion US, $6 billion EMEA); direct printing may cut material cost by a high-single to low-double-digit percent (transcript 00:30:55, 00:32:30, 00:38:04, 02:27:35, 02:53:39, 03:03:31, 03:45:08)."
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "ALGN",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2025-05-05",
+      "prev_close": 177.61,
+      "day": "2025-05-06",
+      "close": 173.07,
+      "pct": -2.56,
+      "next_day": "2025-05-07",
+      "next_pct": -0.49
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2025-05-05",
+          "prev_close": 5650.3799,
+          "day": "2025-05-06",
+          "close": 5606.9102,
+          "pct": -0.77,
+          "next_day": "2025-05-07",
+          "next_pct": 0.43
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2025-05-05",
+          "prev_close": 138.14,
+          "day": "2025-05-06",
+          "close": 134.33,
+          "pct": -2.76,
+          "next_day": "2025-05-07",
+          "next_pct": 0.77
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\ALGN_Align Technology\\Company Docs"
+}

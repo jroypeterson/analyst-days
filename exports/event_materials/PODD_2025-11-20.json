@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "ticker": "PODD",
+  "company": "Insulet",
+  "event_type": "investor_day",
+  "start": "2025-11-20",
+  "end": "2025-11-20",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "PODD 2025 Investor Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "PODD 2025-11-20 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/fbbb7-2025-11-20-06-00-46.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "Insulet set 2025-2028 targets of ~20% constant-currency revenue CAGR, ~100 basis points a year of adjusted operating margin expansion (from 17.4% in 2025E to above 20% by the end of the plan), adjusted EPS CAGR of 25%+ (from $4.88 in 2025E) and \"strong\" free cash flow with no dollar figure; the materials do not label any target as new, raised or reiterated, saying only that this is the first investor day in nearly a decade (deck p.92, p.96; transcript 02:37:02, 03:34:52, 03:38:57).",
+    "Growth algorithm: the ~20% revenue CAGR is mostly volume as users rise from ~600K in 2025E to more than 1 million by 2028E, plus a price/mix tailwind (larger internationally, small in the U.S.); ~100 basis points a year of margin comes from modest gross margin improvement and SG&A leverage while R&D exceeds $1B over three years, so adjusted EPS compounds 25%+, faster than revenue; pipeline launches are inside the 20%, not upside (deck p.92, p.93, p.96; transcript 02:39:31, 02:43:05, 03:02:29).",
+    "Near-term: no 2026 guidance until the fourth-quarter call in February, but the CFO said to assume 2026 will be \"at or better than\" the multi-year targets; the 2025E base is revenue of ~$2.7B (up 28-29% in constant currency, 29-30% reported), adjusted operating margin 17.4% and adjusted EPS $4.88, based on the midpoint of guidance given 6 November 2025, with free cash flow of $330M for the first nine months of 2025 (deck p.90, p.101, p.102, p.108; transcript 02:53:10).",
+    "Strategy is to deepen automated insulin delivery (AID) penetration in existing markets with a dated pipeline: Omnipod 5 upgrades in 2026 (100 mg/dL glucose target, FreeStyle Libre 3+ in the first half), Omnipod 6 in 2027 and a fully closed-loop type 2 system in 2028; capital goes to R&D (over $1B in three years), substantially higher capex (new Costa Rica plant online in 2029) and selective inorganic deals; no buyback, dividend or leverage target was given (deck p.34, p.97, p.98; transcript 02:39:31, 02:44:21, 02:46:31).",
+    "The targets rest on AID penetration rising from 2025E to 2028E in three segments: U.S. type 1 from ~40% to 50-55%, U.S. type 2 basal-bolus from ~5% to 10-15% and international type 1 from ~25% to 30-35% (total 20-25% to 30-35%), taking the AID market from ~$6B to ~$9B by 2028 within a $30B+ addressable market; 2025E revenue is $1.9B U.S. and $751M international (~30%), and international type 2 and Asia (Japan first) contribute only beyond 2028 (deck p.20, p.68, p.81, p.93; transcript 02:29:53, 02:30:53, 02:38:19)."
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "PODD",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2025-11-19",
+      "prev_close": 346.36,
+      "day": "2025-11-20",
+      "close": 312.89,
+      "pct": -9.66,
+      "next_day": "2025-11-21",
+      "next_pct": 5.84
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2025-11-19",
+          "prev_close": 6642.1602,
+          "day": "2025-11-20",
+          "close": 6538.7598,
+          "pct": -1.56,
+          "next_day": "2025-11-21",
+          "next_pct": 0.98
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2025-11-19",
+          "prev_close": 152.33,
+          "day": "2025-11-20",
+          "close": 151.42,
+          "pct": -0.6,
+          "next_day": "2025-11-21",
+          "next_pct": 2.11
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\PODD_Insulet\\Company Docs"
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "ticker": "YPSN",
+  "company": "Ypsomed",
+  "event_type": "capital_markets_day",
+  "start": "2025-09-29",
+  "end": "2025-09-29",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "YPSN 2025 Capital Markets Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "none",
+      "title": "",
+      "url": "",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "Fiscal.ai lists slides only",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "none",
+      "title": "",
+      "url": "",
+      "file": "",
+      "source": "",
+      "detail": "no recording on Fiscal.ai",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "Mid-term ambition for fiscal year 2029/30: Delivery Systems sales of CHF 0.9-1.1 billion (versus CHF 501 million in FY 2024/25), EBIT of CHF 280-340 million and stable return on capital employed (ROCE) of about 20% in all years; the deck does not say whether these are new or changed versus earlier targets (deck p.73, p.83).",
+    "Nearer term: FY 2025/26 guidance is 20% top-line growth in Delivery Systems and an EBIT ambition of CHF 190-210 million; Delivery Systems net sales rose from CHF 211 million in 2020/21 to CHF 501 million in 2024/25 (slide shows +24%), with 2024/25 split CHF 399 million commercial sales and CHF 102 million project revenue (deck p.73, p.74, p.78).",
+    "Growth algorithm is capacity-led: a growth capex program of CHF 1.5 billion over 2024/25-2029/30, about CHF 1.5 of capex per CHF 1 of additional annual revenue, IRR above 20% and up to two years of production ramp-up; capex is front-loaded and starts to normalize after FY 2027/28, positive free cash flow is expected in 3 years, and net debt/EBITDA is 1.4x (deck p.80, p.81, p.82).",
+    "Strategy is a pure-play injection specialist after divesting the diabetes care business (2025) and ending contract manufacturing (2026), with capacity of 1 billion devices by the beginning of the next decade (Schwerin II opens 2026, North Carolina site opens Q4 2027 and ships commercially H1 2028); capital allocation ambitions are R&D about 5% of sales, dividend about 35% of net profit, M&A only with high strategic fit and excess cash returned (deck p.13, p.20, p.21, p.63, p.79).",
+    "Demand drivers: the autoinjector and pen market shows CAGRs of 27% and 4% for its two segments over 2022-2024, with non-captive (where Ypsomed competes) titled the faster-growing one, and incretins are expected to be the strongest growth driver with 47 clinical projects at 34 clients; the base is diversified, with more than 230 programs at 130 clients, no customer above 15% of commercial revenue, and only 5-6% of products shipped directly to the US (deck p.25, p.28, p.29, p.37, p.62, p.77)."
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "YPSN.SW",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2025-09-26",
+      "prev_close": 333.5,
+      "day": "2025-09-29",
+      "close": 306.0,
+      "pct": -8.25,
+      "next_day": "2025-09-30",
+      "next_pct": 2.12
+    },
+    "benchmarks": [
+      {
+        "symbol": "^SSMI",
+        "label": "SMI",
+        "move": {
+          "prev_day": "2025-09-26",
+          "prev_close": 11929.7998,
+          "day": "2025-09-29",
+          "close": 12006.71,
+          "pct": 0.64,
+          "next_day": "2025-09-30",
+          "next_pct": 0.86
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\YPSN_Ypsomed Holding\\Company Docs"
+}

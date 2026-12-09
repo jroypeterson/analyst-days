@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "ticker": "VEEV",
+  "company": "Veeva Systems",
+  "event_type": "investor_day",
+  "start": "2025-10-16",
+  "end": "2025-10-16",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "VEEV 2025 Investor Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "VEEV 2025-10-16 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/ac9d3-2025-10-16-10-53-21.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "The goal of a $6 billion revenue run rate in calendar 2030, set in 2024, is reiterated as \"on track\" (from a $3.2 billion run rate, the annualized Q2 fiscal 2026 result), implying about 13% annual growth; the 2030 non-GAAP operating margin of 35%+ is \"a floor and not a target\" versus 45% in Q2 fiscal 2026, and Veeva gives no long-range margin goal, only annual margin targets (deck p.10, p.37; transcript 00:04:41, 00:18:40, 00:19:28).",
+    "Growth algorithm to 2030: mostly organic, mainly life sciences and existing products, led by subscription revenue (mix from 84% to about 87%), with R&D run-rate revenue rising from $1.7 billion to about $4 billion and Commercial from $1.4 billion to about $2 billion; Veeva AI, new markets, the Open Evidence partnership and major acquisitions are excluded and would be incremental; margin puts and takes include Salesforce royalties winding down and new AWS and data network costs (deck p.37; transcript 00:18:40, 01:01:42, 01:15:51).",
+    "Nearer term: Q3 fiscal 2026 guidance from 27 August 2025 (total revenue $790-793 million, subscription revenue about $671 million, non-GAAP operating income $348-350 million, non-GAAP EPS $1.94-1.95, normalized billings about $527 million) is expected to be met or exceeded on all metrics; fiscal 2026 is guided to $3.14 billion revenue and $1.39 billion non-GAAP operating income, with an update due 20 November (deck p.35, p.41; transcript 00:17:57).",
+    "Strategy and capital: priorities are the 2030 goal, Veeva AI and new markets; M&A stays disciplined and capital return is \"always an option\" but not planned in the coming year; Veeva AI ships first in December 2025 and reaches all applications by December 2026 with usage-based pricing, charging to start next year; Vault CRM has 100+ customers live and 9 of the top 20 biopharmas committed (deck p.15, p.25, p.31; transcript 00:07:19, 00:13:50, 00:16:24, 00:17:14, 00:19:28).",
+    "Product mix behind the target, share of subscription revenue today versus 2030: Commercial about 45% to about 35%, Clinical about 21% to about 30% (implying roughly 21% annual Clinical growth), Quality about 18% to about 19%, Regulatory & Safety about 11% and MedTech about 5% both flat; Veeva is about 16% penetrated in a $20 billion+ life sciences market, Crossix is growing more than 30% and Business Consulting is at $90 million annualized, growing about 25% (deck p.8, p.17, p.39; transcript 00:20:13, 00:20:55, 01:32:35)."
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "VEEV",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2025-10-15",
+      "prev_close": 287.38,
+      "day": "2025-10-16",
+      "close": 292.73,
+      "pct": 1.86,
+      "next_day": "2025-10-17",
+      "next_pct": -3.07
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2025-10-15",
+          "prev_close": 6671.0601,
+          "day": "2025-10-16",
+          "close": 6629.0698,
+          "pct": -0.63,
+          "next_day": "2025-10-17",
+          "next_pct": 0.53
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2025-10-15",
+          "prev_close": 142.56,
+          "day": "2025-10-16",
+          "close": 142.32,
+          "pct": -0.17,
+          "next_day": "2025-10-17",
+          "next_pct": 0.67
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\VEEV_Veeva Systems\\Company Docs"
+}

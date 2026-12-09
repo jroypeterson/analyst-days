@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "ticker": "DGX",
+  "company": "Quest Diagnostics",
+  "event_type": "investor_day",
+  "start": "2025-03-19",
+  "end": "2025-03-19",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "DGX 2025 Investor Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "DGX 2025-03-19 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/6720b-2025-03-19-04-30-42.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "Long-term outlook for the years beyond 2025: revenue CAGR of 4% to 5% (about 3% organic plus 1% to 2% from acquisitions), adjusted EPS CAGR of 7% to 9%, 75 to 150bps of adjusted operating margin expansion by the end of 2027, and free cash flow growing in line with earnings; the materials do not label these as raised or reiterated, but the CFO called the ~3% growth excluding acquisitions a step up from pre-2019 levels (deck p.4, p.16; transcript 02:24:20, 02:36:00, 02:36:39, 02:56:09).",
+    "Growth algorithm: ~3% organic growth plus 1%-2% from M&A drops through at a 40%+ contribution margin because the Invigorate program targets 3% annual productivity savings to offset inflation, with pricing assumed flat (plus or minus 30bps); a flat ~114 million share count and ~25% tax rate give 7%-9% EPS growth, or high single-digit to low double-digit shareholder return with the dividend; a ~$100M Medicare (PAMA) cut in 2026 would mean the low end (deck p.28; transcript 02:36:39, 02:37:06, 02:37:51, 02:42:24, 02:42:49, 02:43:38).",
+    "2025 guidance reaffirmed from the Q4 call: revenue of $10.70B to $10.85B (midpoint $10.78B, 9.1% growth), adjusted EPS of $9.55 to $9.80 (midpoint $9.68), ~3% organic revenue growth, operating margin expansion versus 2024, interest expense of ~$275M (up almost $75M), tax rate of ~25%, ~114 million shares, and a $30M cost placeholder ($20M for the Project Nova systems overhaul, ~$10M for FDA laboratory-developed-test rules) (transcript 02:27:16, 02:27:41, 02:28:24, 02:28:49).",
+    "Capital deployment for 2025-2027: operating cash flow of $4.5B-$5.0B, capital expenditures of $1.5B-$1.7B and free cash flow of $3.0B-$3.3B, deployed as $1.5B of M&A (EPS accretive in year one, 10% return on invested capital by year three), $1.0B of dividends and ~$700M of buybacks to hold the share count flat, at 2.5x-3x leverage; Project Nova costs $250M-$310M (about 60% capital, 40% expense), with benefits from 2027 and completion around 2032 (transcript 02:30:43, 02:31:11, 02:31:33, 02:32:04, 02:33:45, 02:34:58, 02:35:39, 02:37:51).",
+    "Channel targets versus market: physicians 4%-5% CAGR (market 2%-4%), hospitals 5%-6% (market 1%-2%) led by Collaborative Lab Solutions growing from $800M in 2024 to over $1B, and consumer (~$100M), life sciences (~$90M) and analytics (~$40M) at over 20% combined; advanced diagnostics in five clinical areas grows double digits from ~$900M in 2024 to $1.2B or more by 2027, and the Haystack cancer-monitoring test turns accretive during 2026 (deck p.7, p.16, p.22, p.23, p.24; transcript 00:26:04, 00:39:20, 01:04:15, 02:50:42)."
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "DGX",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2025-03-18",
+      "prev_close": 172.45,
+      "day": "2025-03-19",
+      "close": 168.01,
+      "pct": -2.57,
+      "next_day": "2025-03-20",
+      "next_pct": -0.92
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2025-03-18",
+          "prev_close": 5614.6602,
+          "day": "2025-03-19",
+          "close": 5675.29,
+          "pct": 1.08,
+          "next_day": "2025-03-20",
+          "next_pct": -0.22
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2025-03-18",
+          "prev_close": 146.84,
+          "day": "2025-03-19",
+          "close": 146.92,
+          "pct": 0.05,
+          "next_day": "2025-03-20",
+          "next_pct": 0.06
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\DGX_Quest Diagnostics\\Company Docs"
+}

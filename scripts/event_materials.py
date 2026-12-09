@@ -41,6 +41,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "scripts"))      # transcript_quality, also when imported as scripts.event_materials
 
 from src.discovery import company_sources  # noqa: E402
 from src.outputs import ticktick as tt  # noqa: E402
@@ -52,11 +53,16 @@ N_TAKEAWAYS = 5
 # One JSON record per processed event: what the company provided, what was filed,
 # the takeaways. Committed, so it is also the history of days already processed.
 MANIFEST_DIR = ROOT / "exports" / "event_materials"
-TRANSCRIPT_OVERDUE_DAYS = 7     # JP 2026-12-08: none a week after the event -> make our own from the audio
+# JP 2026-12-09: "why don't you just do a local processing on mac studio for all of them as
+# soon as the recording is out? ... no reason to wait on it since its free to produce our own."
+# So an event owes an OWN transcript from day 0 and Fiscal.ai's whenever it appears; the two
+# are scored against each other the moment both are filed (scripts/transcript_quality.py).
+TRANSCRIPT_OVERDUE_DAYS = 7     # no transcript of EITHER kind a week on: due every day until there is one
 TRANSCRIPT_WINDOW_DAYS = 60     # stop asking about a transcript after this
 KIND_LABELS = {"deck": "Deck", "press_release": "Press release", "transcript": "Transcript",
-               "webcast": "Webcast / replay", "other": "Other"}
-EXPECTED = ("deck", "press_release", "transcript", "webcast")   # every event gets a line for each
+               "own_transcript": "Own transcript", "webcast": "Webcast / replay", "other": "Other"}
+EXPECTED = ("deck", "press_release", "transcript", "own_transcript", "webcast")   # every event gets a line for each
+REFERENCE_SOURCE = "fiscal.ai"      # the transcript our own is scored against
 STATUSES = ("filed", "link", "not_posted", "none")
 WORK_WAITING = 10         # exit code scripts/check_interactive_jobs.py reads as "due"
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -101,10 +107,31 @@ def _parse_legacy(task: dict) -> dict | None:
     body = _LEGACY_BODY.search(content)
     day = (task.get("dueDate") or "")[:10]
     if not title or not body or not re.fullmatch(r"\d{4}-\d\d-\d\d", day):
-        return None
+        return _parse_hand(task)
     return {"ticker": title.group(2).strip(), "event_type": _LEGACY_TYPES[title.group(1)],
             "start": day, "end": day, "company": content[body.start():].split("\n", 1)[0].strip(),
             "has_takeaways": content.lstrip().startswith(tt.TAKEAWAYS_HEADER), "task": task}
+
+
+HAND_TASKS = MANIFEST_DIR / "_hand_tasks.json"
+
+
+def _parse_hand(task: dict, registry: Path | None = None) -> dict | None:
+    """A task JP typed himself ("HUM IR Day", no description) is an event only when it is
+    listed in `_hand_tasks.json` by its exact title and due day, with the event's real
+    ticker, type and date (JP 2026-12-09 said yes to processing the 16 from 2025).
+    Any other hand-made task stays untouched."""
+    path = registry or HAND_TASKS
+    if not path.exists():
+        return None
+    title, day = (task.get("title") or "").strip(), (task.get("dueDate") or "")[:10]
+    for row in json.loads(path.read_text(encoding="utf-8"))["tasks"]:
+        if row["title"] == title and row["due"] == day:
+            content = task.get("content") or ""
+            return {"ticker": row["ticker"], "event_type": row["event_type"], "start": row["start"],
+                    "end": row.get("end") or row["start"], "company": row["company"], "hand": True,
+                    "has_takeaways": content.lstrip().startswith(tt.TAKEAWAYS_HEADER), "task": task}
+    return None
 
 
 def manifest_path(ticker: str, start: str, root: Path | None = None) -> Path:
@@ -163,6 +190,12 @@ def transcript_closed(m: dict) -> bool:
     return any(o["kind"] == "transcript" and o["status"] in ("filed", "none") for o in m["materials"])
 
 
+def own_closed(m: dict) -> bool:
+    """Our own transcript is filed, or ruled out (`mark --kind own_transcript --status none`:
+    no recording exists)."""
+    return any(o["kind"] == "own_transcript" and o["status"] in ("filed", "none") for o in m["materials"])
+
+
 def days_since(m_or_ev: dict, today: date) -> int:
     return (today - date.fromisoformat(m_or_ev["end"])).days
 
@@ -187,23 +220,27 @@ def pending(tasks: list[dict], today: date, root: Path | None = None) -> list[di
             # Anything recorded "not posted yet" keeps the event open (J&J's slides),
             # and so does a transcript nobody has recorded at all.
             waiting = [o for o in m["materials"] if o["status"] == "not_posted"]
-            no_transcript = not transcript_closed(m)
-            if not waiting and not no_transcript:
+            no_transcript, no_own = not transcript_closed(m), not own_closed(m)
+            if not waiting and not no_transcript and not no_own:
                 continue
             checks = [o["checked"] for o in waiting]
-            if no_transcript and not any(o["kind"] == "transcript" for o in waiting):
-                checks.append("")                       # never looked for
-            overdue = no_transcript and age >= TRANSCRIPT_OVERDUE_DAYS
-            owed = sorted({KIND_LABELS[o["kind"]].lower() for o in waiting} | ({"transcript"} if no_transcript else set()))
+            for kind, missing in (("transcript", no_transcript), ("own_transcript", no_own)):
+                if missing and not any(o["kind"] == kind for o in waiting):
+                    checks.append("")                   # never looked for
+            overdue = no_transcript and no_own and age >= TRANSCRIPT_OVERDUE_DAYS
+            owed = sorted({KIND_LABELS[o["kind"]].lower() for o in waiting if o["kind"] != "own_transcript"}
+                          | ({"transcript"} if no_transcript else set()))
+            parts = (["own transcript not made yet"] if no_own else []) + (
+                [f"{' and '.join(owed)} not posted yet"] if owed else [])
             out.append(dict(ev, overdue=overdue, checked_today=min(checks) == today.isoformat(), reason=(
-                f"no transcript {age} days after the event - make our own from the audio" if overdue
-                else f"{' and '.join(owed)} not posted yet ({age} days after the event)")))
+                f"no transcript of any kind {age} days after the event - make our own from the audio" if overdue
+                else f"{'; '.join(parts)} ({age} days after the event)")))
     return sorted(out, key=lambda e: (e["start"], e["ticker"]))
 
 
 def work_waiting(rows: list[dict]) -> bool:
-    """Something to do TODAY: takeaways owed, a transcript not yet looked for today,
-    or a transcript overdue (stays due until one is filed or ruled out)."""
+    """Something to do TODAY: takeaways owed, an own transcript not made or a posted one
+    not yet looked for today, or no transcript of either kind after a week."""
     return any(not r["checked_today"] or r["overdue"] for r in rows)
 
 
@@ -355,12 +392,45 @@ def cmd_fetch(args) -> int:
     return 0
 
 
-def file_into(docs: Path, got: Path) -> str:
-    """Copy into Company Docs; never overwrite a different file of the same name."""
+def quality_line(row: dict) -> str:
+    pct = lambda v: f"{v * 100:.1f}%"
+    out = f"word accuracy {pct(row['word_accuracy'])}, numbers found {pct(row['numbers_found'])}"
+    if row.get("speaker_accuracy") is not None:
+        out += f", speakers right {pct(row['speaker_accuracy'])}"
+    return out
+
+
+def score_transcripts(m: dict, docs: Path, today: date, log: Path | None = None) -> dict | None:
+    """Once our own transcript and Fiscal.ai's are both filed, score ours against it,
+    append the row to the quality log and show the result on the task. Scored again
+    only when either file or how ours was made has changed."""
+    import transcript_quality as tq
+    filed = lambda kind: [o for o in m["materials"] if o["kind"] == kind and o["status"] == "filed"]
+    own = filed("own_transcript")
+    ref = [o for o in filed("transcript") if REFERENCE_SOURCE in o["source"].lower()]
+    if not own or not ref:
+        return None
+    own_path, ref_path = docs / own[-1]["file"], docs / ref[-1]["file"]
+    if not own_path.is_file() or not ref_path.is_file() or ref_path.suffix.lower() != ".txt":
+        return None
+    row = tq.score_files(own_path, ref_path, m["ticker"], m["start"], today=today)
+    same = lambda r: {k: r.get(k) for k in row if k != "scored"}
+    if same(m.get("transcript_quality") or {}) == same(row):
+        own[-1]["detail"] = f"against Fiscal.ai's: {quality_line(m['transcript_quality'])}"
+        return None
+    tq.append_log(row, log)
+    m["transcript_quality"] = row
+    own[-1]["detail"] = f"against Fiscal.ai's: {quality_line(row)}"
+    return row
+
+
+def file_into(docs: Path, got: Path, replace: bool = False) -> str:
+    """Copy into Company Docs; never overwrite a different file of the same name
+    (`replace` is for a file we made ourselves)."""
     dest = docs / got.name
-    if dest.exists() and dest.stat().st_size == got.stat().st_size:
+    if dest.exists() and dest.stat().st_size == got.stat().st_size and not replace:
         return f"already filed: {dest}"
-    if dest.exists():
+    if dest.exists() and not replace:
         raise SystemExit(f"a different file is already at {dest}; not overwritten")
     shutil.copy2(got, dest)
     return f"filed: {dest}  ({got.stat().st_size / 1e6:.1f} MB)"
@@ -375,10 +445,16 @@ def cmd_add(args) -> int:
     work = Path(tempfile.mkdtemp(prefix=f"materials_{ev['ticker']}_"))
     got = work / _BAD_CHARS.sub("_", args.name or src.name)
     shutil.copy2(src, got)
-    print(file_into(company_docs_folder(ev["ticker"], ev["company"]), got))
+    docs = company_docs_folder(ev["ticker"], ev["company"])
+    # Our own transcript is rewritten when its speakers are named or a better model is run;
+    # nothing a company or vendor provided is ever overwritten.
+    print(file_into(docs, got, replace=args.kind == "own_transcript"))
     manifest = load_manifest(ev)
     record(manifest, args.kind, "filed", date.today(), title=args.title, url=args.url,
            file=got.name, source=args.source)
+    row = score_transcripts(manifest, docs, date.today())
+    if row:
+        print(f"scored against Fiscal.ai: {quality_line(row)}")
     save_manifest(manifest)
     refresh(ev, manifest)
     return 0
@@ -412,7 +488,7 @@ def material_lines(m: dict, today: date) -> list[str]:
         if not items and kind == "other":
             continue
         if not items:
-            items = [{"status": "not_posted" if kind == "transcript" else "none", "checked": "",
+            items = [{"status": "not_posted" if kind in ("transcript", "own_transcript") else "none", "checked": "",
                       "title": "", "url": "", "file": "", "source": "", "detail": ""}]
         for o in items:
             via = f" ({o['source']})" if o["source"] and o["source"] != "company" else ""
@@ -425,7 +501,9 @@ def material_lines(m: dict, today: date) -> list[str]:
                 out.append(f"- {label}: [{name}]({o['url']}){extra}")
             elif o["status"] == "none":
                 out.append(f"- {label}: none provided ({when}){extra}")
-            elif kind == "transcript" and age >= TRANSCRIPT_OVERDUE_DAYS:
+            elif kind == "own_transcript":
+                out.append(f"- {label}: not made yet ({when}){extra}")
+            elif kind == "transcript" and age >= TRANSCRIPT_OVERDUE_DAYS and not own_closed(m):
                 out.append(f"- {label}: NONE posted {age} days after the event ({when}) - "
                            f"to be made from the webcast audio{extra}")
             else:
@@ -501,17 +579,34 @@ def stock_reaction(ticker: str, start: str, end: str, healthcare: bool, today: d
     return out
 
 
-def _is_healthcare(ticker: str) -> bool:
+# Coverage Manager lists Ypsomed as plain `YPSN` on exchange code EBS; the price source
+# wants `YPSN.SW`. Without this the 2025 Capital Markets Day had "no closing price".
+_EXCHANGE_SUFFIX = {"EBS": ".SW", "GER": ".DE", "PAR": ".PA", "LSE": ".L", "CPH": ".CO", "STO": ".ST",
+                    "MIL": ".MI", "JPX": ".T", "ASX": ".AX", "AMS": ".AS", "HKG": ".HK"}
+
+
+def _universe_row(ticker: str) -> dict:
     import csv
     path = Path(os.environ.get("COVERAGE_MANAGER_PATH", str(ROOT.parent / "Coverage Manager"))) / "exports" / "universe.csv"
     try:
         with path.open(encoding="utf-8-sig", newline="") as fh:
             for row in csv.DictReader(fh):
                 if row.get("Ticker", "").upper() == ticker.upper():
-                    return row.get("YF Sector", "") == "Healthcare"
+                    return row
     except OSError:
         pass
-    return False
+    return {}
+
+
+def _is_healthcare(ticker: str) -> bool:
+    return _universe_row(ticker).get("YF Sector", "") == "Healthcare"
+
+
+def price_ticker(ticker: str, row: dict) -> str:
+    """The ticker with its exchange suffix when Coverage Manager holds it bare."""
+    suffix = _EXCHANGE_SUFFIX.get((row.get("Exchange Code") or "").upper(), "")
+    bare = "." not in ticker and " " not in ticker.strip()
+    return ticker + suffix if suffix and bare else ticker
 
 
 def reaction_lines(m: dict) -> list[str]:
@@ -543,7 +638,9 @@ def ensure_reaction(m: dict, today: date, closes=_closes) -> bool:
     if r.get("checked") == today.isoformat():
         return False
     try:
-        m["reaction"] = stock_reaction(m["ticker"], m["start"], m["end"], _is_healthcare(m["ticker"]), today, closes)
+        row = _universe_row(m["ticker"])
+        m["reaction"] = stock_reaction(price_ticker(m["ticker"], row), m["start"], m["end"],
+                                       row.get("YF Sector", "") == "Healthcare", today, closes)
     except Exception as exc:                     # a price outage must not block the takeaways
         print(f"stock reaction not available for {m['ticker']}: {exc}", file=sys.stderr)
         return False
@@ -579,8 +676,16 @@ def render_block(m: dict, today: date) -> str:
     return "\n".join(body) + "\n\n"
 
 
-def with_takeaways(content: str, block: str) -> str:
+HAND_NOTE = "JP's own note:"
+
+
+def with_takeaways(content: str, block: str, hand: bool = False) -> str:
     top = content.find(tt.BODY_ANCHOR)
+    if top < 0 and hand:
+        # a task JP typed: our block first, and whatever he wrote kept beneath a marker
+        if HAND_NOTE in content:
+            return block + content[content.find(HAND_NOTE):]
+        return block + (f"{HAND_NOTE}\n{content}" if content.strip() else "")
     if top < 0:
         legacy = _LEGACY_BODY.search(content)
         if not legacy:
@@ -601,7 +706,8 @@ def refresh(ev: dict, manifest: dict) -> bool:
     if changed:
         save_manifest(manifest)
     task = dict(ev["task"])
-    task["content"] = with_takeaways(task.get("content") or "", render_block(manifest, date.today()))
+    task["content"] = with_takeaways(task.get("content") or "", render_block(manifest, date.today()),
+                                     hand=bool(ev.get("hand")))
     if task["content"] == ev["task"].get("content"):
         return False
     resp = requests.post(f"{tt.API_BASE}/task/{task['id']}", headers=tt._headers(), json=task, timeout=15)

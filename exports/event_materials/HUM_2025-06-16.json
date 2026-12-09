@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "ticker": "HUM",
+  "company": "Humana",
+  "event_type": "investor_day",
+  "start": "2025-06-16",
+  "end": "2025-06-16",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "HUM 2025 Investor Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "HUM 2025-06-16 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/3a11d-2025-11-09-01-29-02.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "No 2028 EPS target was given: management showed a pre-tax bridge from 2025 adjusted EPS guidance of about $16.25 to \"2028 earnings potential\" adding $1.0-1.4B individual Medicare Advantage (MA), $300-400M growth businesses, $400-600M other lines and $1.6-2.0B operating leverage, declined to confirm an analyst's $38-42 math, and said it continues to target a 3%+ individual MA pre-tax margin (deck p.104, p.105; transcript 02:18:52, 02:22:13, 02:51:32, 02:52:32).",
+    "Growth algorithm for 2025E-2028E: individual MA underwriting margin per member per month (PMPM) up at a 6-8% CAGR, retention up 350-450 bps adding 25-35 bps of margin, operating leverage of 150-180 bps (over 50% from cost cuts) with adjusted operating expenses growing at less than half the rate of revenue, and 2028 Stars revenue PMPM planned at 10% above peer median, about 15-20% below the 2025 level (deck p.96, p.101, p.106-108; transcript 02:10:22, 02:15:16, 02:22:13, 02:23:07, 02:24:00).",
+    "No 2026 guidance yet: EPS is expected to step back in 2026 because only about 25% of MA members are in 4+ Star plans for bonus year 2026 versus about 95% in 2025 and the hit is not being passed to members; plan assumes no material Stars improvement in 2027 and top quartile in 2028, individual MA margin doubling in 2026 excluding Stars, and earnings growth \"well above\" 10-12% for a couple of years beyond 2028 (deck p.114, p.115; transcript 02:17:15, 02:29:06, 02:30:02, 03:05:13, 03:09:10).",
+    "Strategy shifts MA margin management from benefit cuts to clinical excellence, operating leverage and retention-led growth, with capital going to CenterWell and Medicaid: buybacks at minimum offset dilution, dividends grow as earnings recover, accretive M&A at a measured pace, and about 100 joint venture clinics in four cohorts (expense base over $1B) are consolidated by 2028 (deck p.12, p.113; transcript 02:09:12, 02:28:15, 03:06:43, 03:48:45).",
+    "Segment drivers for 2025E-2028E: Medicaid pre-tax margin up 200-300 bps (2025 pre-tax loss; revenue over $13B rising to $20B by 2028), Group MA margin up 500-700 bps on recontracting, and CenterWell Primary Care same-store center contribution margin at a 13-16% CAGR, with 2025 patients of 440,000-460,000, an increase to prior guidance (deck p.72, p.109-111; transcript 01:18:25, 01:22:11, 01:45:32, 02:24:58, 02:25:47, 02:26:44)."
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "HUM",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2025-06-13",
+      "prev_close": 235.26,
+      "day": "2025-06-16",
+      "close": 235.39,
+      "pct": 0.06,
+      "next_day": "2025-06-17",
+      "next_pct": 2.57
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2025-06-13",
+          "prev_close": 5976.9702,
+          "day": "2025-06-16",
+          "close": 6033.1099,
+          "pct": 0.94,
+          "next_day": "2025-06-17",
+          "next_pct": -0.84
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2025-06-13",
+          "prev_close": 136.13,
+          "day": "2025-06-16",
+          "close": 135.71,
+          "pct": -0.31,
+          "next_day": "2025-06-17",
+          "next_pct": -1.65
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\HUM_Humana\\Company Docs"
+}

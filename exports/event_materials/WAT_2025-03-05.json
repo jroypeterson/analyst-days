@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "ticker": "WAT",
+  "company": "Waters",
+  "event_type": "investor_day",
+  "start": "2025-03-05",
+  "end": "2025-03-05",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "WAT 2025 Investor Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "WAT 2025-03-05 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/b805f-2025-03-05-06-30-20.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "Long-term framework lifts growth above history: organic constant-currency sales growth of high single digits versus ~6% in 2009-2019, and high single digits \"plus\" during the instrument replacement cycle; adjusted operating margin to rise from 31.0% in 2024 to 35.0% by 2030 (plus or minus currency); management says this raises the bar above its historic \"6+2+2\" (~10% EPS growth) algorithm but gives no numeric EPS target (deck p.20, p.81, p.85; transcript 00:19:19, 00:21:01, 01:55:58, 01:58:55).",
+    "Growth algorithm: 6% historic growth plus 170-200bps a year from India generics (70-100bps), GLP-1 testing (30bps), biologics (40bps) and PFAS testing (30bps), plus ~100bps of extra pricing, less a China drag (low-to-mid single-digit growth excluding stimulus), plus 100-150bps for 2-3 years from instrument replacement; margin adds ~100bps a year (50bps volume leverage, 25bps mix and price, 25bps productivity) less 60bps reinvestment, ~40bps net (deck p.20, p.78; transcript 00:20:15, 00:21:01, 01:50:57, 01:53:42).",
+    "2025 guidance was not raised and is described as prudent: instrument growth of 4.25% at the midpoint (about 300bps market plus 125bps company-specific drivers) versus 7-8% in a typical replacement upcycle and 8% in Q4 2024; gross and operating margin are each guided up 20bps (60bps underlying less 40bps currency); total constant-currency sales grew 4% in Q3 2024 and 8% in Q4 2024 (deck p.19, p.73; transcript 01:47:19, 01:48:20, 02:05:17, 02:19:33).",
+    "Strategy continues (execution, innovation, scaling in faster-growth adjacencies that widen the addressable market from $12B to $19B), plus 12 productivity programs worth 300bps of operating margin over 2023-2030; capital goes to disciplined M&A at up to 2.5x leverage (Wyatt turned EPS accretive in the fourth quarter after close; debt is back to pre-Wyatt levels), with debt paydown until the revolver is repaid around July-August 2025, then buybacks if no deal clears (deck p.16, p.80, p.83, p.84; transcript 00:06:59, 01:52:51, 01:55:58, 01:56:56, 02:23:25, 02:24:03).",
+    "2030 commercial targets in the Waters Division: service plan attachment from 50% to 55% of the installed base, eCommerce up 15 points from over 40% of chemistry revenue, contract organizations from 25% to 30% of pharma revenue, large molecule from 40% to 50% of chemistry revenue; Clinical moved from low to high single-digit growth over 2021-2024, TA Instruments from 2% to 7% growth, and India is assumed to grow 10%-15% a year after a 19% CAGR in 2019-2024 (deck p.22, p.33, p.47, p.55; transcript 00:42:45, 00:43:36, 00:44:11, 01:31:42, 02:41:28)."
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "WAT",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2025-03-04",
+      "prev_close": 368.05,
+      "day": "2025-03-05",
+      "close": 378.89,
+      "pct": 2.95,
+      "next_day": "2025-03-06",
+      "next_pct": 1.96
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2025-03-04",
+          "prev_close": 5778.1499,
+          "day": "2025-03-05",
+          "close": 5842.6299,
+          "pct": 1.12,
+          "next_day": "2025-03-06",
+          "next_pct": -1.78
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2025-03-04",
+          "prev_close": 148.19,
+          "day": "2025-03-05",
+          "close": 149.68,
+          "pct": 1.01,
+          "next_day": "2025-03-06",
+          "next_pct": -0.27
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\WAT_Waters\\Company Docs"
+}

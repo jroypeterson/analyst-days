@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "ticker": "ATRC",
+  "company": "AtriCure",
+  "event_type": "investor_day",
+  "start": "2025-03-26",
+  "end": "2025-03-26",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "ATRC 2025 Investor Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "ATRC 2025-03-26 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "Audio replay (Quartr)",
+      "url": "https://files.quartr.com/audio-files/bd677-2025-03-26-08-36-50.mpeg",
+      "file": "",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-09"
+    }
+  ],
+  "takeaways": [
+    "Long-term targets: revenue of ~$750M+ in 2028 with ~14% adjusted EBITDA margin, then $1B revenue in 2030 with 20%+ adjusted EBITDA margin and 75%+ free cash flow conversion (FCF divided by adjusted EBITDA), versus 2024 revenue of $465M, ~75% gross margin and ~7% adjusted EBITDA margin; the deck calls them aspirational, not formal guidance, and nothing says whether they are new or changed versus prior targets (deck p.13, p.24, p.25; transcript 02:47:02, 02:47:50).",
+    "Growth algorithm: durable double-digit revenue growth (19% organic CAGR over the last four years versus 14% before) with gross margin steady to improving from ~75% (international mix is a near-term headwind); the margin doubling to ~14% by 2028 and near-tripling to 20%+ by 2030 comes mainly from SG&A leverage, with R&D easing from ~20% of revenue in 2024 to the mid-teens (deck p.9, p.22, p.24, p.26; transcript 02:45:09, 02:57:59, 02:58:48).",
+    "Near-term guidance: 2025 guidance was left unchanged, with revenue described as over $500M, adjusted EBITDA of $42M-$44M and positive overall cash flow in 2025; management said growth accelerates between the 2028 and 2030 milestones as BoxX-NoAF and LeAAPS trial data arrive and new cryo products such as cryoXT for extremities stack up (transcript 00:10:26, 00:11:08, 02:47:02, 02:51:55).",
+    "Strategy is restated (\"our focus is unchanged\"): capital goes primarily to organic R&D, trials and education to expand a market put at $5B+ today and $10B+ by 2030, with no M&A, buyback or dividend presented; a Mason, Ohio manufacturing expansion is grant-supported and not a big cash outlay; pulsed field ablation (PFA) devices are first-in-human in 2025, trial from early 2026, no near-term revenue (deck p.14, p.15, p.17; transcript 02:28:37, 02:29:19, 02:45:09, 02:50:29, 02:59:47).",
+    "Segments: cardiac surgery (~$7B+ opportunity) is the core driver, with pre-operative Afib treatment 35% penetrated in the US and 20% outside it, plus trials to open non-Afib patients (LeAAPS, 6,500 patients, 5,100 enrolled; BoxX-NoAF, 960 patients); hybrid (~$3B+) is under PFA pressure at 3,000 patients last year, rebound expected 2026-2027; pain management (~$2B) is 20% penetrated in US thoracotomy (deck p.16; transcript 00:15:39, 00:15:54, 00:42:15, 00:43:29, 01:18:24, 02:53:01, 02:56:41)."
+  ],
+  "takeaways_read": "2026-12-09",
+  "reaction": {
+    "symbol": "ATRC",
+    "checked": "2026-12-09",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2025-03-25",
+      "prev_close": 34.85,
+      "day": "2025-03-26",
+      "close": 33.62,
+      "pct": -3.53,
+      "next_day": "2025-03-27",
+      "next_pct": 2.23
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2025-03-25",
+          "prev_close": 5776.6499,
+          "day": "2025-03-26",
+          "close": 5712.2002,
+          "pct": -1.12,
+          "next_day": "2025-03-27",
+          "next_pct": -0.33
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2025-03-25",
+          "prev_close": 145.27,
+          "day": "2025-03-26",
+          "close": 144.74,
+          "pct": -0.36,
+          "next_day": "2025-03-27",
+          "next_pct": 0.16
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\ATRC_AtriCure\\Company Docs"
+}

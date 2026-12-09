@@ -43,11 +43,12 @@ def test_takeaways_alone_do_not_close_an_event_a_transcript_does(tmp_path):
     """JP 2026-12-08: every day should have a transcript; none after a week means
     we make our own. So the event stays open until one is filed or ruled out."""
     waiting = em.pending([_task(DONE)], date(2026, 12, 10), tmp_path)
-    assert waiting[0]["reason"] == "transcript not posted yet (2 days after the event)"
+    assert waiting[0]["reason"] == "own transcript not made yet; transcript not posted yet (2 days after the event)"
     assert not waiting[0]["overdue"] and em.work_waiting(waiting)
 
     m = _manifest(tmp_path)
     em.record(m, "transcript", "not_posted", date(2026, 12, 10))
+    em.record(m, "own_transcript", "not_posted", date(2026, 12, 10), detail="recording not out yet")
     em.save_manifest(m, tmp_path)
     looked = em.pending([_task(DONE)], date(2026, 12, 10), tmp_path)
     assert looked[0]["checked_today"] and not em.work_waiting(looked)      # looked today: quiet
@@ -61,6 +62,11 @@ def test_takeaways_alone_do_not_close_an_event_a_transcript_does(tmp_path):
     assert em.work_waiting(still)                 # overdue stays due even when looked for today
 
     em.record(m, "transcript", "filed", date(2026, 12, 16), file="t.txt", source="Fiscal.ai (Quartr)")
+    em.save_manifest(m, tmp_path)
+    # JP 2026-12-09: our own is made for every event, so Fiscal.ai's alone does not close it
+    owed = em.pending([_task(DONE)], date(2026, 12, 16), tmp_path)
+    assert owed[0]["reason"] == "own transcript not made yet (8 days after the event)" and not owed[0]["overdue"]
+    em.record(m, "own_transcript", "filed", date(2026, 12, 16), file="own.txt")
     em.save_manifest(m, tmp_path)
     assert em.pending([_task(DONE)], date(2026, 12, 16), tmp_path) == []
     assert em.pending([_task(DONE)], date(2027, 3, 1), tmp_path) == []
@@ -89,6 +95,7 @@ def test_the_task_names_every_expected_material_even_the_missing_ones(tmp_path):
     assert "- Press release: none provided (not checked)" in lines
     assert "- Transcript: not posted yet (not checked, 2 days after the event)" in lines
     assert "- Webcast / replay: [Webcast](https://x.test/w)" in lines
+    assert "- Own transcript: not made yet (not checked)" in lines
     late = em.render_block(m, date(2026, 12, 15))
     assert "NONE posted 7 days after the event" in late and "to be made from the webcast audio" in late
     em.record(m, "transcript", "filed", date(2026, 12, 15), file="t.txt", source="Fiscal.ai (Quartr)")
@@ -128,6 +135,7 @@ def test_a_name_that_says_nothing_gets_ticker_year_and_event():
 def test_a_deck_recorded_as_not_posted_keeps_the_event_open_without_escalating(tmp_path):
     m = _manifest(tmp_path)
     em.record(m, "transcript", "filed", D8, file="t.txt")
+    em.record(m, "own_transcript", "none", D8, detail="no recording")
     em.record(m, "deck", "not_posted", D8)
     em.save_manifest(m, tmp_path)
     late = em.pending([_task(DONE)], date(2026, 12, 20), tmp_path)
@@ -220,3 +228,98 @@ def test_an_event_whose_last_day_has_no_close_gets_no_move_rather_than_an_earlie
     # A two-day event ending 2026-12-12, a Saturday: bars exist on the 8th and 9th, none on the last day.
     r = em.stock_reaction("AVTR", "2026-12-08", "2026-12-12", False, date(2026, 12, 20), _fake_closes)
     assert r["stock"] is None
+
+
+# --- own transcript first, scored against Fiscal.ai's (JP 2026-12-09) -------------------
+def _talk(n, names=("Ann Lee", "Bo Ray")):
+    out = []
+    for i in range(n):
+        out += [f"[00:{i:02d}:00] {names[i % 2]}",
+                " ".join("abcdefghijklmnop"[i] + "abcdefghijklmnopqrst"[k] + "word" for k in range(20)) + f" grew {i + 3}% to ${i + 1}.5 billion.", ""]
+    return "\n".join(out)
+
+
+def test_an_own_transcript_made_on_day_zero_keeps_the_event_open_only_for_fiscals(tmp_path):
+    m = _manifest(tmp_path)
+    em.record(m, "own_transcript", "filed", D8, file="own.txt", source="own transcript (Whisper, Mac Studio)")
+    em.save_manifest(m, tmp_path)
+    got = em.pending([_task(DONE)], date(2026, 12, 17), tmp_path)
+    assert got[0]["reason"] == "transcript not posted yet (9 days after the event)" and not got[0]["overdue"]
+    block = em.render_block(dict(m, takeaways=list("abcde"), takeaways_read="2026-12-08"), date(2026, 12, 17))
+    assert "NONE posted" not in block and "- Own transcript: filed - own.txt" in block
+
+
+def test_both_transcripts_filed_are_scored_once_logged_and_shown_on_the_task(tmp_path):
+    (tmp_path / "ref.txt").write_text(_talk(12), encoding="utf-8")
+    own = _talk(12).replace("deword", "wrong").replace("grew 7%", "grew 70%")
+    (tmp_path / "own.txt").write_text("T D - x\nMade by: Whisper (m) on Mac\nSpeakers: test\n\n" + own, encoding="utf-8")
+    m = _manifest(tmp_path)
+    em.record(m, "own_transcript", "filed", D8, file="own.txt", source="own transcript (Whisper, Mac Studio)")
+    log = tmp_path / "q.jsonl"
+    assert em.score_transcripts(m, tmp_path, D8, log) is None and not log.exists()     # nothing to score against
+    em.record(m, "transcript", "filed", D8, file="ref.txt", source="Fiscal.ai (Quartr)")
+    row = em.score_transcripts(m, tmp_path, D8, log)
+    assert row["substituted"] == 2 and row["missed"] == row["extra"] == 0
+    assert row["ref_numbers"] == 24 and row["numbers_found"] == round(23 / 24, 4)
+    assert row["speaker_accuracy"] == 1.0 and row["made_by"] == "Whisper (m) on Mac"
+    assert len(log.read_text(encoding="utf-8").splitlines()) == 1
+    own_item = [o for o in m["materials"] if o["kind"] == "own_transcript"][0]
+    assert own_item["detail"].startswith("against Fiscal.ai's: word accuracy 99.")
+    assert em.score_transcripts(m, tmp_path, date(2026, 12, 9), log) is None             # unchanged: not logged twice
+    assert len(log.read_text(encoding="utf-8").splitlines()) == 1
+    em.record(m, "transcript", "filed", D8, file="ref.txt", source="company")            # only Fiscal.ai's is the reference
+    m["materials"] = [o for o in m["materials"] if o["source"] != "Fiscal.ai (Quartr)"]
+    m.pop("transcript_quality")
+    assert em.score_transcripts(m, tmp_path, D8, log) is None
+
+
+def test_only_a_file_we_made_is_ever_replaced(tmp_path):
+    docs, work = tmp_path / "docs", tmp_path / "work"
+    docs.mkdir(); work.mkdir()
+    (docs / "a.txt").write_text("old", encoding="utf-8")
+    (work / "a.txt").write_text("newer text", encoding="utf-8")
+    import pytest
+    with pytest.raises(SystemExit):
+        em.file_into(docs, work / "a.txt")
+    em.file_into(docs, work / "a.txt", replace=True)
+    assert (docs / "a.txt").read_text(encoding="utf-8") == "newer text"
+
+
+def test_a_task_jp_typed_is_an_event_only_when_registered_and_his_words_are_kept(tmp_path):
+    import json
+    reg = tmp_path / "hand.json"
+    reg.write_text(json.dumps({"tasks": [{"title": "CAH IR day", "due": "2025-06-12", "ticker": "CAH",
+                   "company": "Cardinal Health", "event_type": "investor_day", "start": "2025-06-12"},
+                   {"title": "SOLV", "due": "2025-03-02", "ticker": "SOLV", "company": "Solventum",
+                    "event_type": "investor_day", "start": "2025-03-20"}]}), encoding="utf-8")
+    task = {"id": "n", "title": "CAH IR day ", "dueDate": "2025-06-12T09:00:00.000+0000", "content": ""}
+    ev = em._parse_hand(task, reg)
+    assert (ev["ticker"], ev["start"], ev["hand"], ev["has_takeaways"]) == ("CAH", "2025-06-12", True, False)
+    assert em._parse_hand(dict(task, title="CAH dinner"), reg) is None           # not registered: untouched
+    assert em._parse_hand(dict(task, dueDate="2025-06-13T09:00:00.000+0000"), reg) is None
+    # the event's real date comes from the registry, not from the day JP pencilled in
+    solv = em._parse_hand({"id": "s", "title": "SOLV ", "dueDate": "2025-03-02T09:00:00.000+0000"}, reg)
+    assert solv["start"] == solv["end"] == "2025-03-20"
+    block = "Takeaways (materials read 2026-12-09)\n- a\n\n"
+    assert em.with_takeaways("", block, hand=True) == block
+    kept = em.with_takeaways("ask about GLP-1", block, hand=True)
+    assert kept == block + "JP's own note:\nask about GLP-1"
+    assert em.with_takeaways(kept, "Takeaways B\n\n", hand=True) == "Takeaways B\n\nJP's own note:\nask about GLP-1"
+    assert em._parse_hand(dict(task, content=kept), reg)["has_takeaways"]
+
+
+def test_a_bare_foreign_ticker_gets_its_exchange_suffix_for_prices():
+    assert em.price_ticker("YPSN", {"Exchange Code": "EBS"}) == "YPSN.SW"
+    assert em.price_ticker("COH.AX", {"Exchange Code": "ASX"}) == "COH.AX"      # already carries one
+    assert em.price_ticker("GN DC", {"Exchange Code": "CPH"}) == "GN DC"        # yahoo_symbol handles this form
+    assert em.price_ticker("JNJ", {"Exchange Code": "NYQ"}) == em.price_ticker("JNJ", {}) == "JNJ"
+    assert em.benchmarks(em.yahoo_symbol("YPSN.SW"), True) == [("^SSMI", "SMI")]
+
+
+def test_fiscals_transcript_alone_does_not_close_an_event_our_own_is_still_owed(tmp_path):
+    m = _manifest(tmp_path)
+    em.record(m, "transcript", "filed", D8, file="t.txt", source="Fiscal.ai (Quartr)")
+    em.save_manifest(m, tmp_path)
+    got = em.pending([_task(DONE)], date(2026, 12, 9), tmp_path)
+    assert [e["reason"] for e in got] == ["own transcript not made yet (1 days after the event)"]
+    assert em.work_waiting(got)
