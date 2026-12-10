@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
  "provider": "codex",
- "generated_at": "2026-12-03T09:41:24Z",
+ "generated_at": "2026-12-10T09:42:02Z",
  "host": "Jasons-Mac-Studio.local",
  "scan_set_count": 369,
  "searched_count": 369,
  "failed": {},
  "quota_stop": "",
  "usage": {
-  "input_tokens": 4704834,
-  "cached_input_tokens": 3649408,
-  "output_tokens": 17382,
+  "input_tokens": 4914417,
+  "cached_input_tokens": 3852672,
+  "output_tokens": 17772,
   "calls": 31
  },
  "results": {
@@ -142,11 +142,14 @@
   },
   "AMP IM": {
    "hit": {
+    "claimed_date": null,
+    "claimed_type": "capital_markets_day",
     "ticker": "AMP IM",
     "title": "Amplifon completes the acquisition of GN Hearing and creates a global integrated leader in hearing care | Amplifon Corporate",
     "url": "https://corporate.amplifon.com/en/investors/press-releases/f-pr-closing-gn-hering-acquisition-30-11-2026",
     "snippet": ", one in Ballerup (Denmark) and the other in Milan (Italy). GN Hearing will continue to operate as a dedicated wholesale business, serving hearing care professionals, independent retailers and other wholesale customers across the industry, as the Group\u2019s Hearing Technology & Wholesale Division. In the first half of 2027, Amplifon expects to hold a Capital Markets Day for investors and analysts to provide the financial market with an update on its strategic priorities and financial ambitions, including further details on GN Hearing\u2019s integration process. The documentation presented will be made available on the Company\u2019s website in due course. ADVISORS Amplifon was advised by Goldman Sachs Bank Europe SE, Succu",
     "score": 1.0,
+    "source_text": "Amplifon completes the acquisition of GN Hearing and creates a global integrated leader in hearing care | Amplifon Corporate , one in Ballerup (Denmark) and the other in Milan (Italy). GN Hearing will continue to operate as a dedicated wholesale business, serving hearing care professionals, independent retailers and other wholesale customers across the industry, as the Group\u2019s Hearing Technology & Wholesale Division. In the first half of 2027, Amplifon expects to hold a Capital Markets Day for investors and analysts to provide the financial market with an update on its strategic priorities and financial ambitions, including further details on GN Hearing\u2019s integration process. The documentation presented will be made available on the Company\u2019s website in due course. ADVISORS Amplifon was advised by Goldman Sachs Bank Europe SE, Succu",
     "verified": true,
     "date_on_page": false
    },
@@ -170,11 +173,14 @@
   },
   "ARE": {
    "hit": {
+    "claimed_date": "2026-12-02",
+    "claimed_type": "investor_day",
     "ticker": "ARE",
     "title": "ex991-2026investordaydec",
     "url": "https://www.sec.gov/Archives/edgar/data/1035443/000103544326000084/ex991-2026investordaydec.htm",
     "snippet": "EX-99.1 2 ex991-2026investordaydec.htm EX-99.1 ex991-2026investordaydec 1ALEXANDRIA REAL ESTATE EQUITIES, INC. | Proprietary | All Rights Reserved \u00a9 2026 INVESTOR DAY 2026 Alexandria\u2019s Path Forward: 2027 and Beyond ALEXANDRIA REAL ESTATE EQUITIES, INC. DECEMBER 2, 2026 ALEXANDRIA CENTER\u00ae for LIFE SCIENCE \u2013 NYC MEGACAMPUS\u2122 \u201cThe biggest innovations of the 21st century will be at the intersection of biology and technology. A new era is beginning.\u201d STEVE JOBS 2ALEXANDRIA REAL ESTATE EQUITIES, INC. | Proprietary | A ... ACTUAL 9/30/26 PROJECTED 12/31/27 Total Debt to Total Assets \u2264 60.0% 35.5% 30.0% to 35.0% Secured Debt to Total Assets \u2264 45.0% \u2212% \u2212% Consolidated EBITDA to Interest Expense \u2265 1.50x 2.91x 2.25x to 2.75x Unsecured Interest Coverage Ratio \u2265 1.75x 5.84x 3.00x to 5.00x 153ALEXANDRIA REAL ESTATE EQUITIES, INC. | Proprietary | All Rights Reserved \u00a9 2026 INVESTOR DAY 2026 Alexandria\u2019s Path Forward: 2027 and Beyond ALEXANDRIA REAL ESTATE EQUITIES, INC. DECEMBER 2, 2026 ALEXANDRIA CENTER\u00ae for LIFE SCIENCE \u2013 NYC MEGACAMPUS\u2122 \u201cThe biggest innovations of the 21st century will be at the intersection of biology and technology. A new era is beginning.\u201d STEVE JOBS 154ALEXANDRIA REAL ESTATE EQUITIES, INC. | Proprietary | All Rights Reserved \u00a9 2026 ALEXANDRIA\u2019S INVESTOR DAY 2026 Appendix 155ALEXANDRIA REAL ESTATE EQUITIES, INC. | Proprietary | All Rights Reserved \u00a9 2026 Definitions and ",
     "score": 1.0,
+    "source_text": "ex991-2026investordaydec EX-99.1 2 ex991-2026investordaydec.htm EX-99.1 ex991-2026investordaydec 1ALEXANDRIA REAL ESTATE EQUITIES, INC. | Proprietary | All Rights Reserved \u00a9 2026 INVESTOR DAY 2026 Alexandria\u2019s Path Forward: 2027 and Beyond ALEXANDRIA REAL ESTATE EQUITIES, INC. DECEMBER 2, 2026 ALEXANDRIA CENTER\u00ae for LIFE SCIENCE \u2013 NYC MEGACAMPUS\u2122 \u201cThe biggest innovations of the 21st century will be at the intersection of biology and technology. A new era is beginning.\u201d STEVE JOBS 2ALEXANDRIA REAL ESTATE EQUITIES, INC. | Proprietary | A ... ACTUAL 9/30/26 PROJECTED 12/31/27 Total Debt to Total Assets \u2264 60.0% 35.5% 30.0% to 35.0% Secured Debt to Total Assets \u2264 45.0% \u2212% \u2212% Consolidated EBITDA to Interest Expense \u2265 1.50x 2.91x 2.25x to 2.75x Unsecured Interest Coverage Ratio \u2265 1.75x 5.84x 3.00x to 5.00x 153ALEXANDRIA REAL ESTATE EQUITIES, INC. | Proprietary | All Rights Reserved \u00a9 2026 INVESTOR DAY 2026 Alexandria\u2019s Path Forward: 2027 and Beyond ALEXANDRIA REAL ESTATE EQUITIES, INC. DECEMBER 2, 2026 ALEXANDRIA CENTER\u00ae for LIFE SCIENCE \u2013 NYC MEGACAMPUS\u2122 \u201cThe biggest innovations of the 21st century will be at the intersection of biology and technology. A new era is beginning.\u201d STEVE JOBS 154ALEXANDRIA REAL ESTATE EQUITIES, INC. | Proprietary | All Rights Reserved \u00a9 2026 ALEXANDRIA\u2019S INVESTOR DAY 2026 Appendix 155ALEXANDRIA REAL ESTATE EQUITIES, INC. | Proprietary | All Rights Reserved \u00a9 2026 Definitions and ",
     "verified": true,
     "date_on_page": true
    },
@@ -207,11 +213,14 @@
   },
   "AVTR": {
    "hit": {
+    "claimed_date": "2026-12-08",
+    "claimed_type": "investor_day",
     "ticker": "AVTR",
     "title": "Avantor, Inc. investor day",
-    "url": "https://s202.q4cdn.com/498171784/files/content_files/AVTR-Q3-2026-Earnings-Presentation-vFINAL.pdf#page=15",
-    "snippet": "des cash restructuring costs. 14 We are executing Revival, our comprehensive program to sharpen focus and improve execution Our Revival program is delivering results Revival Sequential growth acceleration in VWR, and BMP returned to growth Growth Generating strong FCF, strategically investing, and strengthening the balance sheet Cash generation 15 Investor Day December 8, 2026 9 AM ET Register at ir.avantorsciences.com Webcast on our Investor Relations website",
+    "url": "https://www.sec.gov/Archives/edgar/data/1722482/000094787126001094/ss7143323_8k.htm",
+    "snippet": "rging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 7.01. Regulation FD Disclosure. As previously announced, Avantor, Inc. (the \u201cCompany\u201d) will host its Investor Day Conference on December 8, 2026, beginning at 9:00 a.m. Eastern Time. At the event, members of the Company\u2019s leadership team will provide various updates on the Company\u2019s strategy and priorities. In addition, the Company is reaffirming its previously announced financial guidance for the year ending December 31, 2026, issued on October 28, 2026. A live webcast, replay and a copy of the Investor Day presentation materials are being made available on the Company\u2019s investor relations website at ir.avantorsciences.com. The information contained in this Form 8-K shall not be deemed \u201cfiled\u201d for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d), or otherwise subject to the liabilities of that section, no",
     "score": 1.0,
+    "source_text": " rging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 7.01. Regulation FD Disclosure. As previously announced, Avantor, Inc. (the \u201cCompany\u201d) will host its Investor Day Conference on December 8, 2026, beginning at 9:00 a.m. Eastern Time. At the event, members of the Company\u2019s leadership team will provide various updates on the Company\u2019s strategy and priorities. In addition, the Company is reaffirming its previously announced financial guidance for the year ending December 31, 2026, issued on October 28, 2026. A live webcast, replay and a copy of the Investor Day presentation materials are being made available on the Company\u2019s investor relations website at ir.avantorsciences.com. The information contained in this Form 8-K shall not be deemed \u201cfiled\u201d for purposes of Section 18 of the Securities Exchange Act of 1934, as amended (the \u201cExchange Act\u201d), or otherwise subject to the liabilities of that section, no",
     "verified": true,
     "date_on_page": true
    },
@@ -225,7 +234,20 @@
    "hit": null
   },
   "BAX": {
-   "hit": null
+   "hit": {
+    "claimed_date": null,
+    "claimed_type": "investor_day",
+    "ticker": "BAX",
+    "title": "Baxter International (BAX) FY 2026 Earnings Call Transcript & Audio",
+    "url": "https://stockanalysis.com/stocks/bax/transcripts/734485-wells-fargo-21st-annual-healthcare-conference/",
+    "snippet": "s Fargo That's helpful. Congratulations on the hiring of a new CFO a few weeks ago, John Rogers, coming from Smith+Nephew . I think he starts in October. I think his relevant experience is obvious, coming from another med tech company. But love to hear from you why he was the right person. Then, when do you think you'll be in a position to host an Investor Day? Andrew Hider President and CEO, Baxter International Yeah. So look, I can't be more excited to have John be a part of this next phase for Baxter. I'll tell you, having spent time with him, he is the right person for where we're taking this organization. Just a couple of minor items on this. When we launched this search, it was a desirable positio ... s and really aligns us where financial horsepower is going to be a critical element as we step into the capital allocation phase of our journey. So excited to have him on board. October 1st is coming quick, and we can't be more excited to have John be part of the future. Larry Biegelsen Medical Device Analyst, Wells Fargo How far away is the first Investor Day in many years? Andrew Hider President and CEO, Baxter International While I won't comment on the timing, and we will have one at some point, it's more around execution. One of the reasons why we pulled it for earlier this year was because we wanted to build that credibility around high say-do ratio, around aligning the",
+    "score": 1.0,
+    "source_text": "Baxter International (BAX) FY 2026 Earnings Call Transcript & Audio s Fargo That's helpful. Congratulations on the hiring of a new CFO a few weeks ago, John Rogers, coming from Smith+Nephew . I think he starts in October. I think his relevant experience is obvious, coming from another med tech company. But love to hear from you why he was the right person. Then, when do you think you'll be in a position to host an Investor Day? Andrew Hider President and CEO, Baxter International Yeah. So look, I can't be more excited to have John be a part of this next phase for Baxter. I'll tell you, having spent time with him, he is the right person for where we're taking this organization. Just a couple of minor items on this. When we launched this search, it was a desirable positio ... s and really aligns us where financial horsepower is going to be a critical element as we step into the capital allocation phase of our journey. So excited to have him on board. October 1st is coming quick, and we can't be more excited to have John be part of the future. Larry Biegelsen Medical Device Analyst, Wells Fargo How far away is the first Investor Day in many years? Andrew Hider President and CEO, Baxter International While I won't comment on the timing, and we will have one at some point, it's more around execution. One of the reasons why we pulled it for earlier this year was because we wanted to build that credibility around high say-do ratio, around aligning the",
+    "verified": true,
+    "date_on_page": false
+   },
+   "claimed_date": null,
+   "claimed_type": "investor_day"
   },
   "BAYN": {
    "hit": null
@@ -238,11 +260,14 @@
   },
   "BDX": {
    "hit": {
+    "claimed_date": "2026-12-10",
+    "claimed_type": "investor_day",
     "ticker": "BDX",
     "title": "BD to Host Investor Day on December 10, 2026 :: Becton, Dickinson and Company (BDX)",
     "url": "https://investors.bd.com/news-events/press-releases/detail/985/bd-to-host-investor-day-on-december-10-2026",
     "snippet": "BD to Host Investor Day on December 10, 2026 :: Becton, Dickinson and Company (BDX) Skip to main content Skip to section navigation Skip to footer Products Solutions Administrator Ambulatory Surgery Center Solutions BD Hypodermic Needle and Syringe Solutions Diagnostic Accuracy and Efficiency Hazardous Drug Safety Integrated Diagnostic Solutions Medication Management Sol ... erview All SEC Filings Annual Reports Quarterly Reports Section 16 Filings Corporate Sustainability Governance Overview Board of Directors Governance Documents Contact the Board Reporting Accounting, Internal Accounting Controls or Auditing Matters News & Events Overview Press Releases IR Calendar BD Innovates Email Alerts Other Notices BD to Host Investor Day on December 10, 2026 November 10, 2026 4:15 pm EST Download as PDF FRANKLIN LAKES, N.J. , Nov. 10, 2026 /PRNewswire/ -- BD (Becton, Dickinson and Company) (NYSE: BDX), a leading global medical technology company, today announced that it will host an Investor Day for institutional investors and financial analysts on Thursday, December 10, 2026, in New York, NY. Registration will open at 7:30 a.m. ET, and the program will begin at 8:30 a.m. ET. Tom Polen, chairman, chief executive officer and president, Vitor Roque, executive vice president and chief financial officer, and other members of BD's leadership t",
     "score": 1.0,
+    "source_text": "BD to Host Investor Day on December 10, 2026 :: Becton, Dickinson and Company (BDX) BD to Host Investor Day on December 10, 2026 :: Becton, Dickinson and Company (BDX) Skip to main content Skip to section navigation Skip to footer Products Solutions Administrator Ambulatory Surgery Center Solutions BD Hypodermic Needle and Syringe Solutions Diagnostic Accuracy and Efficiency Hazardous Drug Safety Integrated Diagnostic Solutions Medication Management Sol ... erview All SEC Filings Annual Reports Quarterly Reports Section 16 Filings Corporate Sustainability Governance Overview Board of Directors Governance Documents Contact the Board Reporting Accounting, Internal Accounting Controls or Auditing Matters News & Events Overview Press Releases IR Calendar BD Innovates Email Alerts Other Notices BD to Host Investor Day on December 10, 2026 November 10, 2026 4:15 pm EST Download as PDF FRANKLIN LAKES, N.J. , Nov. 10, 2026 /PRNewswire/ -- BD (Becton, Dickinson and Company) (NYSE: BDX), a leading global medical technology company, today announced that it will host an Investor Day for institutional investors and financial analysts on Thursday, December 10, 2026, in New York, NY. Registration will open at 7:30 a.m. ET, and the program will begin at 8:30 a.m. ET. Tom Polen, chairman, chief executive officer and president, Vitor Roque, executive vice president and chief financial officer, and other members of BD's leadership t",
     "verified": true,
     "date_on_page": true
    },
@@ -407,11 +432,14 @@
   },
   "DGX": {
    "hit": {
+    "claimed_date": "2027-03-25",
+    "claimed_type": "investor_day",
     "ticker": "DGX",
     "title": "Quest Diagnostics - Quest Diagnostics Reports Third Quarter 2026 Financial Results; Raises Revenue and EPS Guidance for Full Year 2026",
     "url": "https://ir.questdiagnostics.com/press-releases/press-release-details/2026/Quest-Diagnostics-Reports-Third-Quarter-2026-Financial-Results-Raises-Revenue-and-EPS-Guidance-for-Full-Year-2026/",
     "snippet": "blood test and launched a new AD-Detect test panel with pTau217, amyloid beta and APOE to help guide diagnosis and treatment decisions for Alzheimer's disease. Advanced Project Nova from the design phase to the solutions-build phase and continue to expect to deploy Epic solutions in our first lab in the fall of 2027. The company will hold its 2027 Investor Day on March 25, 2027, at the New York Stock Exchange. Additional information will be provided closer to the event. Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 Change 2026 2025 Change (dollars in millions, except per share data) Reported: Net revenues $ 3,097 $ 2,816 10.0 % $ 9,035 $ 8,229 9.8 % Diagnostic Information Se",
     "score": 1.0,
+    "source_text": "Quest Diagnostics - Quest Diagnostics Reports Third Quarter 2026 Financial Results; Raises Revenue and EPS Guidance for Full Year 2026 blood test and launched a new AD-Detect test panel with pTau217, amyloid beta and APOE to help guide diagnosis and treatment decisions for Alzheimer's disease. Advanced Project Nova from the design phase to the solutions-build phase and continue to expect to deploy Epic solutions in our first lab in the fall of 2027. The company will hold its 2027 Investor Day on March 25, 2027, at the New York Stock Exchange. Additional information will be provided closer to the event. Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 Change 2026 2025 Change (dollars in millions, except per share data) Reported: Net revenues $ 3,097 $ 2,816 10.0 % $ 9,035 $ 8,229 9.8 % Diagnostic Information Se",
     "verified": true,
     "date_on_page": true
    },
@@ -471,11 +499,14 @@
   },
   "EW": {
    "hit": {
+    "claimed_date": "2026-12-04",
+    "claimed_type": "investor_day",
     "ticker": "EW",
-    "title": "Edwards Lifesciences Corp - Edwards Lifesciences Investor Conference",
-    "url": "https://ir.edwards.com/events-presentations/event-details/2026/Edwards-Lifesciences-Investor-Conference/default.aspx",
+    "title": "Edwards Lifesciences Corp - Edwards Lifesciences Outlines Strategy to Advance Structural Heart Patient Care at Annual Investor Conference",
+    "url": "https://ir.edwards.com/news/news-details/2026/Edwards-Lifesciences-Outlines-Strategy-to-Advance-Structural-Heart-Patient-Care-at-Annual-Investor-Conference/default.aspx",
     "snippet": "",
     "score": 1.0,
+    "source_text": "Edwards Lifesciences Corp - Edwards Lifesciences Outlines Strategy to Advance Structural Heart Patient Care at Annual Investor Conference ",
     "verified": true,
     "date_on_page": false
    },
@@ -541,11 +572,14 @@
   },
   "GN DC": {
    "hit": {
+    "claimed_date": "2027-02-24",
+    "claimed_type": "capital_markets_day",
     "ticker": "GN DC",
     "title": "GN Store Nord A/S capital markets day",
-    "url": "https://www.gn.com/-/media/Files/Financial-Download-Center/2026/Q4/GN-Interim-Report-Q3-2026.pdf",
+    "url": "https://attachment.news.eu.nasdaq.com/a30d785f0947386fa54c83446c00ae612",
     "snippet": "3 2026 11/28 Teleconference GN will host a teleconference at 11.00 am CET on November 5, 2026. Please visit www.gn.com to access the teleconference. Presentation material will be available on the website prior to the start of the tele- conference. Financial calendar 2027 Annual Report 2026: February 11, 2027 Annual General Meeting*: March 10, 2027 Capital Markets Day: February 24, 2027 Interim Report Q1 2027: April 29, 2027 Interim Report Q2 2027: August 26, 2027 Interim Report Q3 2027: November 4, 2027 *Proposals to the agenda for the GN Store Nord Annual General Meet- ing must be submitted no later than six weeks before the meeting (i.e. January 26, 2027) For further information please contact: Rune Sandager ... finish to the year. As for the changes to our group, we re- main on track to successfully close the Hearing transaction towards the end of the year and will then start a significant shareholder distribution program where we already in 2026-2027 plan to distribute at least DKK 4 billion with more to come into the future. In February, we will host a capital markets day where we will lay out our strategy and priorities for how to successfully build GN into the future with benefits for customers, partners, shareholders and employees. Thanks to you all for the continued collaboration and support.\u201d Peter Karlstromer, CEO of GN Store Nord Interim Report Q3 2026 6/1 Adjusted ",
     "score": 1.0,
+    "source_text": " 3 2026 11/28 Teleconference GN will host a teleconference at 11.00 am CET on November 5, 2026. Please visit www.gn.com to access the teleconference. Presentation material will be available on the website prior to the start of the tele- conference. Financial calendar 2027 Annual Report 2026: February 11, 2027 Annual General Meeting*: March 10, 2027 Capital Markets Day: February 24, 2027 Interim Report Q1 2027: April 29, 2027 Interim Report Q2 2027: August 26, 2027 Interim Report Q3 2027: November 4, 2027 *Proposals to the agenda for the GN Store Nord Annual General Meet- ing must be submitted no later than six weeks before the meeting (i.e. January 26, 2027) For further information please contact: Rune Sandager ... finish to the year. As for the changes to our group, we re- main on track to successfully close the Hearing transaction towards the end of the year and will then start a significant shareholder distribution program where we already in 2026-2027 plan to distribute at least DKK 4 billion with more to come into the future. In February, we will host a capital markets day where we will lay out our strategy and priorities for how to successfully build GN into the future with benefits for customers, partners, shareholders and employees. Thanks to you all for the continued collaboration and support.\u201d Peter Karlstromer, CEO of GN Store Nord Interim Report Q3 2026 6/1 Adjusted ",
     "verified": true,
     "date_on_page": true
    },
@@ -605,11 +639,14 @@
   },
   "IART": {
    "hit": {
+    "claimed_date": null,
+    "claimed_type": "investor_day",
     "ticker": "IART",
     "title": "Integra LifeSciences Holdings (IART) Transcript: Jefferies Global Healthcare Conference 2026",
     "url": "https://stockanalysis.com/stocks/iart/transcripts/685147-jefferies-global-healthcare-conference-2026/",
     "snippet": "s that no other competitor can do. Matt Taylor Managing Director, Jefferies Great. Is there still some kind of plan in the second half of the year to do the Long Range Plan, or have you not set the date? Lea Knight EVP and CFO, Integra LifeSciences Yeah. As a result of the leadership change, one of the things that did change is our intent to do an investor day. We had originally announced it as a second half activity under our prior CEO. With Stuart now assuming the position, he has elected to move that out, so no sooner than 2027. Matt Taylor Managing Director, Jefferies Okay. You talked about pricing a couple of times. Lea Knight EVP and CFO, Integra LifeSciences Yeah Matt Taylor Managing Director, Je",
     "score": 1.0,
+    "source_text": "Integra LifeSciences Holdings (IART) Transcript: Jefferies Global Healthcare Conference 2026 s that no other competitor can do. Matt Taylor Managing Director, Jefferies Great. Is there still some kind of plan in the second half of the year to do the Long Range Plan, or have you not set the date? Lea Knight EVP and CFO, Integra LifeSciences Yeah. As a result of the leadership change, one of the things that did change is our intent to do an investor day. We had originally announced it as a second half activity under our prior CEO. With Stuart now assuming the position, he has elected to move that out, so no sooner than 2027. Matt Taylor Managing Director, Jefferies Okay. You talked about pricing a couple of times. Lea Knight EVP and CFO, Integra LifeSciences Yeah Matt Taylor Managing Director, Je",
     "verified": true,
     "date_on_page": false
    },
@@ -648,11 +685,14 @@
   },
   "IQV": {
    "hit": {
+    "claimed_date": "2026-12-01",
+    "claimed_type": "investor_day",
     "ticker": "IQV",
     "title": "IQVIA Holdings Inc. - IQVIA Investor Day 2026",
     "url": "https://ir.iqvia.com/events-and-presentations/events/event-details/2026/IQVIA-Investor-Day-2026/default.aspx",
     "snippet": "IQVIA Holdings Inc. - IQVIA Investor Day 2026 Skip to main content Skip to main content Overview Stock Information Stock Quote Stock Chart Historical Stock Quote Investment Calculator Analyst Coverage Financial Reports Quarterly Results Annual Reports SEC Filings Forward-Facing Statements Events Press Releases Governance Governance Documents Board of Directors Committee Charters Committee Composition Sustainability Report Corporate Responsibility Resources Investor FAQs Investor Email Alerts Investor Contacts IQVIA.COM > INVESTOR RELATIONS Event Details IQVIA Investor Day 2026 December 1, 2026 09:00 AM ET IQVIA will host an Investor Day on Tuesday, December 1, 2026. Management will provide an update on the business, with presentations from members of IQVIA\u2019s senior executive team starting at 9:00 a.m. ET and concluding at approximately 12:30 p.m. ET. Registration is required to attend the event. For additional information, please contact the Investor Relations Team at: ir@IQVIA.c",
     "score": 1.0,
+    "source_text": "IQVIA Holdings Inc. - IQVIA Investor Day 2026 IQVIA Holdings Inc. - IQVIA Investor Day 2026 Skip to main content Skip to main content Overview Stock Information Stock Quote Stock Chart Historical Stock Quote Investment Calculator Analyst Coverage Financial Reports Quarterly Results Annual Reports SEC Filings Forward-Facing Statements Events Press Releases Governance Governance Documents Board of Directors Committee Charters Committee Composition Sustainability Report Corporate Responsibility Resources Investor FAQs Investor Email Alerts Investor Contacts IQVIA.COM > INVESTOR RELATIONS Event Details IQVIA Investor Day 2026 December 1, 2026 09:00 AM ET IQVIA will host an Investor Day on Tuesday, December 1, 2026. Management will provide an update on the business, with presentations from members of IQVIA\u2019s senior executive team starting at 9:00 a.m. ET and concluding at approximately 12:30 p.m. ET. Registration is required to attend the event. For additional information, please contact the Investor Relations Team at: ir@IQVIA.c",
     "verified": true,
     "date_on_page": true
    },
@@ -673,25 +713,30 @@
   },
   "JNJ": {
    "hit": {
+    "claimed_date": "2026-12-08",
+    "claimed_type": "investor_day",
     "ticker": "JNJ",
-    "title": "Johnson & Johnson investor day - source page could not be read",
-    "url": "https://earningsapi.io/transcripts/johnson-and-johnson_jnj_earnings_call_transcript_2026-09-09",
-    "snippet": "",
-    "score": 0.0,
-    "verified": false,
-    "date_on_page": false,
-    "fetch_error": "HTTP 404"
+    "title": "Johnson & Johnson\u2019s 2026 Enterprise Business Review: CEO and CFO opening remarks",
+    "url": "https://www.jnj.com/media-center/press-releases/johnson-johnsons-2026-enterprise-business-review-ceo-and-cfo-opening-remarks",
+    "snippet": "all results Sorry, I don't understand. Please try again Home / Johnson & Johnson\u2019s 2026 Enterprise Business Review: CEO and CFO opening remarks Johnson & Johnson\u2019s 2026 Enterprise Business Review: CEO and CFO opening remarks At the 2026 Enterprise Business Review, Johnson & Johnson Chairman and CEO Joaquin Duato and Executive Vice President and CFO Joe Wolk discussed the company\u2019s strategic direction and long-term financial outlook. December 8, 2026 December 8, 2026 Share Facebook X (Twitter) Pinterest LinkedIn Copy link Below are the CEO and CFO opening remarks from Johnson & Johnson\u2019s 2026 Enterprise Business Review. For the complete transcript, supplemental materials and additional infor ... close with our capital allocation priorities, let me offer a few comments regarding the on-going separation work of our Orthopaedics business, DePuy Synthes. We intend to execute the separation through a distribution of shares to Johnson & Johnson shareholders in mid-2027. You should expect to hear from Namal Nawana and his team to host a separate Investor Day in the second quarter of 2027, where more details regarding their stand-alone strategy and financial outlook will be discussed. Based on our current long-range plan, the separation is expected to improve Johnson & Johnson\u2019s growth and enhance margins. At a high level, on an annualized basis, we estimate approximately 25 basis point",
+    "score": 1.0,
+    "source_text": "Johnson & Johnson\u2019s 2026 Enterprise Business Review: CEO and CFO opening remarks all results Sorry, I don't understand. Please try again Home / Johnson & Johnson\u2019s 2026 Enterprise Business Review: CEO and CFO opening remarks Johnson & Johnson\u2019s 2026 Enterprise Business Review: CEO and CFO opening remarks At the 2026 Enterprise Business Review, Johnson & Johnson Chairman and CEO Joaquin Duato and Executive Vice President and CFO Joe Wolk discussed the company\u2019s strategic direction and long-term financial outlook. December 8, 2026 December 8, 2026 Share Facebook X (Twitter) Pinterest LinkedIn Copy link Below are the CEO and CFO opening remarks from Johnson & Johnson\u2019s 2026 Enterprise Business Review. For the complete transcript, supplemental materials and additional infor ... close with our capital allocation priorities, let me offer a few comments regarding the on-going separation work of our Orthopaedics business, DePuy Synthes. We intend to execute the separation through a distribution of shares to Johnson & Johnson shareholders in mid-2027. You should expect to hear from Namal Nawana and his team to host a separate Investor Day in the second quarter of 2027, where more details regarding their stand-alone strategy and financial outlook will be discussed. Based on our current long-range plan, the separation is expected to improve Johnson & Johnson\u2019s growth and enhance margins. At a high level, on an annualized basis, we estimate approximately 25 basis point",
+    "verified": true,
+    "date_on_page": true
    },
    "claimed_date": "2026-12-08",
    "claimed_type": "investor_day"
   },
   "JPM": {
    "hit": {
+    "claimed_date": "2027-02-22",
+    "claimed_type": "investor_day",
     "ticker": "JPM",
     "title": "JPMorganChase Announces 2027 Investor Day",
     "url": "https://www.jpmorganchase.com/ir/news/2026/jpmc-announces-2027-investor-day",
     "snippet": ".S. Army Veteran Ashley Wigfall transitioned to a civilian role and charted her path to technologist through mentorship and skills training at the JPMorgan Chase tech hub in Plano, Texas. Learn more Investor Relations Investor Relations Senior Executive Letters Annual Report Quarterly Earnings Press releases Events and presentations Company Update Investor Day Learn more Chairman and CEO Letter to Shareholders Learn more Newsroom Newsroom Stories Press releases Media contacts Latest news Chairman and CEO Letter to Shareholders Learn more Investor Relations Press Releases 2026 JPMorganChase Announces 2027 Investor Day Investor Relations Press Releases JPMorganChase Announces 2027 Investor Day New York June 15, 2026 JPMorgan Chase & Co. (NYSE: JPM) (\u201cJPMorganChase\u201d or the \u201cFirm\u201d) will hold an Investor Day in New York City on Monday, February 22, 2027, with presentations given by members of executive management. A live audio webcast and presentation slides will be posted on the day of the event to www.jpmorganchase.com under Investor Relations, Events & Presentations. Dial-in information and a more detailed agenda will be provided at a later date. J ... JPMorganChase Announces 2027 Investor Day Skip to main content Join our team Search JPMorganChase About us About us How we do business Leadership Awards and recognition Technology Governance Suppliers Diversity, opportunity & inclu",
     "score": 1.0,
+    "source_text": "JPMorganChase Announces 2027 Investor Day .S. Army Veteran Ashley Wigfall transitioned to a civilian role and charted her path to technologist through mentorship and skills training at the JPMorgan Chase tech hub in Plano, Texas. Learn more Investor Relations Investor Relations Senior Executive Letters Annual Report Quarterly Earnings Press releases Events and presentations Company Update Investor Day Learn more Chairman and CEO Letter to Shareholders Learn more Newsroom Newsroom Stories Press releases Media contacts Latest news Chairman and CEO Letter to Shareholders Learn more Investor Relations Press Releases 2026 JPMorganChase Announces 2027 Investor Day Investor Relations Press Releases JPMorganChase Announces 2027 Investor Day New York June 15, 2026 JPMorgan Chase & Co. (NYSE: JPM) (\u201cJPMorganChase\u201d or the \u201cFirm\u201d) will hold an Investor Day in New York City on Monday, February 22, 2027, with presentations given by members of executive management. A live audio webcast and presentation slides will be posted on the day of the event to www.jpmorganchase.com under Investor Relations, Events & Presentations. Dial-in information and a more detailed agenda will be provided at a later date. J ... JPMorganChase Announces 2027 Investor Day Skip to main content Join our team Search JPMorganChase About us About us How we do business Leadership Awards and recognition Technology Governance Suppliers Diversity, opportunity & inclu",
     "verified": true,
     "date_on_page": true
    },
@@ -730,11 +775,14 @@
   },
   "LLY": {
    "hit": {
+    "claimed_date": "2026-12-07",
+    "claimed_type": "investor_day",
     "ticker": "LLY",
-    "title": "Lilly to host Innovation Day 2026 | Eli Lilly and Company",
-    "url": "https://investor.lilly.com/node/55371",
-    "snippet": "on Board of Directors and Executive Committee Resources Expand mega menu Expand submenu Left icon for back button Back Resources Clinical Development Pipeline Current Medicines Key Facts 2025 Year in Review Sustainability Report Search button Email Alerts News Lilly.com Close Search Lilly.com For Content... Submit search News Release Lilly to host Innovation Day 2026 November 23, 2026 Facebook LinkedIn Twitter Mail PDF Version INDIANAPOLIS , Nov. 23, 2026 /PRNewswire/ -- Eli Lilly and Company (NYSE: LLY) announced today that it will host Lilly Innovation Day, a meeting for the investment community on Monday, December 7, 2026 from 9 a.m. to 1 p.m., Eastern time . At the event, executive and scientific leaders will share insight into innovation at Lilly , along with R&D strategy and capital allocation priorities. In-person attendance is by invitation only and advance registration is required. Investors, ... Lilly to host Innovation Day 2026 | Eli Lilly and Company Skip to main content Email Alerts News Lilly.com OUTLINES --> Menu Menu Close Close Stock Info Expand mega menu Expand submenu Left icon for back button Back Stock Info Stock Quote & Chart Historic Price Lookup Dividends & Stock Splits Investment Calculator Tokenization of LLY Stock Webcasts & Presentations Financials",
+    "title": "Lilly to showcase depth and breadth of clinical stage pipeline at Innovation Day 2026 | Eli Lilly and Company",
+    "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-showcase-depth-and-breadth-clinical-stage-pipeline",
+    "snippet": "ces Expand mega menu Expand submenu Left icon for back button Back Resources Clinical Development Pipeline Current Medicines Key Facts 2025 Year in Review Sustainability Report Search button Email Alerts News Lilly.com Close Search Lilly.com For Content... Submit search News Release Lilly to showcase depth and breadth of clinical stage pipeline at Innovation Day 2026 December 7, 2026 Facebook LinkedIn Twitter Mail PDF Version Late-stage incretin pipeline includes four first-in-class phase 3 assets and dozens of clinical programs exploring novel mechanisms, combinations, and oral and very long-acting options spanning more than 30 indications Diversified pipeline of potential new medicines for diseases with ... munology, and beyond, including data updates on select early phase programs BOSTON , Dec. 7, 2026 /PRNewswire/ -- Eli Lilly and Company (NYSE: LLY) today will outline its strategy with investors, sharing insights into its next-generation pipeline across cardiometabolic health, oncology, neuroscience, immunology and areas of emerging science at its Innovation Day 2026, being held from 9 a.m. to 1 p.m. Eastern time . Lilly will highlight its growth strategy driven by strong execution and deliberate choices: investing in an R&D engine that turns hard science into a diverse set of medicines, expanding manufacturing capabilities, and adding to the pipeline through business deve",
     "score": 1.0,
+    "source_text": "Lilly to showcase depth and breadth of clinical stage pipeline at Innovation Day 2026 | Eli Lilly and Company ces Expand mega menu Expand submenu Left icon for back button Back Resources Clinical Development Pipeline Current Medicines Key Facts 2025 Year in Review Sustainability Report Search button Email Alerts News Lilly.com Close Search Lilly.com For Content... Submit search News Release Lilly to showcase depth and breadth of clinical stage pipeline at Innovation Day 2026 December 7, 2026 Facebook LinkedIn Twitter Mail PDF Version Late-stage incretin pipeline includes four first-in-class phase 3 assets and dozens of clinical programs exploring novel mechanisms, combinations, and oral and very long-acting options spanning more than 30 indications Diversified pipeline of potential new medicines for diseases with ... munology, and beyond, including data updates on select early phase programs BOSTON , Dec. 7, 2026 /PRNewswire/ -- Eli Lilly and Company (NYSE: LLY) today will outline its strategy with investors, sharing insights into its next-generation pipeline across cardiometabolic health, oncology, neuroscience, immunology and areas of emerging science at its Innovation Day 2026, being held from 9 a.m. to 1 p.m. Eastern time . Lilly will highlight its growth strategy driven by strong execution and deliberate choices: investing in an R&D engine that turns hard science into a diverse set of medicines, expanding manufacturing capabilities, and adding to the pipeline through business deve",
     "verified": true,
     "date_on_page": true
    },
@@ -782,11 +830,14 @@
   },
   "MDT": {
    "hit": {
+    "claimed_date": "2026-12-10",
+    "claimed_type": "investor_day",
     "ticker": "MDT",
     "title": "Investor Relations | Medtronic - Events & Presentations",
     "url": "https://investorrelations.medtronic.com/events-presentations",
     "snippet": "",
     "score": 1.0,
+    "source_text": "Investor Relations | Medtronic - Events & Presentations ",
     "verified": true,
     "date_on_page": false
    },
@@ -807,11 +858,14 @@
   },
   "MMSI": {
    "hit": {
+    "claimed_date": "2027-02-11",
+    "claimed_type": "investor_day",
     "ticker": "MMSI",
-    "title": "Merit Medical (MMSI) Q3 2026 Earnings Call Transcript",
-    "url": "https://finance.yahoo.com/healthcare/articles/merit-medical-mmsi-q3-2026-151714632.html",
-    "snippet": "er a suite of both foundational and therapeutic products. We are also focused on ensuring we have thoughtful plans to drive continued improvement in our organizational structure, productivity and efficiency to support our multiyear goals for both growth and profitability. We are nearing completion of our planning work and look forward to sharing the key highlights of this strategic plan and new financial targets for the 3-year period of 2027 to 2029. Importantly, we intend to host an investor event at our corporate headquarters on February 11, 2027. In addition to a comprehensive review of our strategic plan and new financial targets, we believe this event will be a great opportunity for the",
+    "title": "Merit Medical Systems, Inc. investor day",
+    "url": "https://www.merit.com/wp-content/uploads/2026/12/MMSI-Acq-20261207-PressRelease-FINAL.pdf",
+    "snippet": "by the Merit team in our Continued Growth Initiatives program, and the Foundations for Growth program before it, we will embark on our next phase of the company\u2019s development and growth with the Focused Growth Strategy (\u201cFGS\u201d) program. We plan to deliver total revenue growth on a constant currency* basis in the range of 6% to 8% over the three-year period ending December 31, 2029, driven by strong organic growth from the FGS program and the projected contributions from the addition of Boston Scientific\u2019s peripheral embolization coil portfolio. We look forward to discussing the FGS program and related financial targets at our investor event on February 11, 2027. In the interim, our team remai",
     "score": 1.0,
+    "source_text": " by the Merit team in our Continued Growth Initiatives program, and the Foundations for Growth program before it, we will embark on our next phase of the company\u2019s development and growth with the Focused Growth Strategy (\u201cFGS\u201d) program. We plan to deliver total revenue growth on a constant currency* basis in the range of 6% to 8% over the three-year period ending December 31, 2029, driven by strong organic growth from the FGS program and the projected contributions from the addition of Boston Scientific\u2019s peripheral embolization coil portfolio. We look forward to discussing the FGS program and related financial targets at our investor event on February 11, 2027. In the interim, our team remai",
     "verified": true,
     "date_on_page": true
    },
@@ -856,11 +910,14 @@
   },
   "NEO": {
    "hit": {
+    "claimed_date": null,
+    "claimed_type": "investor_day",
     "ticker": "NEO",
-    "title": "NeoGenomics (NEO) FY 2026 Earnings Call Transcript & Audio",
-    "url": "https://stockanalysis.com/stocks/neo/transcripts/796831-2026-stephens-annual-investment-conference-nash2026/",
-    "snippet": "eces that probably will offset some portions of the gross margin expansion. But absolutely, we still feel that we will be able to expand our gross margins in 2027, which will also kind of then reflect in order just a little bit of margin expansion. Mason Carrico Diagnostics and Med Tech Analyst, Stephens Mm-hmm. I think you maybe plan on having an Investor Day next year. Should we expect that update to include multi-year targets? Abhishek Jain CFO, NeoGenomics I would say, we will basically provide a little bit more color on the construct and the guardrails, right. Not necessarily the full P&L or those kind of details, but we'll basically have some key pieces of information that basically drives the valuation for the company. Absolutely, we are still kind of deliberating internally what all would make sense, and we'll come back when we will basically have the full plan in place for the Investor Day. Mason Carrico Diagnostics and Med Tech Analyst, Stephens Got it. Then, I guess as we wrap up, I feel like I have to ask something like this, but Warren, you're taking over as CEO. Is there anything that you'll prioritize differently within the clinical business or how you're thinking about the strategy moving forward? Warren Stone COO, NeoGenomic",
+    "title": "NeoGenomics (NEO) Q3 2026 Earnings Call Transcript & Audio",
+    "url": "https://stockanalysis.com/stocks/neo/transcripts/717264-q3-2026/",
+    "snippet": "aybe the ambition in terms of the value that we can deliver from the strategy as we transition into this next chapter. I think lastly, your point is how are we going to keep the community sort of informed around our ambitions and the future? I think that what we certainly are planning on doing outside of investor comps like JP Morgan is to have an investor day in the first half of 2027. A lot of exciting things to share from a portfolio perspective, from a commercial expansion point of view, operational excellence, and we feel it has been four years since the last opportunity. It is time for us to do the same again. Dave Westenberg Analyst, Piper Sandler Got it. Thank you very much. Since that was a lon",
     "score": 1.0,
+    "source_text": "NeoGenomics (NEO) Q3 2026 Earnings Call Transcript & Audio aybe the ambition in terms of the value that we can deliver from the strategy as we transition into this next chapter. I think lastly, your point is how are we going to keep the community sort of informed around our ambitions and the future? I think that what we certainly are planning on doing outside of investor comps like JP Morgan is to have an investor day in the first half of 2027. A lot of exciting things to share from a portfolio perspective, from a commercial expansion point of view, operational excellence, and we feel it has been four years since the last opportunity. It is time for us to do the same again. Dave Westenberg Analyst, Piper Sandler Got it. Thank you very much. Since that was a lon",
     "verified": true,
     "date_on_page": false
    },
@@ -898,17 +955,7 @@
    "hit": null
   },
   "NVS": {
-   "hit": {
-    "ticker": "NVS",
-    "title": "Event calendar | Novartis",
-    "url": "https://www.novartis.com/investors/event-calendar",
-    "snippet": "tudents US Biomedical Research internship programs Community exploration and learning lab (CELL) Careers Novartis is hiring! Find open positions, learn more about our strategy and culture, and apply today. Clinical trials Partnering Supplier portal Report side effects Contacts Home Working together, we can reimagine medicine to improve and extend people\u2019s lives. Home Investors Event calendar Event calendar View recent presentations and learn more about upcoming events. Meet Novartis Management 2026 November 19, 2026 | London, United Kingdom Agenda (PDF 0.1 MB) | Speaker biographies (PDF 4.1 MB) Read the press release CEO presentation and Corporate Q&A Download the presentation (PDF 2.0 MB) W",
-    "score": 1.0,
-    "verified": true,
-    "date_on_page": true
-   },
-   "claimed_date": "2026-11-19",
-   "claimed_type": "capital_markets_day"
+   "hit": null
   },
   "NVST": {
    "hit": null
@@ -1017,11 +1064,14 @@
   },
   "ROIV": {
    "hit": {
+    "claimed_date": "2026-12-09",
+    "claimed_type": "investor_day",
     "ticker": "ROIV",
-    "title": "Roivant to Report Financial Results for the Second Quarter Ended September 30, 2026, and Provide Business Update on Monday, November 9, 2026 | Roivant Sciences Ltd.",
-    "url": "https://investor.roivant.com/news-releases/news-release-details/roivant-report-financial-results-second-quarter-ended-2",
-    "snippet": "Roivant to Report Financial Results for the Second Quarter Ended September 30, 2026, and Provide Business Update on Monday, November 9, 2026 | Roivant Sciences Ltd. Skip to main navigation Roivant Sciences About Us Pipeline Our Companies For Investors + Stock Information Events & Presentations Press Releases SEC Filings Annual Reports Corporate Governance Analyst Coverage Email Alerts Join Us Menu Close Press Release Roivant to Report Financial Results for the Second Quarter Ended September 30, 2026, and Provide Business Update on Monday, November 9, 2026 October 21, 2026 at 7:01 AM EDT BASEL, Switzerland and LONDON and NEW YORK, Oct. 21, 2026 (GLOBE NEWSWIRE) -- Roivant (Nasdaq: ROIV) today announced that it will host a live conference call and webcast at 8:00 a.m. ET on Monday, November 9, 2026, to report its financial results for the second quarter ended September 30, 2026, and provide a business update. To access the conference call by phone, please register online using this registration link . The presentation and webcast details will also be available under \u201cEvents & Presentations\u201d in the Investors section of the Roivant website at https://investor.roivant.com/news-events/events. The archived webcast will be available on Roivant\u2019s website after the conference call. Roivant will also host an investor day on Wednesday, December 9, 2026. To attend the event in person or by ",
+    "title": "Roivant Provides Key Updates at 2026 Investor Day, Including Early Positive Data from PHactor Study, Completed Enrollment of Graves\u2019 Disease Program for IMVT-1402, and Path to 6+ New Launches by End o",
+    "url": "https://investor.roivant.com/news-releases/news-release-details/roivant-provides-key-updates-2026-investor-day-including-early/",
+    "snippet": "Roivant Provides Key Updates at 2026 Investor Day, Including Early Positive Data from PHactor Study, Completed Enrollment of Graves\u2019 Disease Program for IMVT-1402, and Path to 6+ New Launches by End of 2030 | Roivant Sciences Ltd. Skip to main navigation Roivant Sciences About Us Pipeline Our Companies For Investors + Stock Information Events & Presentations Press Releases SEC Filings Annual Reports Corporate Governance Analyst Coverage Email Alerts Join Us Menu Close Press Release Roivant Provides Key Updates at 2026 Investor Day, Including Early Positive Data from PHactor Study, Completed Enrollment of Graves\u2019 Disease Program for IMVT-1402, and Path to 6+ New Launches by End of 2030 December 9, 2026 at 7:00 AM EST Early data from first five patients in PHactor (open-label study of mosliciguat on top of inhaled treprostinil) indicate combination is well-tolerated with pote ... ial for additive benefit in Pulmonary Vascular Resistance (PVR, ~59% mean reduction vs. baseline) and 6-minute walk distance (6MWD, ~39 meter mean improvement vs. baseline) at week 16; patients were on inhaled treprostinil for ~20 months prior to screening Phase 3 PHrontier study of mosliciguat in PH-ILD is underway and actively screening patients Investor Day Webcast Information Roivant will host an Investor Day in New York City at 8:00 a.m. ET on Wednesday, December 9, 2026. The event will be webcast f",
     "score": 1.0,
+    "source_text": "Roivant Provides Key Updates at 2026 Investor Day, Including Early Positive Data from PHactor Study, Completed Enrollment of Graves\u2019 Disease Program for IMVT-1402, and Path to 6+ New Launches by End o Roivant Provides Key Updates at 2026 Investor Day, Including Early Positive Data from PHactor Study, Completed Enrollment of Graves\u2019 Disease Program for IMVT-1402, and Path to 6+ New Launches by End of 2030 | Roivant Sciences Ltd. Skip to main navigation Roivant Sciences About Us Pipeline Our Companies For Investors + Stock Information Events & Presentations Press Releases SEC Filings Annual Reports Corporate Governance Analyst Coverage Email Alerts Join Us Menu Close Press Release Roivant Provides Key Updates at 2026 Investor Day, Including Early Positive Data from PHactor Study, Completed Enrollment of Graves\u2019 Disease Program for IMVT-1402, and Path to 6+ New Launches by End of 2030 December 9, 2026 at 7:00 AM EST Early data from first five patients in PHactor (open-label study of mosliciguat on top of inhaled treprostinil) indicate combination is well-tolerated with pote ... ial for additive benefit in Pulmonary Vascular Resistance (PVR, ~59% mean reduction vs. baseline) and 6-minute walk distance (6MWD, ~39 meter mean improvement vs. baseline) at week 16; patients were on inhaled treprostinil for ~20 months prior to screening Phase 3 PHrontier study of mosliciguat in PH-ILD is underway and actively screening patients Investor Day Webcast Information Roivant will host an Investor Day in New York City at 8:00 a.m. ET on Wednesday, December 9, 2026. The event will be webcast f",
     "verified": true,
     "date_on_page": true
    },
@@ -1093,11 +1143,14 @@
   },
   "SOLV": {
    "hit": {
+    "claimed_date": null,
+    "claimed_type": "investor_day",
     "ticker": "SOLV",
     "title": "Solventum Corporation investor day - source page could not be read",
-    "url": "https://docs.publicnow.com/viewDoc?filename=242074%5CEXT%5C12009BA34B8EB2D7DF9076BB6835B83714DEECC2_D3A444E06324A2BD2AC228AF891717DF67727E71.PDF#page=2",
+    "url": "https://docs.publicnow.com/viewDoc?filename=242074%5CEXT%5C12009BA34B8EB2D7DF9076BB6835B83714DEECC2_D3A444E06324A2BD2AC228AF891717DF67727E71.PDF",
     "snippet": "",
     "score": 0.0,
+    "source_text": "",
     "verified": false,
     "date_on_page": false,
     "fetch_error": "HTTP 403"
@@ -1152,11 +1205,14 @@
   },
   "TAK": {
    "hit": {
+    "claimed_date": "2026-12-10",
+    "claimed_type": "capital_markets_day",
     "ticker": "TAK",
     "title": "Investor Events and Presentations | Takeda Pharmaceuticals",
     "url": "https://www.takeda.com/investors/events/",
     "snippet": "erences Annual Shareholders Meetings Annual Shareholders Meetings Retail Investor Events Retail Investor Events Earnings Announcement Meetings / IR Events / Broker Conferences <div id=\"earnings-announcement-meetings--ir-events--broker-conferences\">## Earnings Announcement Meetings / IR Events / Broker Conferences Upcoming Events FY2026 Past Events Capital Markets Day (6:30pm ~ EST on December 10, 2026) *Duration: Approximately 6.5 hours Presentation material will be posted at 5:30pm EST on December 10. (7:30am JST on December 11) Webcast Go to https://zoom.us/webinar/register/WN_7oJTFYB1TMKA9UeGZztJ_Q#/registration Add to Calendar Quarterly Results - Quarter 3 FY2026 (January 28, 2027) Quarterly Results - Quarter 4 FY2026 (May 13, 2027) ### Capital Markets Day (6:30pm ~ EST on December 10, 2026) *Duration: Approximately 6.5 hours Presentation material will be posted at 5:30pm EST on December 10. (7:30am JST on December 11) * [Webcast](https://zoom.us/webinar/register/WN_7oJTFYB1TMKA9UeGZztJ_Q#/registration) * [Add to Calendar](https://assets-dam.takeda.com/raw/upload/v1793934830/Global/Investor/events/2 ... terly-results-2024/) FY2024 (April 2024-March 2025) FY2024 (April 2024-March 2025) TD Cowen 45th Annual Health Care Conference (2:30-3:10pm EST on March 3, 2025) This event was closed. Quarterly Results - Quarter 3 FY2024 (January 30, 2025) Read more 43rd Annual J.P. Morgan ",
     "score": 1.0,
+    "source_text": "Investor Events and Presentations | Takeda Pharmaceuticals erences Annual Shareholders Meetings Annual Shareholders Meetings Retail Investor Events Retail Investor Events Earnings Announcement Meetings / IR Events / Broker Conferences <div id=\"earnings-announcement-meetings--ir-events--broker-conferences\">## Earnings Announcement Meetings / IR Events / Broker Conferences Upcoming Events FY2026 Past Events Capital Markets Day (6:30pm ~ EST on December 10, 2026) *Duration: Approximately 6.5 hours Presentation material will be posted at 5:30pm EST on December 10. (7:30am JST on December 11) Webcast Go to https://zoom.us/webinar/register/WN_7oJTFYB1TMKA9UeGZztJ_Q#/registration Add to Calendar Quarterly Results - Quarter 3 FY2026 (January 28, 2027) Quarterly Results - Quarter 4 FY2026 (May 13, 2027) ### Capital Markets Day (6:30pm ~ EST on December 10, 2026) *Duration: Approximately 6.5 hours Presentation material will be posted at 5:30pm EST on December 10. (7:30am JST on December 11) * [Webcast](https://zoom.us/webinar/register/WN_7oJTFYB1TMKA9UeGZztJ_Q#/registration) * [Add to Calendar](https://assets-dam.takeda.com/raw/upload/v1793934830/Global/Investor/events/2 ... terly-results-2024/) FY2024 (April 2024-March 2025) FY2024 (April 2024-March 2025) TD Cowen 45th Annual Health Care Conference (2:30-3:10pm EST on March 3, 2025) This event was closed. Quarterly Results - Quarter 3 FY2024 (January 30, 2025) Read more 43rd Annual J.P. Morgan ",
     "verified": true,
     "date_on_page": true
    },
@@ -1198,11 +1254,14 @@
   },
   "TRUP": {
    "hit": {
+    "claimed_date": "2027-03-01",
+    "claimed_type": "investor_day",
     "ticker": "TRUP",
-    "title": "TRUPANION, INC. Aktie kaufen oder nicht? TRUP Analyse & \u00dcbersicht",
-    "url": "https://aktien.guide/aktien/Trupanion-Inc-US8982021060",
-    "snippet": "so returning capital to shareholders through share repurchases. We're carrying real momentum into the fourth quarter, and we'll continue to invest with discipline in the opportunities that compound adjusted operating income, drive free cash flow and create lasting and durable shareholder value. Ahead of questions, I'd like to confirm that our next Investor Day will take place on March 1 in New York. The team and I look forward to sharing more on our progress and plans for the future. We'll post further details on our Investor Relations website shortly, and we hope to see many of you there. With that, let's open it up for questions. OO Operator [Operator Instructions] Our first question comes from Josh S ... onent to this, but where we start is with the vet, where we always start. So making sure that we have something that's meaningful for them and something they can articulate to their members and their clients in the process. So we'll provide a lot more information. We'll give updates. We just announced that at the New York venue, we'll be doing our Investor Day this time on the East Coast. We hope that we can have you there and answer any questions on Landspath and other initiatives that we've got rolling out. OO Operator And the next question comes from Wilma Burdis with Raymond James. WB Wilma Jackson Burdis analyst Just wanted to ask a little bit about how you're thinking ",
+    "title": "Trupanion (TRUP) Q3 2026 Earnings Call Transcript - AOL",
+    "url": "https://www.aol.com/articles/trupanion-trup-q3-2026-earnings-154831000.html",
+    "snippet": "rning capital to shareholders through share repurchases. We are carrying real momentum into the fourth quarter, and we will continue to invest with discipline in the opportunities that compound adjusted operating income drive free cash flow, and create lasting and durable shareholder value. Ahead of questions, I would like to confirm that our next Investor Day will take place on March 1st in New York. The team and I look forward to sharing more on our progress and plans for the future. We will post further details on our investor relations website shortly, and we hope to see many of you there. With that, let's open it up for questions. Operator: We will now begin the question and answer session. To ask ... ere we are where we start is with the vet, where we always start. So making sure that we have something that is meaningful for them and something they can articulate to their members and their clients in the process. So we will we will provide a lot more information. We will give updates. We just announced that the New York venue will be doing our Investor Day this time on the East Coast. We hope that we can have you there and answer any questions on Landspath and other initiatives that we have got rolling out. Thank you. Operator: Thank you. And the next question comes from Wilma Burdis with Raymond James. Please go ahead. Wilma Burdis: Just wanted to ask a little bit about ",
     "score": 1.0,
+    "source_text": "Trupanion (TRUP) Q3 2026 Earnings Call Transcript - AOL rning capital to shareholders through share repurchases. We are carrying real momentum into the fourth quarter, and we will continue to invest with discipline in the opportunities that compound adjusted operating income drive free cash flow, and create lasting and durable shareholder value. Ahead of questions, I would like to confirm that our next Investor Day will take place on March 1st in New York. The team and I look forward to sharing more on our progress and plans for the future. We will post further details on our investor relations website shortly, and we hope to see many of you there. With that, let's open it up for questions. Operator: We will now begin the question and answer session. To ask ... ere we are where we start is with the vet, where we always start. So making sure that we have something that is meaningful for them and something they can articulate to their members and their clients in the process. So we will we will provide a lot more information. We will give updates. We just announced that the New York venue will be doing our Investor Day this time on the East Coast. We hope that we can have you there and answer any questions on Landspath and other initiatives that we have got rolling out. Thank you. Operator: Thank you. And the next question comes from Wilma Burdis with Raymond James. Please go ahead. Wilma Burdis: Just wanted to ask a little bit about ",
     "verified": true,
     "date_on_page": false
    },
@@ -1240,7 +1299,21 @@
    "hit": null
   },
   "UNH": {
-   "hit": null
+   "hit": {
+    "claimed_date": null,
+    "claimed_type": "investor_day",
+    "ticker": "UNH",
+    "title": "UnitedHealth Group Inc investor day - source page could not be read",
+    "url": "https://prd.unitedhealthgroup.com/content/dam/UHG/PDF/investors/2025/unh-q3-2025-remarks.pdf",
+    "snippet": "",
+    "score": 0.0,
+    "source_text": "",
+    "verified": false,
+    "date_on_page": false,
+    "fetch_error": "DNSError: Failed to perform, curl: (6) Could not resolve host: prd.unitedhealthgroup.com. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+   },
+   "claimed_date": null,
+   "claimed_type": "investor_day"
   },
   "UPS": {
    "hit": null
@@ -1310,13 +1383,17 @@
   },
   "XRAY": {
    "hit": {
+    "claimed_date": null,
+    "claimed_type": "investor_day",
     "ticker": "XRAY",
-    "title": "Q1 2026 Dentsply Sirona Inc Earnings Call | AllMind Earnings",
-    "url": "https://allmind.ai/earnings/event/2896288",
-    "snippet": "Kevin Caliendo : Like, what are you most excited about, or where do you think you can return to the sort of market growth or presumably better than market growth, in what segment is fastest? Daniel Scavilla : Yeah, again, I'll refrain from giving segment by segment growth expectations. Something we have been working on, you know, there will be an investor day somewhere probably coming up towards the end of this year, beginning of next year. We'll do that along with the STRAT plan. I believe that this organization with the right structure and the right focus can grow at or above market over time. , you know, we need to work our way through that in 2026 and into 2027. That is certainly the target. You sa",
-    "score": 1.0,
-    "verified": true,
-    "date_on_page": false
+    "title": "DENTSPLY SIRONA Inc. investor day - source page could not be read",
+    "url": "https://www.roic.ai/quote/DY2.DE/transcripts/2026-year/1-quarter",
+    "snippet": "",
+    "score": 0.0,
+    "source_text": "",
+    "verified": false,
+    "date_on_page": false,
+    "fetch_error": "HTTP 404"
    },
    "claimed_date": null,
    "claimed_type": "investor_day"
