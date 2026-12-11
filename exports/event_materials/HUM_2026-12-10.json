@@ -45,6 +45,16 @@
       "source": "",
       "detail": "recording and slides on Fiscal.ai's event page",
       "checked": "2026-12-11"
+    },
+    {
+      "kind": "other",
+      "status": "filed",
+      "title": "Humana's own transcript of the day (company-issued)",
+      "url": "https://humana.gcs-web.com/static-files/b5150494-b9b7-4d18-bb04-8fc915be96c5",
+      "file": "HUM 2026-12-10 Investor Update transcript (Humana).pdf",
+      "source": "humana.gcs-web.com (company site)",
+      "detail": "",
+      "checked": "2026-12-11"
     }
   ],
   "takeaways": [
@@ -129,5 +139,10 @@
     "own_file": "HUM 2026-12-10 transcript (own, Whisper).txt",
     "ref_file": "HUM 2026 Investor Update transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://humana.gcs-web.com/events-and-presentations",
+    "found": "1 more document filed: Humana's own transcript of the day; the deck is the same file already filed"
   }
 }

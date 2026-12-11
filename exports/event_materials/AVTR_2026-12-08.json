@@ -147,5 +147,10 @@
     "own_file": "AVTR 2026-12-08 transcript (own, Whisper).txt",
     "ref_file": "AVTR 2026-12-08 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://ir.avantorsciences.com/feed/Event.svc/GetEventList",
+    "found": "the company calendar entry (read as its data feed) has the deck already filed and the webcast link already listed"
   }
 }

@@ -197,5 +197,10 @@
     "own_file": "LLY 2026-12-07 transcript (own, Whisper).txt",
     "ref_file": "LLY 2026-12-07 Innovation Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://lillyinnovationday2026.gcs-web.com/media/presentations",
+    "found": "the six session decks listed are the six already filed; webcast link already listed"
   }
 }

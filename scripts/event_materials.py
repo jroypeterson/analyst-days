@@ -221,7 +221,10 @@ def pending(tasks: list[dict], today: date, root: Path | None = None) -> list[di
             # and so does a transcript nobody has recorded at all.
             waiting = [o for o in m["materials"] if o["status"] == "not_posted"]
             no_transcript, no_own = not transcript_closed(m), not own_closed(m)
+            no_site = age <= WINDOW_DAYS and not m.get("site_check")
             if not waiting and not no_transcript and not no_own:
+                if no_site:
+                    out.append(dict(ev, overdue=False, checked_today=False, reason=SITE_REASON))
                 continue
             checks = [o["checked"] for o in waiting]
             for kind, missing in (("transcript", no_transcript), ("own_transcript", no_own)):
@@ -231,11 +234,30 @@ def pending(tasks: list[dict], today: date, root: Path | None = None) -> list[di
             owed = sorted({KIND_LABELS[o["kind"]].lower() for o in waiting if o["kind"] != "own_transcript"}
                           | ({"transcript"} if no_transcript else set()))
             parts = (["own transcript not made yet"] if no_own else []) + (
-                [f"{' and '.join(owed)} not posted yet"] if owed else [])
-            out.append(dict(ev, overdue=overdue, checked_today=min(checks) == today.isoformat(), reason=(
+                [f"{' and '.join(owed)} not posted yet"] if owed else []) + ([SITE_REASON] if no_site else [])
+            out.append(dict(ev, overdue=overdue,
+                            checked_today=not no_site and min(checks) == today.isoformat(), reason=(
                 f"no transcript of any kind {age} days after the event - make our own from the audio" if overdue
                 else f"{'; '.join(parts)} ({age} days after the event)")))
     return sorted(out, key=lambda e: (e["start"], e["ticker"]))
+
+
+# JP 2026-12-11: "You need to look at ROIV website. you should always check the website to
+# see if they have more documents than what is on fiscal.ai." (IDEXX's and Align's 2025
+# decks were only on the company sites.) An event stays on the list until the check is
+# RECORDED with what was found, so the rule cannot be skipped by forgetting it.
+SITE_REASON = "company website not checked for more documents"
+
+
+def record_site_check(m: dict, on: date, url: str, found: str) -> None:
+    if not url.lower().startswith(("http://", "https://")) or not found.strip():
+        raise SystemExit("a site check needs the page that was read (--url) and what was found (--found)")
+    m["site_check"] = {"checked": on.isoformat(), "url": url, "found": found.strip()}
+
+
+def site_line(m: dict) -> list[str]:
+    c = m.get("site_check")
+    return [f"- Company website: checked {c['checked']}, {c['found']} ([page]({c['url']}))"] if c else []
 
 
 def work_waiting(rows: list[dict]) -> bool:
@@ -475,6 +497,16 @@ def cmd_mark(args) -> int:
     return 0
 
 
+def cmd_site(args) -> int:
+    """Record that the company's own investor site was read for this event."""
+    ev = _find(args.ticker, args.date)
+    manifest = load_manifest(ev)
+    record_site_check(manifest, date.today(), args.url, args.found)
+    save_manifest(manifest)
+    refresh(ev, manifest)
+    return 0
+
+
 def clean_takeaways(lines: list[str]) -> list[str]:
     bullets = [ln.strip().lstrip("-*• ").strip() for ln in lines if ln.strip()]
     if len(bullets) != N_TAKEAWAYS:
@@ -707,7 +739,7 @@ def render_block(m: dict, today: date) -> str:
     body += ["", "Materials from the day"]
     if m.get("folder"):
         body.append(f"- Stored in: {m['folder']}")
-    body += material_lines(m, today)
+    body += material_lines(m, today) + site_line(m)
     return "\n".join(body) + "\n\n"
 
 
@@ -804,16 +836,20 @@ def main(argv=None) -> int:
         else:
             a.add_argument("--status", required=True, choices=["link", "not_posted", "none"])
             a.add_argument("--detail", default="")
+    w = sub.add_parser("site", help="record that the company's own investor site was read")
+    w.add_argument("ticker"); w.add_argument("date")
+    w.add_argument("--url", required=True, help="the company page that was read")
+    w.add_argument("--found", required=True, help='e.g. "nothing beyond the files above" or what was added')
     args = ap.parse_args(argv)
     if args.cmd in ("pending", "check"):
         rows = pending(_open_tasks(), date.today())
         for ev in rows:
             print(f"{ev['start']}  {ev['ticker']:6} {ev['task']['title']}: {ev['reason']}"
                   + ("" if not ev["checked_today"] else "  [looked today]"))
-        print(f"{len(rows)} held event(s) still owe takeaways or a transcript")
+        print(f"{len(rows)} held event(s) still owe takeaways, a transcript or a company-website check")
         return WORK_WAITING if (args.cmd == "check" and work_waiting(rows)) else 0
     return {"fetch": cmd_fetch, "takeaways": cmd_takeaways, "refresh": cmd_refresh,
-            "add": cmd_add, "mark": cmd_mark}[args.cmd](args)
+            "add": cmd_add, "mark": cmd_mark, "site": cmd_site}[args.cmd](args)
 
 
 if __name__ == "__main__":

@@ -133,5 +133,10 @@
     "own_file": "ROIV 2026-12-09 transcript (own, Whisper).txt",
     "ref_file": "ROIV 2026 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://investor.roivant.com/events/event-details/roivant-investor-day-2026",
+    "found": "same deck as filed (identical file); webcast replay only behind the event site's registration page, not opened"
   }
 }

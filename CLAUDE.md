@@ -219,6 +219,29 @@ strategic changes or updates or reiteration of what the strategy is."*
     2026-12-11: *"IDEXX 2025 does have a deck. Find it."* It was at
     `idexx.com/files/2025-08-14-idexx-investor-day.pdf`, linked from the company's
     past-events page; a web search for the event name plus "presentation pdf" found it).
+- **The company's own site is ALWAYS read, and the check is recorded** (JP 2026-12-11:
+  *"You need to look at ROIV website. you should always check the website to see if they
+  have more documents than what is on fiscal.ai."*). `python scripts/event_materials.py
+  site T DATE --url <page read> --found "<what was there>"` writes `site_check` into the
+  record and a `- Company website: checked ...` line on the task. **An event stays on
+  `pending` ("company website not checked for more documents") until that is recorded**,
+  for 21 days, even with every transcript filed. First sweep, 2026-12-11, nine December
+  events: four had more than Fiscal.ai. J&J's event microsite had 11 files (six session
+  decks, one-page overviews, infographic, agenda, speaker biographies; Fiscal.ai had one
+  deck); BD a market-outlook supplement; Takeda an all-slides file of 192 pages against
+  Fiscal.ai's 177; **Humana posts its own transcript of the day** (filed as kind `other`).
+  Roivant, IQVIA, Avantor, Alexandria and Lilly had nothing more. Where to look: the
+  events page and the event's own detail page; a separate event microsite when one is
+  linked; on Q4 sites the `Event.svc` and `Presentation.svc` feeds. Sites that answer 403
+  to curl (Roivant, Humana, Align, Lilly) open in Chrome, and `download` then fetches a
+  `/static-files/<id>` link. Compare a site deck with the filed one by hash before filing
+  it twice. A replay behind a registration form is noted, not registered for.
+- **Own transcript within 3 hours of the day ending** (JP 2026-12-11: *"we should do our
+  own transcript for ROIV if there isn't a transcript available within 3 hours after the
+  analyst day ends"*). If Fiscal.ai has no transcript by then, make ours from whatever
+  recording exists: Fiscal.ai's audio first, else the replay on the company's site. Not
+  timed by itself: nothing starts this job at hour 3, it runs when a session on JRazerP
+  runs the daily job, and the event's end time is not stored (only its date).
 - **Stock reaction and storage folder in the block** (JP 2026-12-09: *"include the stock
   reaction to the event on that day. Also include where the materials are stored"*).
   `Stock reaction (close to close)`: prior close to the close of the event's last day,

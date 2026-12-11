@@ -134,5 +134,10 @@
     "own_file": "ARE 2026-12-02 transcript (own, Whisper).txt",
     "ref_file": "ARE 2026-12-02 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://investor.are.com/feed/Presentation.svc/GetPresentationList",
+    "found": "the company's presentation list (read as its data feed) has one file for the day, the deck already filed; no event entry or webcast listed"
   }
 }

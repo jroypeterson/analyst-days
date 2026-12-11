@@ -147,5 +147,10 @@
     "own_file": "IQV 2026-12-01 transcript (own, Whisper).txt",
     "ref_file": "IQV 2026-12-01 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://ir.iqvia.com/feed/Event.svc/GetEventList",
+    "found": "the company calendar entry (read as its data feed) has one file, the deck already filed"
   }
 }

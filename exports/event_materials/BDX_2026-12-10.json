@@ -55,6 +55,16 @@
       "source": "",
       "detail": "recording and slides on Fiscal.ai's event page",
       "checked": "2026-12-11"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://d1io3yog0oux5.cloudfront.net/_f3c78c68e79118044941f44df19be7bc/bd/db/2420/24626/file/BD_InvestorDay26_SupplementalMarketView_vFINAL.pdf",
+      "file": "BD_InvestorDay26_SupplementalMarketView_vFINAL.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-11"
     }
   ],
   "takeaways": [
@@ -139,5 +149,10 @@
     "own_file": "BDX 2026-12-10 transcript (own, Whisper).txt",
     "ref_file": "BDX 2026 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://investors.bd.com/news-events/ir-calendar/detail/20261210-investor-day-2026",
+    "found": "1 more document filed (Market Opportunity Outlook supplement); deck and press release already filed"
   }
 }

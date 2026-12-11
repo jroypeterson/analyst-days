@@ -7,26 +7,6 @@
   "end": "2026-12-08",
   "materials": [
     {
-      "kind": "other",
-      "status": "link",
-      "title": "Microsite",
-      "url": "https://jnjbusinessreview.q4ir.com/home/default.aspx",
-      "file": "",
-      "source": "company calendar",
-      "detail": "",
-      "checked": "2026-12-08"
-    },
-    {
-      "kind": "press_release",
-      "status": "filed",
-      "title": "Press Release",
-      "url": "https://s203.q4cdn.com/636242992/files/doc_events/2026/Dec/08/Press-Release.pdf",
-      "file": "JNJ 2026 Johnson & Johnson 2026 Enterprise Business Review press release.pdf",
-      "source": "company",
-      "detail": "",
-      "checked": "2026-12-08"
-    },
-    {
       "kind": "press_release",
       "status": "link",
       "title": "8-K filed 2026-12-08 (Regulation FD, with exhibits)",
@@ -75,6 +55,136 @@
       "source": "own transcript (Whisper, Mac Studio)",
       "detail": "against Fiscal.ai's: word accuracy 92.8%, numbers found 94.1%, speakers right 46.9%",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "other",
+      "status": "link",
+      "title": "Microsite",
+      "url": "https://jnjbusinessreview.q4ir.com/home/default.aspx",
+      "file": "",
+      "source": "company calendar",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "press_release",
+      "status": "filed",
+      "title": "Press Release",
+      "url": "https://s203.q4cdn.com/636242992/files/doc_events/2026/Dec/08/Press-Release.pdf",
+      "file": "JNJ 2026 Johnson & Johnson 2026 Enterprise Business Review press release.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://s203.q4cdn.com/972069832/files/doc_document_list/2026/Dec/08/Enterprise-Overview-Presentation-9403db.pdf",
+      "file": "Enterprise-Overview-Presentation-9403db.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://s203.q4cdn.com/972069832/files/doc_document_list/2026/Dec/08/Financial-Outlook-Capital-Allocation-Presentation-a954d9.pdf",
+      "file": "Financial-Outlook-Capital-Allocation-Presentation-a954d9.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://s203.q4cdn.com/972069832/files/doc_document_list/2026/Dec/08/Innovative-Medicine-General-Session-Presentations-fcbeed.pdf",
+      "file": "Innovative-Medicine-General-Session-Presentations-fcbeed.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://s203.q4cdn.com/972069832/files/doc_document_list/2026/Dec/08/Innovative-Medicine-Focus-Rotation-Presentations-77eb39.pdf",
+      "file": "Innovative-Medicine-Focus-Rotation-Presentations-77eb39.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://s203.q4cdn.com/972069832/files/doc_document_list/2026/Dec/08/MedTech-General-Session-Presentations-68d42c.pdf",
+      "file": "MedTech-General-Session-Presentations-68d42c.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://s203.q4cdn.com/972069832/files/doc_document_list/2026/Dec/08/MedTech-Focus-Rotation-Presentations-25eada.pdf",
+      "file": "MedTech-Focus-Rotation-Presentations-25eada.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://s203.q4cdn.com/972069832/files/doc_document_list/2026/Dec/08/One-Page-Overviews-53e5af.pdf",
+      "file": "One-Page-Overviews-53e5af.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://s203.q4cdn.com/972069832/files/doc_document_list/2026/Dec/08/Enterprise-Business-Review-Infographic-8e635f.pdf",
+      "file": "Enterprise-Business-Review-Infographic-8e635f.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://s203.q4cdn.com/972069832/files/doc_downloads/2026/11/JJ_Enterprise_Business_Review_2026_Agenda_R6.pdf",
+      "file": "JJ_Enterprise_Business_Review_2026_Agenda_R6.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://s203.q4cdn.com/972069832/files/doc_downloads/2026/11/JJ_EBR_2026_General_Session_Speaker_Biographies_R5.pdf",
+      "file": "JJ_EBR_2026_General_Session_Speaker_Biographies_R5.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://s203.q4cdn.com/972069832/files/doc_downloads/2026/11/JJ_EBR_2026_Focus_Rotations_Speaker_Biographies_R5.pdf",
+      "file": "JJ_EBR_2026_Focus_Rotations_Speaker_Biographies_R5.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-11"
     }
   ],
   "takeaways": [
@@ -167,5 +277,10 @@
     "own_file": "JNJ 2026-12-08 transcript (own, Whisper).txt",
     "ref_file": "JNJ 2026-12-08 Enterprise Business Review transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://jnjbusinessreview.q4ir.com/home/default.aspx",
+    "found": "11 more documents filed (six session decks, one-page overviews, infographic, agenda, two speaker-biography files)"
   }
 }

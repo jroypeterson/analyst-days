@@ -1,5 +1,5 @@
 """scripts/event_materials.py: which events still owe work, and what the task says."""
-from datetime import date
+from datetime import date, timedelta
 
 import pytest
 
@@ -23,6 +23,13 @@ def _manifest(tmp_path, **over):
     return m
 
 
+def _site_done(tmp_path):
+    """The company-website check (JP 2026-12-11) already recorded, for tests about transcripts."""
+    m = _manifest(tmp_path)
+    em.record_site_check(m, D8, "https://ir.avantor.test/events", "nothing beyond the files above")
+    em.save_manifest(m, tmp_path)
+
+
 def test_pending_lists_only_held_events_without_takeaways(tmp_path):
     future = _task(BODY.replace("2026-12-08", "2026-12-20"), "t2")
     old = _task(BODY.replace("2026-12-08", "2026-11-01"), "t3")
@@ -42,6 +49,7 @@ def test_a_multi_day_event_waits_for_its_last_day(tmp_path):
 def test_takeaways_alone_do_not_close_an_event_a_transcript_does(tmp_path):
     """JP 2026-12-08: every day should have a transcript; none after a week means
     we make our own. So the event stays open until one is filed or ruled out."""
+    _site_done(tmp_path)
     waiting = em.pending([_task(DONE)], date(2026, 12, 10), tmp_path)
     assert waiting[0]["reason"] == "own transcript not made yet; transcript not posted yet (2 days after the event)"
     assert not waiting[0]["overdue"] and em.work_waiting(waiting)
@@ -133,6 +141,7 @@ def test_a_name_that_says_nothing_gets_ticker_year_and_event():
 
 
 def test_a_deck_recorded_as_not_posted_keeps_the_event_open_without_escalating(tmp_path):
+    _site_done(tmp_path)
     m = _manifest(tmp_path)
     em.record(m, "transcript", "filed", D8, file="t.txt")
     em.record(m, "own_transcript", "none", D8, detail="no recording")
@@ -240,6 +249,7 @@ def _talk(n, names=("Ann Lee", "Bo Ray")):
 
 
 def test_an_own_transcript_made_on_day_zero_keeps_the_event_open_only_for_fiscals(tmp_path):
+    _site_done(tmp_path)
     m = _manifest(tmp_path)
     em.record(m, "own_transcript", "filed", D8, file="own.txt", source="own transcript (Whisper, Mac Studio)")
     em.save_manifest(m, tmp_path)
@@ -317,6 +327,7 @@ def test_a_bare_foreign_ticker_gets_its_exchange_suffix_for_prices():
 
 
 def test_fiscals_transcript_alone_does_not_close_an_event_our_own_is_still_owed(tmp_path):
+    _site_done(tmp_path)
     m = _manifest(tmp_path)
     em.record(m, "transcript", "filed", D8, file="t.txt", source="Fiscal.ai (Quartr)")
     em.save_manifest(m, tmp_path)
@@ -380,3 +391,44 @@ def test_a_comp_on_file_does_not_make_a_day_with_no_close_yet_look_up_twice(tmp_
     early = lambda s, lo, hi: [c for c in PEER_CLOSES[s] if c[0] < "2026-12-08"]
     assert em.ensure_reaction(m, date(2026, 12, 8), early) and m["reaction"]["stock"] is None
     assert not em.ensure_reaction(m, date(2026, 12, 8), early)
+
+
+# --- the company's own site is always read (JP 2026-12-11) ------------------------------
+def _both_transcripts(tmp_path):
+    m = _manifest(tmp_path)
+    em.record(m, "transcript", "filed", D8, file="t.txt", source="Fiscal.ai (Quartr)")
+    em.record(m, "own_transcript", "filed", D8, file="own.txt")
+    em.save_manifest(m, tmp_path)
+    return m
+
+
+def test_an_event_with_everything_filed_stays_open_until_the_company_site_check_is_recorded(tmp_path):
+    m = _both_transcripts(tmp_path)
+    got = em.pending([_task(DONE)], date(2026, 12, 10), tmp_path)
+    assert [e["reason"] for e in got] == [em.SITE_REASON] and em.work_waiting(got)
+    em.record_site_check(m, date(2026, 12, 10), "https://ir.avantor.test/events", "nothing beyond the files above")
+    em.save_manifest(m, tmp_path)
+    assert em.pending([_task(DONE)], date(2026, 12, 10), tmp_path) == []
+    block = em.render_block(dict(m, takeaways=list("abcde"), takeaways_read="2026-12-08"), date(2026, 12, 10))
+    assert block.rstrip().endswith("- Company website: checked 2026-12-10, nothing beyond the files above "
+                                   "([page](https://ir.avantor.test/events))")
+
+
+def test_the_site_check_is_owed_beside_a_transcript_and_looking_for_the_transcript_does_not_quiet_it(tmp_path):
+    m = _manifest(tmp_path)
+    em.record(m, "transcript", "not_posted", date(2026, 12, 10))
+    em.record(m, "own_transcript", "filed", D8, file="own.txt")
+    em.save_manifest(m, tmp_path)
+    got = em.pending([_task(DONE)], date(2026, 12, 10), tmp_path)
+    assert got[0]["reason"] == f"transcript not posted yet; {em.SITE_REASON} (2 days after the event)"
+    assert not got[0]["checked_today"] and em.work_waiting(got)
+
+
+def test_a_site_check_needs_the_page_and_what_was_found_and_old_events_are_not_asked(tmp_path):
+    m = _both_transcripts(tmp_path)
+    for url, found in (("", "nothing"), ("ir.avantor.test", "nothing"), ("https://ir.avantor.test", "  ")):
+        with pytest.raises(SystemExit):
+            em.record_site_check(m, D8, url, found)
+    assert "site_check" not in m
+    assert em.pending([_task(DONE)], D8 + timedelta(days=em.WINDOW_DAYS), tmp_path) != []
+    assert em.pending([_task(DONE)], D8 + timedelta(days=em.WINDOW_DAYS + 1), tmp_path) == []

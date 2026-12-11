@@ -55,6 +55,16 @@
       "source": "",
       "detail": "recording and slides on Fiscal.ai's event page",
       "checked": "2026-12-11"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://assets-dam.takeda.com/image/upload/v1796905199/Global/Investor/events/2026/capital-markets-day/documents/cmd-2026-all-slides-en.pdf",
+      "file": "TAK 2026 Capital Markets Day all slides (takeda.com).pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-11"
     }
   ],
   "takeaways": [
@@ -127,5 +137,10 @@
     "own_file": "TAK 2026-12-10 transcript (own, Whisper).txt",
     "ref_file": "TAK 2026 Capital Markets Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://www.takeda.com/investors/events/",
+    "found": "1 more document filed: the company's all-slides file has 192 pages against 177 in Fiscal.ai's deck; six per-session files are parts of it and were not filed; video replay linked on the page"
   }
 }
