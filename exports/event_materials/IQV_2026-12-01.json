@@ -67,7 +67,7 @@
   "takeaways_read": "2026-12-08",
   "reaction": {
     "symbol": "IQV",
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "source": "Yahoo Finance daily closes",
     "stock": {
       "prev_day": "2026-11-30",
@@ -103,6 +103,20 @@
           "pct": -1.37,
           "next_day": "2026-12-02",
           "next_pct": 1.69
+        }
+      }
+    ],
+    "comps": [
+      {
+        "symbol": "ICLR",
+        "move": {
+          "prev_day": "2026-11-30",
+          "prev_close": 201.89,
+          "day": "2026-12-01",
+          "close": 204.69,
+          "pct": 1.39,
+          "next_day": "2026-12-02",
+          "next_pct": 3.33
         }
       }
     ]

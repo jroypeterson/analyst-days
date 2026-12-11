@@ -569,8 +569,24 @@ def _move(closes: list[tuple[str, float]], start: str, end: str) -> dict | None:
     return out
 
 
+# JP 2026-12-11: "include the relevant broad index that day as well as 1 key comp, if easy
+# to know. So for DGX I would want to know how LH did that day. For HUM ... UNH. for CAH
+# ... MCK or COR". The closest listed peers are a judgement, so they are a hand-kept file
+# (price-source symbols, at most two per company). No entry means no comp is printed.
+KEY_COMPS = MANIFEST_DIR / "_key_comps.json"
+MAX_COMPS = 2
+
+
+def key_comps(ticker: str, path: Path | None = None) -> list[str]:
+    try:
+        table = json.loads((path or KEY_COMPS).read_text(encoding="utf-8"))
+    except OSError:
+        return []
+    return [str(c) for c in table.get(ticker.upper(), [])][:MAX_COMPS]
+
+
 def stock_reaction(ticker: str, start: str, end: str, healthcare: bool, today: date,
-                   closes=_closes) -> dict:
+                   closes=_closes, comps: tuple | list = ()) -> dict:
     symbol = yahoo_symbol(ticker)
     lo, hi = date.fromisoformat(start) - timedelta(days=10), date.fromisoformat(end) + timedelta(days=8)
     # A bar dated today is the LAST TRADE while the market is open, not a close
@@ -580,6 +596,13 @@ def stock_reaction(ticker: str, start: str, end: str, healthcare: bool, today: d
            "stock": _move(done(symbol), start, end), "benchmarks": []}
     for bench, label in benchmarks(symbol, healthcare):
         out["benchmarks"].append({"symbol": bench, "label": label, "move": _move(done(bench), start, end)})
+    out["comps"] = []
+    for comp in comps:
+        try:
+            move = _move(done(comp), start, end)
+        except Exception:                        # a comp with no price history is said, not fatal
+            move = None
+        out["comps"].append({"symbol": comp, "move": move})
     return out
 
 
@@ -623,8 +646,12 @@ def reaction_lines(m: dict) -> list[str]:
         return [f"- no closing price for {r['symbol']} on {m['end']} yet (checked {r['checked']})"]
     def pct(v): return f"{v:+.1f}%"
     def versus(key):
-        return "".join(f"; {b['label']} {pct(b['move'][key])}" for b in r["benchmarks"]
-                       if b.get("move") and key in b["move"])
+        got = "".join(f"; {b['label']} {pct(b['move'][key])}" for b in r["benchmarks"]
+                      if b.get("move") and key in b["move"])
+        peers = [f"{c['symbol']} {pct(c['move'][key])}" if c.get("move") and key in c["move"]
+                 else (f"{c['symbol']} no price" if key == "pct" else "") for c in r.get("comps", [])]
+        peers = [x for x in peers if x]
+        return got + (f"; key comp{'s' if len(peers) > 1 else ''} {', '.join(peers)}" if peers else "")
     span = s["day"] if m["start"] == m["end"] else f"{m['start']} to {s['day']}"
     out = [f"- {span}: {m['ticker']} {pct(s['pct'])} (close {s['close']:,.2f} from {s['prev_close']:,.2f} "
            f"on {s['prev_day']}){versus('pct')}"]
@@ -637,14 +664,18 @@ def ensure_reaction(m: dict, today: date, closes=_closes) -> bool:
     """Look the move up once the event has ended, and again until the next trading
     day's close is in. True when the record changed."""
     r = m.get("reaction") or {}
-    if (r.get("stock") or {}).get("next_pct") is not None or date.fromisoformat(m["end"]) > today:
+    if date.fromisoformat(m["end"]) > today:
         return False
-    if r.get("checked") == today.isoformat():
+    comps = key_comps(m["ticker"])
+    # a comp added to the file later is looked up for an event already complete
+    comps_current = [c["symbol"] for c in r.get("comps", [])] == comps
+    if comps_current and ((r.get("stock") or {}).get("next_pct") is not None
+                          or r.get("checked") == today.isoformat()):
         return False
     try:
         row = _universe_row(m["ticker"])
         m["reaction"] = stock_reaction(price_ticker(m["ticker"], row), m["start"], m["end"],
-                                       row.get("YF Sector", "") == "Healthcare", today, closes)
+                                       row.get("YF Sector", "") == "Healthcare", today, closes, comps)
     except Exception as exc:                     # a price outage must not block the takeaways
         print(f"stock reaction not available for {m['ticker']}: {exc}", file=sys.stderr)
         return False

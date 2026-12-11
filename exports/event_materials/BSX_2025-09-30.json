@@ -57,7 +57,7 @@
   "takeaways_read": "2026-12-09",
   "reaction": {
     "symbol": "BSX",
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "source": "Yahoo Finance daily closes",
     "stock": {
       "prev_day": "2025-09-29",
@@ -93,6 +93,20 @@
           "pct": 2.41,
           "next_day": "2025-10-01",
           "next_pct": 3.09
+        }
+      }
+    ],
+    "comps": [
+      {
+        "symbol": "MDT",
+        "move": {
+          "prev_day": "2025-09-29",
+          "prev_close": 93.97,
+          "day": "2025-09-30",
+          "close": 95.24,
+          "pct": 1.35,
+          "next_day": "2025-10-01",
+          "next_pct": -0.45
         }
       }
     ]

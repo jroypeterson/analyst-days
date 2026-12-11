@@ -153,3 +153,5 @@ def _no_production_hand_task_registry(monkeypatch, tmp_path):
     test must not change its answer when JP's hand-made tasks are registered there."""
     from scripts import event_materials
     monkeypatch.setattr(event_materials, "HAND_TASKS", tmp_path / "no_hand_tasks.json")
+    # the same for the hand-kept key-comp file: a test's reaction must not gain a peer
+    monkeypatch.setattr(event_materials, "KEY_COMPS", tmp_path / "no_key_comps.json")

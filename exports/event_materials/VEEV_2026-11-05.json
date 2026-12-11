@@ -57,7 +57,7 @@
   "takeaways_read": "2026-12-09",
   "reaction": {
     "symbol": "VEEV",
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "source": "Yahoo Finance daily closes",
     "stock": {
       "prev_day": "2026-11-04",
@@ -93,6 +93,20 @@
           "pct": -2.5,
           "next_day": "2026-11-06",
           "next_pct": -0.06
+        }
+      }
+    ],
+    "comps": [
+      {
+        "symbol": "IQV",
+        "move": {
+          "prev_day": "2026-11-04",
+          "prev_close": 263.79,
+          "day": "2026-11-05",
+          "close": 264.88,
+          "pct": 0.41,
+          "next_day": "2026-11-06",
+          "next_pct": 2.62
         }
       }
     ]

@@ -57,7 +57,7 @@
   "takeaways_read": "2026-12-09",
   "reaction": {
     "symbol": "IDXX",
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "source": "Yahoo Finance daily closes",
     "stock": {
       "prev_day": "2026-08-12",
@@ -93,6 +93,20 @@
           "pct": -0.04,
           "next_day": "2026-08-14",
           "next_pct": -0.6
+        }
+      }
+    ],
+    "comps": [
+      {
+        "symbol": "ZTS",
+        "move": {
+          "prev_day": "2026-08-12",
+          "prev_close": 73.54,
+          "day": "2026-08-13",
+          "close": 75.84,
+          "pct": 3.13,
+          "next_day": "2026-08-14",
+          "next_pct": -2.7
         }
       }
     ]

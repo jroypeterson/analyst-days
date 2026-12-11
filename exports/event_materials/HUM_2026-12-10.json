@@ -89,6 +89,18 @@
           "pct": -2.27
         }
       }
+    ],
+    "comps": [
+      {
+        "symbol": "UNH",
+        "move": {
+          "prev_day": "2026-12-09",
+          "prev_close": 359.68,
+          "day": "2026-12-10",
+          "close": 346.02,
+          "pct": -3.8
+        }
+      }
     ]
   },
   "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\HUM_Humana\\Company Docs",

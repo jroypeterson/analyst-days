@@ -125,3 +125,15 @@ def test_the_reading_view_saved_before_time_stamps_is_still_a_reference():
     got = tq.parse(text)
     assert [(b["speaker"], b["text"][:12]) for b in got] == [("Kerri Joseph", "Thank you. G"), ("Kerri Joseph", "Second parag"),
         ("Ari Bousbib", "Good morning"), ("Analyst", "A question w")]
+
+
+def test_mlx_audio_json_is_read_as_timed_segments_and_empty_ones_are_dropped():
+    text = '{"text": "x", "segments": [{"text": " Hello  there. ", "start": 0.0, "end": 33.7}, {"text": "", "start": 34, "end": 35}, {"text": "After the hour.", "start": 3605.4, "end": 3609.9}]}'
+    assert tb.parse_mlxaudio(text) == [(0, 33, "Hello there."), (3605, 3609, "After the hour.")]
+
+
+def test_the_mlx_audio_command_asks_cohere_for_a_clean_transcript_and_removes_its_copy():
+    cmd = tb.engine_command("mlxaudio", "mlx-community/cohere-transcribe-2.0-bf16", "run.cohere-transcribe-2.0-bf16.json")
+    assert "--output-path run.cohere-transcribe-2.0-bf16 --format json" in cmd
+    assert "'{\"transcript_mode\": \"clean\"}'" in cmd and "rm -f bench16k.wav" in cmd
+    assert "transcript_mode" not in tb.engine_command("mlxaudio", "mlx-community/Qwen3-ASR-1.7B-bf16", "run.q.json")

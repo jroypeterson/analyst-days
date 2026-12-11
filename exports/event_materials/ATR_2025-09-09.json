@@ -57,7 +57,7 @@
   "takeaways_read": "2026-12-09",
   "reaction": {
     "symbol": "ATR",
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "source": "Yahoo Finance daily closes",
     "stock": {
       "prev_day": "2025-09-08",
@@ -93,6 +93,20 @@
           "pct": 0.54,
           "next_day": "2025-09-10",
           "next_pct": -0.91
+        }
+      }
+    ],
+    "comps": [
+      {
+        "symbol": "WST",
+        "move": {
+          "prev_day": "2025-09-08",
+          "prev_close": 253.15,
+          "day": "2025-09-09",
+          "close": 252.04,
+          "pct": -0.44,
+          "next_day": "2025-09-10",
+          "next_pct": 1.26
         }
       }
     ]

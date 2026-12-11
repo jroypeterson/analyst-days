@@ -117,7 +117,7 @@
   "takeaways_read": "2026-12-08",
   "reaction": {
     "symbol": "LLY",
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "source": "Yahoo Finance daily closes",
     "stock": {
       "prev_day": "2026-12-04",
@@ -153,6 +153,20 @@
           "pct": -0.02,
           "next_day": "2026-12-08",
           "next_pct": -0.13
+        }
+      }
+    ],
+    "comps": [
+      {
+        "symbol": "NVO",
+        "move": {
+          "prev_day": "2026-12-04",
+          "prev_close": 41.23,
+          "day": "2026-12-07",
+          "close": 40.91,
+          "pct": -0.78,
+          "next_day": "2026-12-08",
+          "next_pct": -0.42
         }
       }
     ]

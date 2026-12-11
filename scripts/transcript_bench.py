@@ -3,6 +3,7 @@
     python scripts/transcript_bench.py list                          # recordings that can be used
     python scripts/transcript_bench.py run --engine whisper --model mlx-community/whisper-large-v3-mlx [--events T_DATE ...]
     python scripts/transcript_bench.py run --engine parakeet --model mlx-community/parakeet-tdt-0.6b-v3
+    python scripts/transcript_bench.py run --engine mlxaudio --model mlx-community/cohere-transcribe-2.0-bf16
     python scripts/transcript_quality.py report                      # every model side by side
 
 JP 2026-12-09: "at some cadence it would be good to see if there is a newer model or
@@ -58,6 +59,23 @@ def parse_srt(text: str) -> list[tuple[int, int, str]]:
     return rows
 
 
+def parse_mlxaudio(text: str) -> list[tuple[int, int, str]]:
+    """mlx-audio's `--format json`: {"text": ..., "segments": [{"text", "start", "end"}]}."""
+    rows = []
+    for seg in json.loads(text).get("segments", []):
+        body = " ".join(str(seg.get("text", "")).split())
+        if body:
+            a = int(float(seg.get("start") or 0))
+            rows.append((a, max(a, int(float(seg.get("end") or a))), body))
+    return rows
+
+
+# mlx-audio (installed 2026-12-11 from GitHub into its own environment on the Mac, because
+# Cohere Transcribe 2 support was merged on 2026-12-07 and was not in a released version).
+MLXAUDIO_PYTHON = "$HOME/work/event_transcribe/venv_mlxaudio/bin/python"
+ENGINE_LABELS = {"whisper": "Whisper", "parakeet": "Parakeet", "mlxaudio": "mlx-audio"}
+
+
 def references() -> dict:
     """event folder name -> path of the Fiscal.ai transcript filed for it."""
     out = {}
@@ -82,13 +100,22 @@ def engine_command(engine: str, model: str, out: str, prompt: str = "") -> str:
     if engine == "parakeet":
         return (f"parakeet-mlx audio.bin --model {q(model)} --output-format srt --output-dir . "
                 f"--output-template {q(out[:-4])} > {q(out)}.stdout 2>&1")
+    if engine == "mlxaudio":
+        # It reads by file extension, and the recording is kept as audio.bin: hand it a
+        # 16 kHz mono copy and remove the copy afterwards (0.8 GB for a 7-hour day).
+        kwargs = ' --gen-kwargs \'{"transcript_mode": "clean"}\'' if "cohere" in model.lower() else ""
+        return (f"ffmpeg -loglevel error -y -i audio.bin -ar 16000 -ac 1 bench16k.wav && "
+                f"{MLXAUDIO_PYTHON} -m mlx_audio.stt.generate --model {q(model)} --audio bench16k.wav "
+                f"--output-path {q(out[:-5])} --format json --language en{kwargs} > {q(out)}.stdout 2>&1; "
+                f"rc=$?; rm -f bench16k.wav; test $rc -eq 0")
     raise SystemExit(f"unknown engine: {engine}")
 
 
 def run_one(event: str, engine: str, model: str, ref: Path, force: bool = False, prompt: str = "") -> dict:
     q = shlex.quote
     folder = f"{ta.REMOTE_ROOT}/{event}"
-    out = ta.log_name(model) if engine == "whisper" else f"run.{ta.model_slug(model)}.srt"
+    out = ta.log_name(model) if engine == "whisper" else \
+        f"run.{ta.model_slug(model)}.{'json' if engine == 'mlxaudio' else 'srt'}"
     if prompt:
         out = f"run.{ta.model_slug(model)}.prompted.log"
     have = ta.ssh(f"cat {q(folder)}/{q(out)}.seconds 2>/dev/null", check=False).strip()
@@ -98,14 +125,14 @@ def run_one(event: str, engine: str, model: str, ref: Path, force: bool = False,
                f"echo $(( $(date +%s) - s )) > {q(out)}.seconds")
         have = ta.ssh(f"cat {q(folder)}/{q(out)}.seconds").strip()
     text = ta.ssh(f"cat {q(folder)}/{q(out)}", timeout=600)
-    segs = ta.parse_segments(text) if engine == "whisper" else parse_srt(text)
+    segs = {"whisper": ta.parse_segments, "parakeet": parse_srt, "mlxaudio": parse_mlxaudio}[engine](text)
     if len(segs) < 20:
         raise SystemExit(f"{event}: only {len(segs)} lines from {model}")
     hours = float(ta.ssh(f"cat {q(folder)}/duration.txt").split()[0]) / 3600
     diar = json.loads(ta.ssh(f"cat {q(folder)}/speakers.json 2>/dev/null", check=False) or "{}")
     blocks, how = ta.build(segs, diar, {})
     ticker, day = event.rsplit("_", 1)
-    label = "Whisper" if engine == "whisper" else "Parakeet"
+    label = ENGINE_LABELS[engine]
     return {"scored": date.today().isoformat(), "ticker": ticker, "event_date": day,
             "reference": "Fiscal.ai (Quartr)",
             "made_by": f"{label} ({model}{', prompted with names and carrying context' if prompt else ''}) "
@@ -119,7 +146,7 @@ def main(argv=None) -> int:
     sub = ap.add_subparsers(dest="cmd", required=True)
     sub.add_parser("list")
     r = sub.add_parser("run")
-    r.add_argument("--engine", required=True, choices=["whisper", "parakeet"])
+    r.add_argument("--engine", required=True, choices=sorted(ENGINE_LABELS))
     r.add_argument("--model", required=True)
     r.add_argument("--events", nargs="*", default=list(DEFAULT_SET))
     r.add_argument("--prompt", nargs="*", default=[], metavar="EVENT=TEXT",

@@ -88,14 +88,16 @@
   "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\JNJ_Johnson & Johnson\\Company Docs",
   "reaction": {
     "symbol": "JNJ",
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "source": "Yahoo Finance daily closes",
     "stock": {
       "prev_day": "2026-12-07",
       "prev_close": 267.91,
       "day": "2026-12-08",
       "close": 267.84,
-      "pct": -0.03
+      "pct": -0.03,
+      "next_day": "2026-12-09",
+      "next_pct": -0.47
     },
     "benchmarks": [
       {
@@ -106,7 +108,9 @@
           "prev_close": 7222.54,
           "day": "2026-12-08",
           "close": 7257.0801,
-          "pct": 0.48
+          "pct": 0.48,
+          "next_day": "2026-12-09",
+          "next_pct": 0.01
         }
       },
       {
@@ -117,7 +121,23 @@
           "prev_close": 185.34,
           "day": "2026-12-08",
           "close": 185.1,
-          "pct": -0.13
+          "pct": -0.13,
+          "next_day": "2026-12-09",
+          "next_pct": -0.7
+        }
+      }
+    ],
+    "comps": [
+      {
+        "symbol": "ABT",
+        "move": {
+          "prev_day": "2026-12-07",
+          "prev_close": 106.47,
+          "day": "2026-12-08",
+          "close": 107.67,
+          "pct": 1.13,
+          "next_day": "2026-12-09",
+          "next_pct": -2.41
         }
       }
     ]

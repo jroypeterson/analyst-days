@@ -57,7 +57,7 @@
   "takeaways_read": "2026-12-09",
   "reaction": {
     "symbol": "HUM",
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "source": "Yahoo Finance daily closes",
     "stock": {
       "prev_day": "2025-06-13",
@@ -93,6 +93,20 @@
           "pct": -0.31,
           "next_day": "2025-06-17",
           "next_pct": -1.65
+        }
+      }
+    ],
+    "comps": [
+      {
+        "symbol": "UNH",
+        "move": {
+          "prev_day": "2025-06-13",
+          "prev_close": 313.53,
+          "day": "2025-06-16",
+          "close": 307.66,
+          "pct": -1.87,
+          "next_day": "2025-06-17",
+          "next_pct": 0.39
         }
       }
     ]

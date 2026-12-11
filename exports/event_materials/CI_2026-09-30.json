@@ -57,7 +57,7 @@
   "takeaways_read": "2026-12-09",
   "reaction": {
     "symbol": "CI",
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "source": "Yahoo Finance daily closes",
     "stock": {
       "prev_day": "2026-09-29",
@@ -93,6 +93,20 @@
           "pct": -1.35,
           "next_day": "2026-10-01",
           "next_pct": -1.32
+        }
+      }
+    ],
+    "comps": [
+      {
+        "symbol": "ELV",
+        "move": {
+          "prev_day": "2026-09-29",
+          "prev_close": 392.73,
+          "day": "2026-09-30",
+          "close": 388.82,
+          "pct": -1.0,
+          "next_day": "2026-10-01",
+          "next_pct": -1.84
         }
       }
     ]

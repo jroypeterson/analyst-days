@@ -35,10 +35,20 @@
       "source": "own transcript (Whisper, Mac Studio)",
       "detail": "against Fiscal.ai's: word accuracy 93.4%, numbers found 90.8%",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://investor.aligntech.com/static-files/b5b3da14-f0cb-46ba-bfe1-cd3878ea6200",
+      "file": "ALGN 2025 Investor Day Presentations_website.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-11"
     }
   ],
   "takeaways": [
-    "Align's 2026-2028 framework is 5%-15% growth in both revenue and clear aligner volume, assuming the macro environment does not improve, with gross margin \"in the future\" above 73% and operating margin of about 25% as the long-term aim; the speakers do not call these new, raised or lowered, and no number was spoken for the 2029 column of the outlook slide (transcript 03:15:42, 03:21:25, 03:22:51, 03:34:04, 03:34:19).",
+    "Align's 2026-2028 framework is 5%-15% growth in both revenue and clear aligner volume, assuming the macro environment does not improve, with gross margin \"in the future\" above 73% and operating margin of about 25% as the long-term aim; the speakers do not call these new, raised or lowered, and the outlook slide's 2029+ column shows growth above 15% for both, a figure not spoken on the day (deck p.188; transcript 03:15:42, 03:21:25, 03:22:51, 03:34:04, 03:34:19).",
     "Growth algorithm: more submitting doctors times higher utilization drives volume, then revenue, profit and free cash flow; average selling price (ASP) is expected down \"a couple of points\" over 2026-2028 on mix, offset by productivity on a roughly $1 billion manufacturing cost base and operating expense leverage, lifting revenue growth plus operating margin (Rule of 40) from 26%-28% in 2025 to 28%-40% in 2026-2028 (transcript 03:17:00, 03:22:08, 03:24:17, 03:25:52, 03:34:19).",
     "2025 guidance was \"officially\" reiterated: revenue growth 3.5%-5.5%, clear aligner volume up about 5%, operating margin 22.5% (70 basis points above 2024), capital expenditure $100-$150 million and tariffs of about $1 million a month; growth should exit 2025 a little above mid-single digits year over year, and direct 3D-printed products dilute margin in 2025 and 2026 before scaling in 2027 (transcript 03:14:57, 03:20:05, 03:21:25, 03:32:49, 03:35:49, 03:36:50).",
     "Strategy is a restatement: make tooth movement the standard of care by converting wires and brackets (22 million orthodontic case starts a year, about 10% share) through scanners, software and direct 3D printing; cash funds the business, level capital expenditure and occasional cash acquisitions (exocad, Cubicure), the rest is returned through buybacks, with a $1 billion repurchase announced that day and shares down from about 82-83 million to 73-74 million (transcript 00:35:39, 03:26:38, 03:27:20, 03:57:21, 03:58:06).",
@@ -47,7 +57,7 @@
   "takeaways_read": "2026-12-09",
   "reaction": {
     "symbol": "ALGN",
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "source": "Yahoo Finance daily closes",
     "stock": {
       "prev_day": "2025-05-05",
@@ -83,6 +93,20 @@
           "pct": -2.76,
           "next_day": "2025-05-07",
           "next_pct": 0.77
+        }
+      }
+    ],
+    "comps": [
+      {
+        "symbol": "NVST",
+        "move": {
+          "prev_day": "2025-05-05",
+          "prev_close": 16.97,
+          "day": "2025-05-06",
+          "close": 16.39,
+          "pct": -3.42,
+          "next_day": "2025-05-07",
+          "next_pct": 2.75
         }
       }
     ]

@@ -67,7 +67,7 @@
   "takeaways_read": "2026-12-09",
   "reaction": {
     "symbol": "CAH",
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "source": "Yahoo Finance daily closes",
     "stock": {
       "prev_day": "2025-06-11",
@@ -103,6 +103,32 @@
           "pct": 0.78,
           "next_day": "2025-06-13",
           "next_pct": -0.5
+        }
+      }
+    ],
+    "comps": [
+      {
+        "symbol": "MCK",
+        "move": {
+          "prev_day": "2025-06-11",
+          "prev_close": 717.76,
+          "day": "2025-06-12",
+          "close": 730.8,
+          "pct": 1.82,
+          "next_day": "2025-06-13",
+          "next_pct": -0.36
+        }
+      },
+      {
+        "symbol": "COR",
+        "move": {
+          "prev_day": "2025-06-11",
+          "prev_close": 286.64,
+          "day": "2025-06-12",
+          "close": 295.04,
+          "pct": 2.93,
+          "next_day": "2025-06-13",
+          "next_pct": 0.17
         }
       }
     ]

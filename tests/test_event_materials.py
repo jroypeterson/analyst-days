@@ -323,3 +323,60 @@ def test_fiscals_transcript_alone_does_not_close_an_event_our_own_is_still_owed(
     got = em.pending([_task(DONE)], date(2026, 12, 9), tmp_path)
     assert [e["reason"] for e in got] == ["own transcript not made yet (1 days after the event)"]
     assert em.work_waiting(got)
+
+
+# --- key comp beside the stock (JP 2026-12-11) -----------------------------------------
+PEER_CLOSES = dict(CLOSES, TMO=[("2026-12-07", 200.0), ("2026-12-08", 204.0), ("2026-12-09", 201.96)],
+                   DHR=[("2026-12-07", 100.0), ("2026-12-08", 97.0), ("2026-12-09", 97.0)])
+
+
+def test_the_key_comp_is_printed_after_the_indexes_on_both_days():
+    r = em.stock_reaction("AVTR", "2026-12-08", "2026-12-08", True, date(2026, 12, 10),
+                          lambda s, lo, hi: PEER_CLOSES[s], ["TMO", "DHR"])
+    m = {"ticker": "AVTR", "start": "2026-12-08", "end": "2026-12-08", "reaction": r}
+    assert em.reaction_lines(m) == [
+        "- 2026-12-08: AVTR -10.0% (close 9.00 from 10.00 on 2026-12-07); S&P 500 +1.0%; healthcare (XLV) -2.0%; key comps TMO +2.0%, DHR -3.0%",
+        "- Next trading day 2026-12-09: AVTR +10.0%; S&P 500 +0.0%; healthcare (XLV) +1.0%; key comps TMO -1.0%, DHR +0.0%"]
+
+
+def test_a_comp_with_no_price_is_said_and_does_not_lose_the_stock_move():
+    def closes(s, lo, hi):
+        if s == "GONE":
+            raise RuntimeError("delisted")
+        return PEER_CLOSES[s]
+    r = em.stock_reaction("AVTR", "2026-12-08", "2026-12-08", False, date(2026, 12, 10), closes, ["GONE"])
+    m = {"ticker": "AVTR", "start": "2026-12-08", "end": "2026-12-08", "reaction": r}
+    assert em.reaction_lines(m) == [
+        "- 2026-12-08: AVTR -10.0% (close 9.00 from 10.00 on 2026-12-07); S&P 500 +1.0%; key comp GONE no price",
+        "- Next trading day 2026-12-09: AVTR +10.0%; S&P 500 +0.0%"]
+
+
+def test_key_comps_come_from_the_hand_kept_file_at_most_two_and_none_when_unlisted(tmp_path):
+    f = tmp_path / "comps.json"
+    f.write_text('{"CAH": ["MCK", "COR", "ABC"], "DGX": ["LH"]}', encoding="utf-8")
+    assert em.key_comps("cah", f) == ["MCK", "COR"] and em.key_comps("DGX", f) == ["LH"]
+    assert em.key_comps("ROIV", f) == [] and em.key_comps("DGX", tmp_path / "absent.json") == []
+
+
+def test_a_comp_added_later_is_looked_up_once_for_an_event_already_complete(tmp_path, monkeypatch):
+    m = _manifest(tmp_path)
+    closes = lambda s, lo, hi: PEER_CLOSES[s]
+    assert em.ensure_reaction(m, date(2026, 12, 10), closes) and m["reaction"]["comps"] == []
+    assert not em.ensure_reaction(m, date(2026, 12, 11), closes)
+    f = tmp_path / "comps.json"
+    f.write_text('{"AVTR": ["TMO"]}', encoding="utf-8")
+    monkeypatch.setattr(em, "KEY_COMPS", f)
+    assert em.ensure_reaction(m, date(2026, 12, 11), closes)
+    assert m["reaction"]["comps"][0]["move"]["pct"] == 2.0
+    assert not em.ensure_reaction(m, date(2026, 12, 11), closes)           # and then it stops
+    assert not em.ensure_reaction(m, date(2026, 12, 12), closes)
+
+
+def test_a_comp_on_file_does_not_make_a_day_with_no_close_yet_look_up_twice(tmp_path, monkeypatch):
+    f = tmp_path / "comps.json"
+    f.write_text('{"AVTR": ["TMO"]}', encoding="utf-8")
+    monkeypatch.setattr(em, "KEY_COMPS", f)
+    m = _manifest(tmp_path)
+    early = lambda s, lo, hi: [c for c in PEER_CLOSES[s] if c[0] < "2026-12-08"]
+    assert em.ensure_reaction(m, date(2026, 12, 8), early) and m["reaction"]["stock"] is None
+    assert not em.ensure_reaction(m, date(2026, 12, 8), early)

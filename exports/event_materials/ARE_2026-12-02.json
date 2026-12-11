@@ -67,7 +67,7 @@
   "takeaways_read": "2026-12-08",
   "reaction": {
     "symbol": "ARE",
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "source": "Yahoo Finance daily closes",
     "stock": {
       "prev_day": "2026-12-01",
@@ -90,6 +90,20 @@
           "pct": -0.04,
           "next_day": "2026-12-03",
           "next_pct": 0.06
+        }
+      }
+    ],
+    "comps": [
+      {
+        "symbol": "DOC",
+        "move": {
+          "prev_day": "2026-12-01",
+          "prev_close": 20.31,
+          "day": "2026-12-02",
+          "close": 20.51,
+          "pct": 0.98,
+          "next_day": "2026-12-03",
+          "next_pct": 0.2
         }
       }
     ]

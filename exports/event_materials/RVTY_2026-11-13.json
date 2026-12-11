@@ -57,7 +57,7 @@
   "takeaways_read": "2026-12-09",
   "reaction": {
     "symbol": "RVTY",
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "source": "Yahoo Finance daily closes",
     "stock": {
       "prev_day": "2026-11-12",
@@ -93,6 +93,20 @@
           "pct": 0.54,
           "next_day": "2026-11-16",
           "next_pct": -0.51
+        }
+      }
+    ],
+    "comps": [
+      {
+        "symbol": "A",
+        "move": {
+          "prev_day": "2026-11-12",
+          "prev_close": 173.01,
+          "day": "2026-11-13",
+          "close": 173.96,
+          "pct": 0.55,
+          "next_day": "2026-11-16",
+          "next_pct": -0.6
         }
       }
     ]

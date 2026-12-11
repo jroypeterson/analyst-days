@@ -57,7 +57,7 @@
   "takeaways_read": "2026-12-09",
   "reaction": {
     "symbol": "PODD",
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "source": "Yahoo Finance daily closes",
     "stock": {
       "prev_day": "2025-11-19",
@@ -93,6 +93,20 @@
           "pct": -0.6,
           "next_day": "2025-11-21",
           "next_pct": 2.11
+        }
+      }
+    ],
+    "comps": [
+      {
+        "symbol": "TNDM",
+        "move": {
+          "prev_day": "2025-11-19",
+          "prev_close": 18.74,
+          "day": "2025-11-20",
+          "close": 19.5,
+          "pct": 4.06,
+          "next_day": "2025-11-21",
+          "next_pct": 9.13
         }
       }
     ]

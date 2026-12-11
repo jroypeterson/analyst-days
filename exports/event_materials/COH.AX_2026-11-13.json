@@ -57,7 +57,7 @@
   "takeaways_read": "2026-12-09",
   "reaction": {
     "symbol": "COH.AX",
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "source": "Yahoo Finance daily closes",
     "stock": {
       "prev_day": "2026-11-12",
@@ -80,6 +80,20 @@
           "pct": -0.71,
           "next_day": "2026-11-16",
           "next_pct": -0.41
+        }
+      }
+    ],
+    "comps": [
+      {
+        "symbol": "SOON.SW",
+        "move": {
+          "prev_day": "2026-11-12",
+          "prev_close": 278.0,
+          "day": "2026-11-13",
+          "close": 286.2,
+          "pct": 2.95,
+          "next_day": "2026-11-16",
+          "next_pct": 0.91
         }
       }
     ]

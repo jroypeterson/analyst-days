@@ -195,7 +195,16 @@ strategic changes or updates or reiteration of what the strategy is."*
     only, or holding two people, is left unnamed by rule. First model test, five events:
     whisper-large-v3-turbo 95.3% / 96.3% numbers at 0.55 min per hour; whisper-large-v3
     95.4% / 96.1% at 1.59; parakeet-tdt-0.6b-v3 91.5% / 92.3% at 0.56. Turbo stays.
-    Not yet tried: cohere-transcribe-2.0 and Qwen3-ASR (each needs its own runner).
+    Second model test, 2026-12-11, same five events (JP: *"try and download the new
+    software"*), both through the mlx-audio library (new `--engine mlxaudio`; installed from
+    GitHub into `~/work/event_transcribe/venv_mlxaudio` on the Mac because Cohere support
+    was merged 2026-12-07 and not yet released): **cohere-transcribe-2.0** (released
+    2026-12-07) 95.4% words / 94.6% numbers at 0.48 min per hour: level with turbo on words,
+    1.7 points worse on numbers, so turbo stays. It was better on Waystar (97.0% vs 96.1%)
+    and worse on numbers on all five. **Qwen3-ASR-1.7B** failed in this runner: 19.7% words,
+    5.83 min per hour; on three of the five long recordings its output filled with repeated
+    text (Waystar scored below zero). That is a verdict on the mlx-audio port on multi-hour
+    audio, not on the model; Revvity and Veeva, where it did not loop, gave 91-94%.
   - A transcript saved from Fiscal.ai's reading view on 2026-12-08 (AVTR, IQV, ARE, LLY) has
     names and paragraphs but no time stamps; `parse_article` reads it as a reference.
     IQVIA's 90.3% is against that form.
@@ -205,7 +214,11 @@ strategic changes or updates or reiteration of what the strategy is."*
     day held (SOLV 2025-03-20, ESTA 2025-06-12, PODD 2025-11-20); the block uses the day
     held and his due date is left alone.
   - Fiscal.ai's file for an event can be the wrong year's: its "2025" IDEXX deck is dated
-    August 15, 2024. Check the deck's own date before filing.
+    August 15, 2024. Check the deck's own date before filing, and **when Fiscal.ai's deck is
+    wrong or missing, look on the company's own site before recording "none"** (JP
+    2026-12-11: *"IDEXX 2025 does have a deck. Find it."* It was at
+    `idexx.com/files/2025-08-14-idexx-investor-day.pdf`, linked from the company's
+    past-events page; a web search for the event name plus "presentation pdf" found it).
 - **Stock reaction and storage folder in the block** (JP 2026-12-09: *"include the stock
   reaction to the event on that day. Also include where the materials are stored"*).
   `Stock reaction (close to close)`: prior close to the close of the event's last day,
@@ -214,6 +227,15 @@ strategic changes or updates or reiteration of what the strategy is."*
   dated today is a live price and is ignored. Looked up by `refresh` once the day has
   ended and again until the next day's close is in. `- Stored in:` is the first line
   under `Materials from the day`.
+  - **Key comp beside the indexes** (JP 2026-12-11: *"include the relevant broad index that
+    day as well as 1 key comp, if easy to know. So for DGX I would want to know how LH did
+    that day. For HUM ... UNH. for CAH ... MCK or COR"*). The closest listed peers are a
+    judgement, so they are hand-kept in `exports/event_materials/_key_comps.json`
+    (`"DGX": ["LH"]`, price-source symbols, at most two are used). The line ends
+    `; key comp LH +0.0%`. No entry prints no comp (on 2026-12-11: ATRC, ESTA, ROIV, SOLV,
+    TAK, WAY, MDT have none). **When a new company's day is processed, add its comp to the
+    file**; a comp added later is looked up on the next `refresh`, also for an event already
+    complete. The picks other than JP's three examples are Claude's and are his to change.
 - **Older events still on the list** (JP 2026-12-09: *"make the historical events
   updated as well that are still in there. So from the last year"*): done 2026-12-09
   for IDXX, WAY, CI, VEEV, RVTY, COH.AX and AFRM. A task in the pre-2026-10-04 format

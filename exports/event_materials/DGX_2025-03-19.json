@@ -57,7 +57,7 @@
   "takeaways_read": "2026-12-09",
   "reaction": {
     "symbol": "DGX",
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "source": "Yahoo Finance daily closes",
     "stock": {
       "prev_day": "2025-03-18",
@@ -93,6 +93,20 @@
           "pct": 0.05,
           "next_day": "2025-03-20",
           "next_pct": 0.06
+        }
+      }
+    ],
+    "comps": [
+      {
+        "symbol": "LH",
+        "move": {
+          "prev_day": "2025-03-18",
+          "prev_close": 239.68,
+          "day": "2025-03-19",
+          "close": 239.72,
+          "pct": 0.02,
+          "next_day": "2025-03-20",
+          "next_pct": -1.64
         }
       }
     ]

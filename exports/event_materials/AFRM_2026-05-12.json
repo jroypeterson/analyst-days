@@ -57,7 +57,7 @@
   "takeaways_read": "2026-12-09",
   "reaction": {
     "symbol": "AFRM",
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "source": "Yahoo Finance daily closes",
     "stock": {
       "prev_day": "2026-05-11",
@@ -80,6 +80,20 @@
           "pct": -0.16,
           "next_day": "2026-05-13",
           "next_pct": 0.58
+        }
+      }
+    ],
+    "comps": [
+      {
+        "symbol": "KLAR",
+        "move": {
+          "prev_day": "2026-05-11",
+          "prev_close": 14.39,
+          "day": "2026-05-12",
+          "close": 14.13,
+          "pct": -1.81,
+          "next_day": "2026-05-13",
+          "next_pct": -3.11
         }
       }
     ]
