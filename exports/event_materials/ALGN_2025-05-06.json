@@ -137,5 +137,10 @@
     "own_file": "ALGN 2025-05-06 transcript (own, Whisper).txt",
     "ref_file": "ALGN 2025-05-06 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://aligntech2025ird.q4ir.com/home/default.aspx",
+    "found": "event microsite has only the agenda and speaker biographies as page text, no files to download (its Download Agenda link is disabled); events page lists only the deck already filed; no company transcript posted"
   }
 }

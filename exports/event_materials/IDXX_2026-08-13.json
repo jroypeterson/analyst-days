@@ -137,5 +137,10 @@
     "own_file": "IDXX 2026-08-13 transcript (own, Whisper).txt",
     "ref_file": "IDXX 2026-08-13 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://ir.idexx.com/news-events/ir-calendar/detail/20260813-idexx-investor-day-2026",
+    "found": "only the deck already filed (163 pages, identical file; the same file is on the presentations page); audio webcast replay on the page, no transcript, press release or other documents"
   }
 }

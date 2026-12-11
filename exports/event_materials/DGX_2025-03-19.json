@@ -45,6 +45,46 @@
       "source": "own transcript (Whisper, Mac Studio)",
       "detail": "against Fiscal.ai's: word accuracy 96.7%, numbers found 96.9%",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Diagnostic Innovation as a Growth Driver - Karthik Kuppusamy (session deck)",
+      "url": "https://s2.q4cdn.com/390454341/files/doc_presentations/2025/03/Investor-Day-2025_Clinical-Panel_Corporate-FINAL3.pdf",
+      "file": "Investor-Day-2025_Clinical-Panel_Corporate-FINAL3.pdf",
+      "source": "ir.questdiagnostics.com (company site)",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Improving Quality, Experiences, and Productivity - Cathy Doherty (session deck)",
+      "url": "https://s2.q4cdn.com/390454341/files/doc_presentations/2025/03/Investor-Day-2025_Ops_Corporate_FINAL3.pdf",
+      "file": "Investor-Day-2025_Ops_Corporate_FINAL3.pdf",
+      "source": "ir.questdiagnostics.com (company site)",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Long-term Financial Outlook - Sam Samad (session deck)",
+      "url": "https://s2.q4cdn.com/390454341/files/doc_presentations/2025/03/Investor-Day-2025_Sam_Corporate-FINAL3.pdf",
+      "file": "Investor-Day-2025_Sam_Corporate-FINAL3 (2).pdf",
+      "source": "ir.questdiagnostics.com (company site)",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "press_release",
+      "status": "filed",
+      "title": "Quest Diagnostics to Highlight Strategic Priorities ... at 2025 Investor Day (long-term outlook)",
+      "url": "https://s2.q4cdn.com/390454341/files/doc_news/Quest-Diagnostics-to-Highlight-Strategic-Priorities-to-Drive-Sustainable-Growth-and-Deliver-Long-term-Shareholder-Value-at-2025-Inves-42QKB.pdf",
+      "file": "DGX 2025 Investor Day press release.pdf",
+      "source": "ir.questdiagnostics.com (company site)",
+      "detail": "",
+      "checked": "2026-12-11"
     }
   ],
   "takeaways": [
@@ -137,5 +177,10 @@
     "own_file": "DGX 2025-03-19 transcript (own, Whisper).txt",
     "ref_file": "DGX 2025-03-19 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://ir.questdiagnostics.com/events-and-presentations/event-details/2025/Quest-Diagnostics-to-Host-Investor-Day-on-March-19-2025-2025-AwMzpojweF/default.aspx",
+    "found": "4 session decks on the event page and a day-of press release: 3 more documents filed (clinical-innovation deck, operations deck, press release with the long-term outlook) and the long-term financial outlook deck already in the folder now recorded; the deck filed from Fiscal.ai is only the chief executive's session (31 pages, same slides as the site's, disclaimer wording differs); webcast link is to an outside host"
   }
 }

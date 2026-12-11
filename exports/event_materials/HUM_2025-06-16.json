@@ -45,6 +45,16 @@
       "source": "own transcript (Whisper, Mac Studio)",
       "detail": "against Fiscal.ai's: word accuracy 97.4%, numbers found 97.5%",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "other",
+      "status": "filed",
+      "title": "Humana's own transcript of the day (company-issued)",
+      "url": "https://humana.gcs-web.com/static-files/87c8a256-79a1-46b4-8bdc-be61c84f0bc4",
+      "file": "HUM 2025-06-16 Investor Day transcript (Humana).pdf",
+      "source": "humana.gcs-web.com (company site)",
+      "detail": "",
+      "checked": "2026-12-11"
     }
   ],
   "takeaways": [
@@ -137,5 +147,10 @@
     "own_file": "HUM 2025-06-16 transcript (own, Whisper).txt",
     "ref_file": "HUM 2025-06-16 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://humana.gcs-web.com/events/event-details/humana-inc-2025-investor-conference",
+    "found": "1 more document filed (Humana's own transcript of the day, 61 pages); deck already filed (126 pages, identical file); no press release on the day in the 2025 list; webcast link on the page"
   }
 }

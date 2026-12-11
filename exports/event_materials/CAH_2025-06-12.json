@@ -159,5 +159,10 @@
     "own_file": "CAH 2025-06-12 transcript (own, Whisper).txt",
     "ref_file": "CAH 2025-06-12 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://ir.cardinalhealth.com/events-presentations/events/event-details/2025/2025-Cardinal-Health-Investor-Day/default.aspx",
+    "found": "only the deck and press release already filed (both identical); a 973 MB webcast video noted, not downloaded; no company transcript posted"
   }
 }

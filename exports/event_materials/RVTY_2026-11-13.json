@@ -45,6 +45,16 @@
       "source": "own transcript (Whisper, Mac Studio)",
       "detail": "against Fiscal.ai's: word accuracy 92.4%, numbers found 95.8%",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "press_release",
+      "status": "filed",
+      "title": "Revvity to Showcase Strategy for Powering Scientific Intelligence at 2026 Investor Day",
+      "url": "https://s202.q4cdn.com/560601150/files/doc_news/Revvity-to-Showcase-Strategy-for-Powering-Scientific-Intelligence-at-2026-Investor-Day-2026.pdf",
+      "file": "RVTY 2026 Investor Day press release.pdf",
+      "source": "ir.revvity.com (company site)",
+      "detail": "",
+      "checked": "2026-12-11"
     }
   ],
   "takeaways": [
@@ -137,5 +147,10 @@
     "own_file": "RVTY 2026-11-13 transcript (own, Whisper).txt",
     "ref_file": "RVTY 2026-11-13 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://ir.revvity.com/events-and-presentations/events/event-details/2026/Investor-Day-2026/default.aspx",
+    "found": "1 more document filed (day-of press release, from the news page); deck identical to the filed one; webcast link on webinar.net not opened"
   }
 }

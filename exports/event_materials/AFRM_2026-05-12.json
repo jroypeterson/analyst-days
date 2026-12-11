@@ -45,6 +45,26 @@
       "source": "own transcript (Whisper, Mac Studio)",
       "detail": "against Fiscal.ai's: word accuracy 96.3%, numbers found 96.7%",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://investors.affirm.com/static-files/a079782e-1d52-4242-b8d5-0935657bba9a",
+      "file": "AFRM 2026 Investor Forum Presentation_website.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "other",
+      "status": "filed",
+      "title": "Affirm's own transcript of the day (company-issued)",
+      "url": "https://investors.affirm.com/static-files/e46edf13-36a1-4881-b95f-f73c1e836564",
+      "file": "AFRM 2026 Investor Forum transcript (company-issued).pdf",
+      "source": "investors.affirm.com (company site)",
+      "detail": "",
+      "checked": "2026-12-11"
     }
   ],
   "takeaways": [
@@ -124,5 +144,10 @@
     "own_file": "AFRM 2026-05-12 transcript (own, Whisper).txt",
     "ref_file": "AFRM 2026-05-12 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://investors.affirm.com/events/event-details/affirm-investor-forum-2026",
+    "found": "2 more documents filed (the company's own transcript, 50 pages; the site's copy of the deck, 130 pages, same slides as the filed Fiscal.ai copy in a sharper 34 MB export); webcast replay link noted; no press release on the day"
   }
 }

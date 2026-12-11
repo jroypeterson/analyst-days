@@ -137,5 +137,10 @@
     "own_file": "VEEV 2026-11-05 transcript (own, Whisper).txt",
     "ref_file": "VEEV 2026-11-05 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://ir.veeva.com/events/event-details/2026/Veeva-Systems-2026-Investor-Day-2026-ozGeDJO3l7/default.aspx",
+    "found": "only the deck, identical to the filed one; no press release on the day about the event; webcast is a Zoom recording link, not opened"
   }
 }

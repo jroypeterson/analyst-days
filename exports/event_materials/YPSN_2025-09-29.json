@@ -35,6 +35,16 @@
       "source": "",
       "detail": "no recording on Fiscal.ai",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "press_release",
+      "status": "filed",
+      "title": "Ypsomed unveils growth roadmap at its Capital Markets Day (ad hoc announcement)",
+      "url": "https://www.ypsomed.com/en/investors/financial-calendar/financial-calendar-detail-page/capital-markets-day-2025",
+      "file": "YPSN 2025 Capital Markets Day press release.pdf",
+      "source": "ypsomed.com (company site)",
+      "detail": "",
+      "checked": "2026-12-11"
     }
   ],
   "takeaways": [
@@ -88,5 +98,10 @@
       }
     ]
   },
-  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\YPSN_Ypsomed Holding\\Company Docs"
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\YPSN_Ypsomed Holding\\Company Docs",
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://www.ypsomed.com/en/investors/financial-calendar/financial-calendar-detail-page/capital-markets-day-2025",
+    "found": "1 more document filed (ad hoc press release with the 2029/30 mid-term ambition); deck is a version re-exported 2026-01-28, same 84 pages with small wording changes on pages 63, 75 and 84, not filed again; no webcast replay, recording or transcript on the site"
+  }
 }

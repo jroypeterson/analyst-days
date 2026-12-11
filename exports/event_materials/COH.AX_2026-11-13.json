@@ -45,6 +45,16 @@
       "source": "own transcript (Whisper, Mac Studio)",
       "detail": "against Fiscal.ai's: word accuracy 94.3%, numbers found 93.7%",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "press_release",
+      "status": "filed",
+      "title": "ASX announcement on the day: hosts Capital Markets Day, reaffirms FY27 guidance, President North America departs (2 pages, then the same 132 slides)",
+      "url": "https://coh.live.irmau.com/irm/pdf/f4e9e9c8-9916-4250-ab53-9bc61762fbf7/Platform/ListPage/CMD-details-CNA-leader-change-amp-FY27-guidance-reaffirmed.pdf",
+      "file": "COH 2026 Capital Markets Day ASX announcement (with slides).pdf",
+      "source": "cochlear.com ASX announcements (company site)",
+      "detail": "",
+      "checked": "2026-12-11"
     }
   ],
   "takeaways": [
@@ -124,5 +134,10 @@
     "own_file": "COH.AX 2026-11-13 transcript (own, Whisper).txt",
     "ref_file": "COH.AX 2026-11-13 Capital Markets Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://www.cochlear.com/au/en/corporate/investors/results-and-presentations/capital-markets-day",
+    "found": "1 more document filed (the day's ASX announcement from the site's ASX announcements list: 2 pages reaffirming FY27 guidance and announcing the President North America's departure, with the slides attached); slides already filed (132 pages, same slides, the site's file is a different rendering); webcast replay link on the page, no transcript"
   }
 }

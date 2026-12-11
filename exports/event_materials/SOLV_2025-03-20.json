@@ -45,6 +45,36 @@
       "source": "own transcript (Whisper, Mac Studio)",
       "detail": "against Fiscal.ai's: word accuracy 96.8%, numbers found 96.5%",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "press_release",
+      "status": "filed",
+      "title": "Document",
+      "url": "https://investors.solventum.com/_assets/_872418abbb15167c90d6d8dd0ba7c820/solventum/db/3711/35147/file/SOLV_PR_2025%2BInvestor%2BDay_20MAR25_vF.pdf",
+      "file": "SOLV 2025 Investor Day press release.pdf",
+      "source": "company",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "other",
+      "status": "filed",
+      "title": "Presenter biographies (3 pages)",
+      "url": "https://investors.solventum.com/_assets/_872418abbb15167c90d6d8dd0ba7c820/solventum/db/3711/35148/file/Solventum%2BIR%2BDay%2BSpeaker%2BBios.pdf",
+      "file": "SOLV 2025 Investor Day presenter bios.pdf",
+      "source": "investors.solventum.com (company site)",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "other",
+      "status": "filed",
+      "title": "Solventum's own transcript of the day (company-issued)",
+      "url": "https://investors.solventum.com/_assets/_872418abbb15167c90d6d8dd0ba7c820/solventum/db/3711/35149/file/SOLV_2025%2BInvestor%2BDay%2BTranscript%2B-%2BvF.pdf",
+      "file": "SOLV 2025 Investor Day transcript (company-issued).pdf",
+      "source": "investors.solventum.com (company site)",
+      "detail": "",
+      "checked": "2026-12-11"
     }
   ],
   "takeaways": [
@@ -123,5 +153,10 @@
     "own_file": "SOLV 2025-03-20 transcript (own, Whisper).txt",
     "ref_file": "SOLV 2025-03-20 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://investors.solventum.com/news-events/events-presentations/detail/20250320-solventum-investor-day-2025",
+    "found": "3 more documents filed (press release with 2028 targets, presenter biographies, the company's own 58-page transcript); deck identical to the filed one; no replay link on the page"
   }
 }

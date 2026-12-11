@@ -45,6 +45,16 @@
       "source": "own transcript (Whisper, Mac Studio)",
       "detail": "against Fiscal.ai's: word accuracy 96.7%, numbers found 96.2%",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "press_release",
+      "status": "link",
+      "title": "Establishment Labs Hosting Investor Day on June 12 (day-before notice of time and webcast, no financial content)",
+      "url": "https://investors.establishmentlabs.com/press-releases/press-releases-details/2025/Establishment-Labs-Hosting-Investor-Day-on-June-12/default.aspx",
+      "file": "",
+      "source": "investors.establishmentlabs.com (company site)",
+      "detail": "",
+      "checked": "2026-12-11"
     }
   ],
   "takeaways": [
@@ -123,5 +133,10 @@
     "own_file": "ESTA 2025-06-12 transcript (own, Whisper).txt",
     "ref_file": "ESTA 2025-06-12 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://investors.establishmentlabs.com/events-and-presentations/event-details/2025/2025-Investor-Day/default.aspx",
+    "found": "only the deck already filed (145 pages, identical file); the press releases attached are notices of the day with no financial content (the day-before one recorded as a link); webcast link is to an outside host"
   }
 }

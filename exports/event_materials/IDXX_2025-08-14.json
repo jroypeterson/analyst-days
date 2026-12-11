@@ -137,5 +137,10 @@
     "own_file": "IDXX 2025-08-14 transcript (own, Whisper).txt",
     "ref_file": "IDXX 2025-08-14 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://ir.idexx.com/news-events/ir-calendar/detail/20250814-idexx-investor-day-2025",
+    "found": "the event page has one file, the 2025 deck (filed 2026-12-11; Fiscal.ai had served the 2024 deck)"
   }
 }

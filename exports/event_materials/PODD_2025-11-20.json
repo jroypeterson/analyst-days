@@ -45,6 +45,26 @@
       "source": "own transcript (Whisper, Mac Studio)",
       "detail": "against Fiscal.ai's: word accuracy 97.3%, numbers found 96.2%",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "press_release",
+      "status": "filed",
+      "title": "Insulet Outlines Long-Term Strategy to Drive Growth and Value Creation at 2025 Investor Day",
+      "url": "https://s201.q4cdn.com/452214269/files/doc_news/Insulet-Outlines-Long-Term-Strategy-to-Drive-Growth-and-Value-Creation-at-2025-Investor-Day-2025.pdf",
+      "file": "PODD 2025 Investor Day press release.pdf",
+      "source": "investors.insulet.com (company site)",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "other",
+      "status": "filed",
+      "title": "Investor Day infographic (growth algorithm, pipeline dates, investment thesis; 2 pages)",
+      "url": "https://s201.q4cdn.com/452214269/files/doc_events/2025/Nov/20/Insulet-Corporation-2025-Investor-Day-Infographic.pdf",
+      "file": "PODD 2025 Investor Day infographic.pdf",
+      "source": "investors.insulet.com (company site)",
+      "detail": "",
+      "checked": "2026-12-11"
     }
   ],
   "takeaways": [
@@ -137,5 +157,10 @@
     "own_file": "PODD 2025-11-20 transcript (own, Whisper).txt",
     "ref_file": "PODD 2025-11-20 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://investors.insulet.com/events-and-presentations/events/event-details/2025/Insulet-Investor-Day-2025-2025-B6zdktQTQa/default.aspx",
+    "found": "2 more documents filed (2-page infographic from the event page; day-of press release with the 2025-2028 outlook from the news page); deck identical to the filed one; webcast replay is behind a registration form"
   }
 }

@@ -45,6 +45,16 @@
       "source": "own transcript (Whisper, Mac Studio)",
       "detail": "against Fiscal.ai's: word accuracy 96.3%, numbers found 95.1%",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "other",
+      "status": "filed",
+      "title": "AtriCure's own transcript of the day (company-issued)",
+      "url": "https://ir.atricure.com/static-files/3005adf4-4192-4b88-ab0f-a5f336e5d94c",
+      "file": "ATRC 2025 Investor Day transcript (company-issued).pdf",
+      "source": "ir.atricure.com (company site)",
+      "detail": "",
+      "checked": "2026-12-11"
     }
   ],
   "takeaways": [
@@ -123,5 +133,10 @@
     "own_file": "ATRC 2025-03-26 transcript (own, Whisper).txt",
     "ref_file": "ATRC 2025-03-26 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://ir.atricure.com/events/event-details/atricure-analyst-and-investor-day",
+    "found": "1 more document filed (the company's own transcript, 55 pages); deck identical to the one already filed; webcast replay link noted"
   }
 }

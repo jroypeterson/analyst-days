@@ -137,5 +137,10 @@
     "own_file": "WAT 2025-03-05 transcript (own, Whisper).txt",
     "ref_file": "WAT 2025-03-05 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://ir.waters.com/News--Events/events-and-presentations/events/event-details/2025/Waters-Corporation-2025-Investor-Day-2025-ZdLBAegrte/default.aspx",
+    "found": "only the deck: a version re-saved 2025-04-03, same 87 pages, text the same as the filed one except one label added on page 41, so not filed again; no day-of press release; webcast replay is behind a registration form"
   }
 }

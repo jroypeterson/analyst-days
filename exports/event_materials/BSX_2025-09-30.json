@@ -45,6 +45,16 @@
       "source": "own transcript (Whisper, Mac Studio)",
       "detail": "against Fiscal.ai's: word accuracy 96.2%, numbers found 97.9%",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "other",
+      "status": "filed",
+      "title": "Boston Scientific's own transcript of the day (company-issued)",
+      "url": "https://investors.bostonscientific.com/~/media/Files/B/Boston-Scientific-IR-V3/bsx-investor-day-2025-transcript.pdf",
+      "file": "BSX 2025 Investor Day transcript (company-issued).pdf",
+      "source": "investors.bostonscientific.com (company site)",
+      "detail": "",
+      "checked": "2026-12-11"
     }
   ],
   "takeaways": [
@@ -137,5 +147,10 @@
     "own_file": "BSX 2025-09-30 transcript (own, Whisper).txt",
     "ref_file": "BSX 2025-09-30 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://investors.bostonscientific.com/events-and-presentations?page=2",
+    "found": "1 more document filed (the company's own transcript, 98 pages); deck identical to the one already filed; three replay videos (strategy and finance, MedSurg, Cardiovascular) noted, not downloaded"
   }
 }

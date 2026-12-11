@@ -137,5 +137,10 @@
     "own_file": "NVST 2025-03-05 transcript (own, Whisper).txt",
     "ref_file": "NVST 2025-03-05 Capital Markets Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://investors.envistaco.com/events?item=67",
+    "found": "only the deck already filed (71 pages, identical file); no press release on the day in the 2025 press-release list (only the 2025-02-04 notice of the date); webcast link is to an outside host"
   }
 }

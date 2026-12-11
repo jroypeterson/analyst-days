@@ -123,5 +123,10 @@
     "own_file": "WAY 2026-08-25 transcript (own, Whisper).txt",
     "ref_file": "WAY 2026-08-25 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://investors.waystar.com/events/event-details/waystar-investor-day",
+    "found": "only the deck, identical to the filed one; no day-of press release; the page links an open video replay on Vimeo"
   }
 }

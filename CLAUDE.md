@@ -230,7 +230,16 @@ strategic changes or updates or reiteration of what the strategy is."*
   decks, one-page overviews, infographic, agenda, speaker biographies; Fiscal.ai had one
   deck); BD a market-outlook supplement; Takeda an all-slides file of 192 pages against
   Fiscal.ai's 177; **Humana posts its own transcript of the day** (filed as kind `other`).
-  Roivant, IQVIA, Avantor, Alexandria and Lilly had nothing more. Where to look: the
+  Roivant, IQVIA, Avantor, Alexandria and Lilly had nothing more. Second sweep the same
+  day, the 23 older events back to 2025-03 (JP: *"get the stuff for older investor days
+  from past year as well"*): 21 more files from 13 of them. **Seven companies post a
+  transcript of their own day** (Affirm, AtriCure, Boston Scientific, Cigna (an LSEG one),
+  Humana, McKesson, Solventum), filed as kind `other`; Quest's site had three session
+  decks where Fiscal.ai had only the chief executive's; McKesson's release gave the prior
+  EPS target (12-14%) that the deck and transcript did not. A site deck that is the filed
+  one re-exported (Waters, Ypsomed, McKesson, Cochlear) is noted in the check, not filed
+  twice. A company with a mapped Q4 feed: file extras with `add`, since `fetch` would also
+  re-file the deck under a second name. Where to look: the
   events page and the event's own detail page; a separate event microsite when one is
   linked; on Q4 sites the `Event.svc` and `Presentation.svc` feeds. Sites that answer 403
   to curl (Roivant, Humana, Align, Lilly) open in Chrome, and `download` then fetches a

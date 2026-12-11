@@ -45,6 +45,16 @@
       "source": "own transcript (Whisper, Mac Studio)",
       "detail": "against Fiscal.ai's: word accuracy 97.4%, numbers found 98.9%, speakers right 79.4%",
       "checked": "2026-12-09"
+    },
+    {
+      "kind": "other",
+      "status": "filed",
+      "title": "Cigna Group's own transcript of the day (company-posted, LSEG StreetEvents edited transcript)",
+      "url": "https://s202.q4cdn.com/757723766/files/doc_events/2026/Sep/30/CI-USQ_Transcript_2026-09-30.pdf",
+      "file": "CI 2026 Investor Day transcript (company-issued).pdf",
+      "source": "investors.thecignagroup.com (company site)",
+      "detail": "",
+      "checked": "2026-12-11"
     }
   ],
   "takeaways": [
@@ -137,5 +147,10 @@
     "own_file": "CI 2026-09-30 transcript (own, Whisper).txt",
     "ref_file": "CI 2026-09-30 Investor Day transcript (Fiscal.ai).txt",
     "note": ""
+  },
+  "site_check": {
+    "checked": "2026-12-11",
+    "url": "https://investors.thecignagroup.com/events-and-presentations/events/event-details/2026/The-Cigna-Group-Investor-Day-2026-nySVBBziOL/default.aspx",
+    "found": "1 more document filed (the transcript the company posts, an LSEG StreetEvents edited transcript, 49 pages); deck identical to the one already filed; webcast replay link noted"
   }
 }
