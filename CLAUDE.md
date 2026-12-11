@@ -913,6 +913,14 @@ rebuilt DB posted every confirmed event to Calendar, TickTick and Slack a second
 
 No daily reminder cron. Reminders are checked once per week against current date — events crossing the T-30 or T-7 thresholds in the past 7 days are pinged on the Monday fire. Day-of pings cover anything happening this week.
 
+**The Monday digest EMAIL goes out once per ISO week (2026-12-11).** The scheduled run
+emailed it on 2026-12-08 (GitHub started the Monday job 13.5 hours late, so the subject
+carries Tuesday's UTC date) and a manual full re-run emailed it again on 2026-12-09.
+`cmd_monday_digest` records the week in `schema_meta.monday_digest_emailed_week` after a
+send that worked and skips the email when that week is already recorded; a failed send
+records nothing, so the next run retries. `--resend-email` overrides (CLI only, not a
+workflow input). The Slack digest is not guarded and still posts on every full run.
+
 **Two distinct digest shapes** in `#analyst-days`:
 - **Monday Outlook** — what's *imminent*. Forward 30-day + forward 7-day tables. Drives prep.
 - **Friday Radar** — *all* future events on the watchlist (confirmed + suspected, precise + imprecise). Wider inventory snapshot for the weekend reading window. Compact monospace table sorted by date.

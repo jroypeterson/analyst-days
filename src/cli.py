@@ -933,6 +933,8 @@ def build_parser() -> argparse.ArgumentParser:
                    help="Skip TickTick posts even outside --dry-run")
     p.add_argument("--no-email", action="store_true",
                    help="Skip the Gmail digest email (Slack digest still posts)")
+    p.add_argument("--resend-email", action="store_true",
+                   help="Email the Monday digest even if it already went out this week")
     p.add_argument("--lookback", type=int, default=DEFAULT_LOOKBACK_DAYS,
                    help="EDGAR lookback window in days (default 14)")
     p.add_argument("--tavily-results", type=int, default=5,
@@ -1100,6 +1102,23 @@ def cmd_conference_pins(args: argparse.Namespace) -> int:
     return 0
 
 
+DIGEST_EMAILED_WEEK_KEY = "monday_digest_emailed_week"
+
+
+def _iso_week(d: date) -> str:
+    """ISO week label, Monday to Sunday: the scheduled run and any re-run
+    before the next Monday share one."""
+    year, week, _ = d.isocalendar()
+    return f"{year}-W{week:02d}"
+
+
+def _digest_emailed_week(conn) -> Optional[str]:
+    row = conn.execute(
+        "SELECT value FROM schema_meta WHERE key = ?", (DIGEST_EMAILED_WEEK_KEY,)
+    ).fetchone()
+    return row[0] if row else None
+
+
 def cmd_monday_digest(args: argparse.Namespace) -> int:
     db_path = Path(args.db)
     if not db_path.exists():
@@ -1129,7 +1148,17 @@ def cmd_monday_digest(args: argparse.Namespace) -> int:
             print(f"Monday digest posted to #analyst-days  ({slack_n} events in 30d)")
         else:
             print("Slack skipped (--no-slack)")
-        if not args.no_email:
+        week = _iso_week(date.today())
+        if args.no_email:
+            print("Email skipped (--no-email)")
+        elif (_digest_emailed_week(conn) == week
+              and not getattr(args, "resend_email", False)):
+            # A second full run in the same week (a manual dispatch after a
+            # fix, a re-run) re-sent the whole digest: 2026-12-08 scheduled,
+            # 2026-12-09 by hand. Slack still posts; the email goes once.
+            print(f"Email skipped: the Monday digest for {week} was already "
+                  "emailed (--resend-email sends it again)")
+        else:
             try:
                 subject, body, n30 = digest_mod.render_monday_html(conn)
                 alerts = _held_lines(conn)
@@ -1141,14 +1170,19 @@ def cmd_monday_digest(args: argparse.Namespace) -> int:
                         for label, url in alerts) + "</ul>"
                 msg_id = gmail_out.send_html(subject, body)
                 print(f"Monday digest emailed ({n30} events in 30d) id={msg_id}")
+                # Recorded only AFTER a send that worked, so a failed send is
+                # retried by the next run instead of being marked done.
+                conn.execute(
+                    "INSERT INTO schema_meta(key, value) VALUES(?, ?) "
+                    "ON CONFLICT(key) DO UPDATE SET value = excluded.value",
+                    (DIGEST_EMAILED_WEEK_KEY, week))
+                conn.commit()
             except Exception as exc:  # noqa: BLE001 — surface, don't swallow
                 # Email is the backup channel; a failure shouldn't sink the
                 # whole digest (Slack already went out), but it MUST be loud.
                 print(f"EMAIL DIGEST FAILED: {type(exc).__name__}: {exc}")
                 rc = 1
                 email_failed = True
-        else:
-            print("Email skipped (--no-email)")
         args.health_digest = {"slack_n": slack_n, "email_failed": email_failed}
         return rc
     finally:
