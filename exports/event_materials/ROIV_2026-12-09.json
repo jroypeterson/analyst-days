@@ -28,23 +28,43 @@
     },
     {
       "kind": "transcript",
-      "status": "not_posted",
+      "status": "filed",
       "title": "",
       "url": "",
-      "file": "",
-      "source": "",
-      "detail": "Fiscal.ai lists the event with slides and release, no audio or text yet",
-      "checked": "2026-12-09"
+      "file": "ROIV 2026 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-11"
     },
     {
       "kind": "own_transcript",
-      "status": "not_posted",
+      "status": "filed",
       "title": "",
       "url": "",
+      "file": "ROIV 2026-12-09 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 94.6%, numbers found 92.7%, speakers right 51.6%",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "",
+      "url": "https://files.quartr.com/",
       "file": "",
       "source": "",
-      "detail": "no recording on Fiscal.ai yet",
-      "checked": "2026-12-09"
+      "detail": "audio recording on Fiscal.ai (Quartr); kept on the Mac Studio",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "",
+      "url": "https://fiscal.ai/company/NASDAQ_ROIV/investor-relations/778795/",
+      "file": "",
+      "source": "",
+      "detail": "recording and slides on Fiscal.ai's event page",
+      "checked": "2026-12-11"
     }
   ],
   "takeaways": [
@@ -58,20 +78,70 @@
   "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\ROIV_Roivant Sciences\\Company Docs",
   "reaction": {
     "symbol": "ROIV",
-    "checked": "2026-12-09",
+    "checked": "2026-12-11",
     "source": "Yahoo Finance daily closes",
-    "stock": null,
+    "stock": {
+      "prev_day": "2026-12-08",
+      "prev_close": 46.6,
+      "day": "2026-12-09",
+      "close": 45.8,
+      "pct": -1.72,
+      "next_day": "2026-12-10",
+      "next_pct": -5.57
+    },
     "benchmarks": [
       {
         "symbol": "^GSPC",
         "label": "S&P 500",
-        "move": null
+        "move": {
+          "prev_day": "2026-12-08",
+          "prev_close": 7257.0801,
+          "day": "2026-12-09",
+          "close": 7258.0698,
+          "pct": 0.01,
+          "next_day": "2026-12-10",
+          "next_pct": -2.91
+        }
       },
       {
         "symbol": "XLV",
         "label": "healthcare (XLV)",
-        "move": null
+        "move": {
+          "prev_day": "2026-12-08",
+          "prev_close": 185.1,
+          "day": "2026-12-09",
+          "close": 183.81,
+          "pct": -0.7,
+          "next_day": "2026-12-10",
+          "next_pct": -2.27
+        }
       }
     ]
+  },
+  "transcript_quality": {
+    "scored": "2026-12-11",
+    "ticker": "ROIV",
+    "event_date": "2026-12-09",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 2.9 min for 5.2 hours of audio",
+    "speakers": "sherpa-onnx (sherpa-onnx-pyannote-segmentation-3-0 + nemo_en_titanet_large.onnx, threshold 0.85); 35 voices; 18 named by Claude from the introductions",
+    "corrections": "Lysriah -> LISRAYA (8); LISRIA -> LISRAYA (2); LISRAIA -> LISRAYA (2); brepositinib -> brepocitinib (6); brepacitinib -> brepocitinib (3); PHILD -> PH-ILD (40); Immunivant -> Immunovant (8); ImmuneVent -> Immunovant (3); Immunavant -> Immunovant (1); Roivind -> Roivant (3); Royvon -> Roivant (2); Royvant -> Roivant (1); Royvent -> Roivant (1); Roevent -> Roivant (2); PomoVant -> Pulmovant (1); Graywall -> Grewal (10); Graywell -> Grewal (3); Greywell -> Grewal (1); Gofrani -> Ghofrani (3); cotwell -> Kotwal (3); Cutwell -> Kotwal (2); treprosanol -> treprostinil (4); treprostenol -> treprostinil (3); treprostenal -> treprostinil (3); treprosthenol -> treprostinil (3); Glein -> Gline (1); Mayuk -> Mayukh (3)",
+    "ref_words": 48285,
+    "own_words": 49031,
+    "word_accuracy": 0.9456,
+    "raw_word_accuracy": 0.9093,
+    "words_found": 0.9698,
+    "substituted": 1033,
+    "missed": 423,
+    "extra": 1169,
+    "ref_numbers": 736,
+    "numbers_found": 0.9266,
+    "ref_speakers": 23,
+    "own_speakers": 35,
+    "speaker_accuracy": 0.5164,
+    "speaker_ceiling": 0.9837,
+    "own_file": "ROIV 2026-12-09 transcript (own, Whisper).txt",
+    "ref_file": "ROIV 2026 Investor Day transcript (Fiscal.ai).txt",
+    "note": ""
   }
 }

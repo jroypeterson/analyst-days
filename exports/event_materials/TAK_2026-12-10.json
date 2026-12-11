@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "ticker": "TAK",
+  "company": "Takeda Pharmaceutical Co Ltd",
+  "event_type": "capital_markets_day",
+  "start": "2026-12-10",
+  "end": "2026-12-10",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "TAK 2026 Capital Markets Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "press_release",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "TAK 2026 Capital Markets Day press release.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "TAK 2026 Capital Markets Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "TAK 2026-12-10 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 95.0%, numbers found 94.6%, speakers right 58.2%",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "",
+      "url": "https://files.quartr.com/",
+      "file": "",
+      "source": "",
+      "detail": "audio recording on Fiscal.ai (Quartr); kept on the Mac Studio",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "",
+      "url": "https://fiscal.ai/company/NYSE_TAK/investor-relations/787773/",
+      "file": "",
+      "source": "",
+      "detail": "recording and slides on Fiscal.ai's event page",
+      "checked": "2026-12-11"
+    }
+  ],
+  "takeaways": [
+    "Targets are growth rates at constant currency, with no absolute revenue or profit figure: Horizon One (about 2 to 3 years from FY2026, no end date given) revenue flat to low-single-digit % growth, Core Operating Profit margin held at current levels; Horizon Two revenue mid-to-high single-digit % growth and Core Operating Profit high-single-digit % growth to a margin above 30%; no prior-target comparison stated (deck p.16, p.171; transcript 04:29:04)",
+    "Growth algorithm: ORZEYFUL, MIMRYLO and zasocitinib offset ENTYVIO U.S. biosimilar entry (early 2030s), later launches add the growth; amortization falls from about JPY 400B a year to about JPY 200B by mid-2030s, reported EPS grows double-digit %; leverage target 2x adjusted net debt to adjusted EBITDA before that entry vs 2.5x at September 2026; dividend JPY 204 per share planned FY2026 vs JPY 200 FY2025; buybacks a lower priority (deck p.15, p.171, p.173, p.174)",
+    "CEO Julie Kim's strategy: \"By 2032, we will lead in our therapeutic areas of choice, while delivering top-tier growth\" (mid to high single-digit); three priorities: launch excellence, franchise depth around anchor assets in three core areas (top 5 in Inflammation & Immunology, leading orexin platform company, top-tier Oncology) and an AI-enabled operating model; single blockbusters no longer sufficient; celiac disease no longer a priority (deck p.5, p.7; transcript 00:11:10, 00:11:56, 05:12:39)",
+    "Late-stage assets carry more than $20B combined peak revenue potential, not probability-adjusted, now shown in two buckets instead of per-asset estimates: above $3B for ORZEYFUL, zasocitinib, mezagitamab and TAK-928; below $3B for MIMRYLO, elritercept, Arco-Tav, fazirsiran and TAK-881; CEO: the buckets are neither a cut for zasocitinib nor a raise for MIMRYLO, and mezagitamab moved up on more data and more indications (deck p.169; transcript 04:13:56, 04:25:49)",
+    "Timing: ORZEYFUL launched FY2026 Q3 in U.S., Japan and China (over 1,300 U.S. prescription requests through December 9, 2026); MIMRYLO launched in U.S. FY2026 Q2; zasocitinib U.S. PDUFA date FY2026 Q4, psoriatic arthritis Phase 3 readout and U.S. filing FY2027; mezagitamab IgAN Phase 3 readout FY2027; TAK-881 launch and Arco-Tav Japan filing FY2027; elritercept filings FY2028 to FY2030; TAK-928 filing FY2029 (deck p.6, p.33, p.78, p.86, p.98, p.130, p.140, p.166)"
+  ],
+  "takeaways_read": "2026-12-11",
+  "reaction": {
+    "symbol": "TAK",
+    "checked": "2026-12-11",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2026-12-09",
+      "prev_close": 22.27,
+      "day": "2026-12-10",
+      "close": 22.09,
+      "pct": -0.81
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2026-12-09",
+          "prev_close": 7258.0698,
+          "day": "2026-12-10",
+          "close": 7046.5698,
+          "pct": -2.91
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2026-12-09",
+          "prev_close": 183.81,
+          "day": "2026-12-10",
+          "close": 179.64,
+          "pct": -2.27
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\TAK_Takeda Pharmaceutical\\Company Docs",
+  "transcript_quality": {
+    "scored": "2026-12-11",
+    "ticker": "TAK",
+    "event_date": "2026-12-10",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 2.4 min for 5.4 hours of audio",
+    "speakers": "sherpa-onnx (sherpa-onnx-pyannote-segmentation-3-0 + nemo_en_titanet_large.onnx, threshold 0.85); 30 voices; 13 named by Claude from the introductions",
+    "corrections": "Orzeifel -> ORZEYFUL (23); Urzafel -> ORZEYFUL (5); Orzefil -> ORZEYFUL (3); Orzefel -> ORZEYFUL (2); Orzeifil -> ORZEYFUL (1); Orzefal -> ORZEYFUL (1); Ozeifel -> ORZEYFUL (1); zazocitinib -> zasocitinib (25); zazocytinib -> zasocitinib (6); zazacitinib -> zasocitinib (2); mesogitimab -> mezagitamab (10); mezogidimab -> mezagitamab (6); Mezogitimab -> Mezagitamab (3); mezogidumab -> mezagitamab (2); mesagitimab -> mezagitamab (2); mezagitimab -> mezagitamab (1); L-Ridrocept -> elritercept (3); L-Retrocept -> elritercept (2); L-Ritrocept -> elritercept (2); L-RiDiCEPT -> elritercept (2); TIC2 -> TYK2 (9); TAC -> TAK (22); TAC928 -> TAK-928 (7); TAC881 -> TAK-881 (3); TAC360 -> TAK-360 (1); TAC495 -> TAK-495 (1); clodin -> claudin (3); Rami -> Ramy (5)",
+    "ref_words": 38903,
+    "own_words": 39236,
+    "word_accuracy": 0.9498,
+    "raw_word_accuracy": 0.9246,
+    "words_found": 0.9698,
+    "substituted": 730,
+    "missed": 445,
+    "extra": 778,
+    "ref_numbers": 948,
+    "numbers_found": 0.9462,
+    "ref_speakers": 24,
+    "own_speakers": 28,
+    "speaker_accuracy": 0.582,
+    "speaker_ceiling": 0.9878,
+    "own_file": "TAK 2026-12-10 transcript (own, Whisper).txt",
+    "ref_file": "TAK 2026 Capital Markets Day transcript (Fiscal.ai).txt",
+    "note": ""
+  }
+}

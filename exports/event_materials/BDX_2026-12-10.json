@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "ticker": "BDX",
+  "company": "Becton Dickinson and Co",
+  "event_type": "investor_day",
+  "start": "2026-12-10",
+  "end": "2026-12-10",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "BDX 2026 Investor Day presentation.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "press_release",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "BDX 2026 Investor Day press release.pdf",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "BDX 2026 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "BDX 2026-12-10 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 96.0%, numbers found 91.5%, speakers right 95.1%",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "",
+      "url": "https://files.quartr.com/",
+      "file": "",
+      "source": "",
+      "detail": "audio recording on Fiscal.ai (Quartr); kept on the Mac Studio",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "webcast",
+      "status": "link",
+      "title": "",
+      "url": "https://fiscal.ai/company/NYSE_BDX/investor-relations/795601/",
+      "file": "",
+      "source": "",
+      "detail": "recording and slides on Fiscal.ai's event page",
+      "checked": "2026-12-11"
+    }
+  ],
+  "takeaways": [
+    "Long-term outlook for FY28-FY30 (fiscal years end September 30; FY27 is the base year): 4%+ annual organic revenue growth, ~150 bps cumulative adjusted operating margin expansion from ~25% in FY27E, 7-9% annual adjusted EPS growth, free cash flow conversion 90%+ by FY29 (~74% FY26, ~80% FY27E, 85%+ FY28E); CFO: the goal is to deliver \"every year, not just on average\"; no prior-target comparison stated (deck p.6, p.117, p.119; transcript 01:55:23)",
+    "Growth algorithm, FY28-FY30: key growth platforms (~25% of FY27E revenue, ~30% by FY30E) give ~50% of growth, mid-single-digit platforms (~40%) ~35%, low-single-digit platforms (~35%) ~15%; 4%+ revenue, ~150 bps margin led by gross margin and ~1% a year from buybacks give 7-9% EPS; FY27-FY30 free cash flow ~$13.5-14B funds ~$4.5-5B dividends and ~$4B buybacks, leaving ~$5B; net leverage target ~2.5x vs 2.7x at FY26 year-end (deck p.116, p.117, p.120, p.122)",
+    "Strategy is named \"Excellence Unleashed\": three pillars (Compete, Innovate, Deliver) on the BD Excellence lean operating system, launched in manufacturing in FY22 and enterprise-wide since FY25; portfolio stance is restated, not changed after the February 9, 2026 Life Sciences spin-off: M&A approach \"unchanged\", tuck-ins only, no large transformational deals, priority areas Connected Care and Interventional (deck p.16, p.96, p.121, p.125; transcript 02:05:08)",
+    "FY27 guidance reiterated as the base: low-single-digit currency-neutral revenue growth including ~200 bps Alaris remediation headwind, adjusted diluted EPS $13.10-$13.30 (FY26 $12.70), adjusted operating margin ~flat year over year; headwind expected to be gone in FY28, when infusion (~$1.6B FY26 revenue) returns to mid-single-digit growth; no change assumed in China, heading below 4% of revenue (deck p.115, p.130; transcript 01:02:50, 01:55:23, 02:13:37)",
+    "Six key growth platforms are ~$5B of FY26 revenue (two and $1B in FY20), with FY30E goals: Advanced Patient Monitoring ~$1.2B to $1.6B+, PureWick ~$700M to $1B+, Peripheral Vascular ~$700M to $900M+, Pharmacy Automation ~$600M to $800M+, Advanced Tissue Regeneration ~$350M to $500M+, Biologic Drug Delivery ~$1.4B at high-single-digit growth; they supply ~$1B of the ~$2B incremental new-product revenue expected in FY30 (deck p.11, p.19, p.45, p.48, p.53, p.64, p.67, p.93, p.116)"
+  ],
+  "takeaways_read": "2026-12-11",
+  "reaction": {
+    "symbol": "BDX",
+    "checked": "2026-12-11",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2026-12-09",
+      "prev_close": 211.51,
+      "day": "2026-12-10",
+      "close": 205.3,
+      "pct": -2.94
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2026-12-09",
+          "prev_close": 7258.0698,
+          "day": "2026-12-10",
+          "close": 7046.5698,
+          "pct": -2.91
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2026-12-09",
+          "prev_close": 183.81,
+          "day": "2026-12-10",
+          "close": 179.64,
+          "pct": -2.27
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\BDX_Becton Dickinson\\Company Docs",
+  "transcript_quality": {
+    "scored": "2026-12-11",
+    "ticker": "BDX",
+    "event_date": "2026-12-10",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 1.6 min for 3.0 hours of audio",
+    "speakers": "sherpa-onnx (sherpa-onnx-pyannote-segmentation-3-0 + nemo_en_titanet_large.onnx, threshold 0.85); 27 voices; 16 named by Claude from the introductions",
+    "corrections": "Ravello -> Revello (3); Ravelo -> Revello (3); Liberty -> Liverty (5); Purewick -> PureWick (8); Hemisphere -> HemoSphere (3); Neopack -> Neopak (3); Pixis -> Pyxis (8); Galaflex -> GalaFLEX (2)",
+    "ref_words": 25430,
+    "own_words": 25694,
+    "word_accuracy": 0.9602,
+    "raw_word_accuracy": 0.9305,
+    "words_found": 0.977,
+    "substituted": 420,
+    "missed": 164,
+    "extra": 428,
+    "ref_numbers": 691,
+    "numbers_found": 0.9146,
+    "ref_speakers": 21,
+    "own_speakers": 27,
+    "speaker_accuracy": 0.9513,
+    "speaker_ceiling": 0.9858,
+    "own_file": "BDX 2026-12-10 transcript (own, Whisper).txt",
+    "ref_file": "BDX 2026 Investor Day transcript (Fiscal.ai).txt",
+    "note": ""
+  }
+}

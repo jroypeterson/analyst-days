@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "ticker": "MDT",
+  "company": "Medtronic plc",
+  "event_type": "investor_day",
+  "start": "2026-12-10",
+  "end": "2026-12-11",
+  "materials": [
+    {
+      "kind": "deck",
+      "status": "not_posted",
+      "title": "",
+      "url": "",
+      "file": "",
+      "source": "",
+      "detail": "checked 2026-12-11: the event runs 2026-12-10 to 2026-12-11; Fiscal.ai lists no December event for Medtronic yet and the company's calendar entry has no files",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "transcript",
+      "status": "not_posted",
+      "title": "",
+      "url": "",
+      "file": "",
+      "source": "",
+      "detail": "checked 2026-12-11: the event runs 2026-12-10 to 2026-12-11; Fiscal.ai lists no December event for Medtronic yet and the company's calendar entry has no files",
+      "checked": "2026-12-11"
+    },
+    {
+      "kind": "own_transcript",
+      "status": "not_posted",
+      "title": "",
+      "url": "",
+      "file": "",
+      "source": "",
+      "detail": "checked 2026-12-11: the event runs 2026-12-10 to 2026-12-11; Fiscal.ai lists no December event for Medtronic yet and the company's calendar entry has no files",
+      "checked": "2026-12-11"
+    }
+  ],
+  "takeaways": [],
+  "takeaways_read": null
+}
