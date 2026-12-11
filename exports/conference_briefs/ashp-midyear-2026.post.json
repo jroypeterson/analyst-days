@@ -1,0 +1,177 @@
+{
+  "conference": "ASHP Midyear 2026",
+  "series": "ashp-midyear",
+  "phase": "post",
+  "generated_on": "2026-12-11",
+  "brief": {
+    "summary": [
+      "ASHP's 2027 Pharmacy Forecast puts AI at the center: 85% of leaders expect to retrain staff, only 37% feel ready.",
+      "Drug shortages stay high at 225 active, with chemotherapy shortages rising and sole-manufacturer supply a key risk.",
+      "BD, Baxter and Omnicell pitched connected pharmacy automation; none disclosed financial figures.",
+      "340B pressure continues: ASHP is fighting CMS reimbursement cuts while a court upheld one state's 340B protections."
+    ],
+    "items": [
+      {
+        "title": "2027 ASHP/ASHP Foundation Pharmacy Forecast: AI, direct-to-consumer sales, consolidation (American Society of Health-System Pharmacists)",
+        "tickers": [],
+        "when": "",
+        "lines": [
+          "Released December 7, 2026 at Midyear; 85% of pharmacy leaders expect to retrain staff for AI, only 37% feel prepared.",
+          "Most leaders expect AI misinformation and rising direct-to-consumer (DTC) drug sales to push pharmacists into helping patients interpret drug information; figures not reported.",
+          "Panelists said health systems will lean on automation rather than expanded technician roles to improve patient access; figures not reported.",
+          "The report also covers pharmacy deserts and health-system consolidation; figures not reported."
+        ],
+        "url": "https://www.tmcnet.com/usubmit/-pharmacy-forecast-points-ai-driven-shifts-pharmacists-roles-/2026/12/07/10491732.htm"
+      },
+      {
+        "title": "US drug shortages: chemotherapy and single-manufacturer risk; Lumizyme (Sanofi), Ibrance (Pfizer), Sandimmune (Novartis)",
+        "tickers": [
+          "SNY",
+          "PFE",
+          "NVS"
+        ],
+        "when": "",
+        "lines": [
+          "Q2 2026: 227 active shortages, third straight quarterly rise, versus the all-time high of 323 in Q1 2024 (ASHP).",
+          "Q3 2026: 225 active shortages with chemotherapy shortages rising; 48% of new 2026 shortages are sole-source and 16% are controlled substances.",
+          "Sanofi Lumizyme (Pompe disease) shortage expected December 2026 to February 2027 due to manufacturing issues at its Waterford, Ireland plant.",
+          "Pfizer Ibrance 125 mg capsules and Novartis Sandimmune listed in FDA (Food and Drug Administration) shortage or discontinuation data; volumes not reported."
+        ],
+        "url": "https://medicaidmonitor.org/articles/98cf2374-dbfe-4939-a26d-36d18cc3daf8"
+      },
+      {
+        "title": "Connected medication management, BD VMax Central Fill and predictive inventory intelligence (Becton, Dickinson and Company)",
+        "tickers": [
+          "BDX"
+        ],
+        "when": "",
+        "lines": [
+          "Press release December 7, 2026 at a meeting BD says draws more than 20,000 attendees.",
+          "BD VMax for Central Fill automates replenishment, storage, labeling and dispensing of boxed medications for central outpatient fill; pricing and revenue figures not reported.",
+          "Demand forecasting uses real-world medication order data to set inventory levels across sites of care; figures not reported.",
+          "Bilal Muhsin, president of Connected Care, framed the strategy as linking robotics, dispensing cabinets and smart infusion pumps; financial guidance not reported."
+        ],
+        "url": "https://investors.bd.com/news-events/press-releases/detail/989/bd-showcases-next-wave-of-connected-care-innovation-at-ashp-midyear-clinical-meeting"
+      },
+      {
+        "title": "ExactaVue software for ExactaMix Pro, Mini-Bag Plus adaptor, ready-to-use IV research (Baxter International)",
+        "tickers": [
+          "BAX"
+        ],
+        "when": "",
+        "lines": [
+          "ExactaVue gives remote access to ExactaMix Pro, which automates customized intravenous (IV) solutions such as parenteral nutrition; launch pricing not reported.",
+          "Mini-Bag Plus Container System now offered with a new 13 mm vial adaptor so more drugs fit the same preparation process.",
+          "Baxter-funded study presented December 8 compared ready-to-use (RTU) premixed IV drugs with traditional IV piggyback preparation on errors, staff time and cost; results not reported.",
+          "Received the 2026 ISMP (Institute for Safe Medication Practices) Cheers George DiDomizio Award for premix IV label differentiation; figures not reported."
+        ],
+        "url": "https://stockhouse.com/news/press-releases/2026/12/08/baxter-advances-iv-medication-safety-and-efficiency-with-new-innovations"
+      },
+      {
+        "title": "OmniSphere and autonomous medication management upgrades (Omnicell)",
+        "tickers": [
+          "OMCL"
+        ],
+        "when": "",
+        "lines": [
+          "Release dated December 7, 2026 showcased OmniSphere enhancements, Enterprise Intelligence, Hospital Solutions and Outpatient Services offerings; figures not reported.",
+          "New capabilities: intelligent inventory optimization, visual discrepancy management and mobile central pharmacy operations; pricing and bookings not reported.",
+          "The release gives the meeting dates as December 7 to 10, which conflicts with ASHP's December 6 to 9."
+        ],
+        "url": "https://www.biospace.com/press-releases/omnicell-showcases-autonomous-medication-management-solutions-at-2026-ashp-midyear-clinical-meeting-and-exhibition"
+      },
+      {
+        "title": "Shortage workload and inventory blind spots, survey data (Bluesight, private)",
+        "tickers": [],
+        "when": "",
+        "lines": [
+          "69.7% of respondents still manage drug shortages on spreadsheets; about 31% spend more than 11 hours per week on shortages.",
+          "75.2% report high inventory visibility in central pharmacy, but 65.6% report none in specialty pharmacy and 60% none in retail.",
+          "36.7% now stock medication at 21 or more remote locations, up from 13% a year earlier."
+        ],
+        "url": "https://www.drugtopics.com/view/where-pharmacy-leaders-should-invest-before-complex-therapies-arrive"
+      },
+      {
+        "title": "340B drug discount program and compounding enforcement (ASHP advocacy)",
+        "tickers": [],
+        "when": "",
+        "lines": [
+          "ASHP opposes CMS (Centers for Medicare and Medicaid Services) cuts to 340B reimbursement; rate figures not reported.",
+          "A federal court dismissed a drugmaker's challenge to a state's 340B contract-pharmacy protections on November 24, 2026; figures not reported.",
+          "ASHP urged FDA to enforce peptide compounding requirements; Midyear held a session on 340B developments; figures not reported."
+        ],
+        "url": "https://news.ashp.org/"
+      }
+    ],
+    "expert_minds": [
+      "AI governance: Seth Hartman (University of Chicago Medicine) said normal software review is not enough and autonomy should match the problem.",
+      "Workforce redesign: Drug Topics panels on the Pharmacy Forecast saw order verification moving off-site and warned against making pharmacists passive verifiers.",
+      "Wider technician roles: ASHP's December 9 session argued technicians can work beyond their standard scope across the continuum of care.",
+      "Shortage and inventory operations: Tecsys speakers and Drug Topics coverage stressed early detection and tracking inventory across remote sites."
+    ],
+    "new_topics": [],
+    "fading_topics": [],
+    "topics": [
+      "AI governance and agentic AI",
+      "pharmacy workforce upskilling",
+      "Pharmacy Forecast 2027",
+      "drug shortages and chemotherapy",
+      "sole-source supply risk",
+      "central fill automation",
+      "IV compounding automation and ready-to-use premixes",
+      "inventory visibility across remote sites",
+      "340B reimbursement and litigation",
+      "direct-to-consumer drug sales",
+      "health-system consolidation",
+      "pharmacy technician scope expansion",
+      "pharmacist prescribing",
+      "GLP-1 incretin therapies",
+      "changing vaccine guidance"
+    ],
+    "sources": [
+      {
+        "label": "ASHP 2027 Pharmacy Forecast press release (PR Newswire via TMCnet)",
+        "url": "https://www.tmcnet.com/usubmit/-pharmacy-forecast-points-ai-driven-shifts-pharmacists-roles-/2026/12/07/10491732.htm"
+      },
+      {
+        "label": "ASHP NewsCenter: Plan Effectively for AI in Your Workplace",
+        "url": "https://news.ashp.org/News/MeetingNews/2026/12/07/plan-effectively-for-ai-in-your-workplace"
+      },
+      {
+        "label": "ASHP NewsCenter: 2026 Midyear Meeting News",
+        "url": "https://news.ashp.org/meeting-news/midyear-meeting-news"
+      },
+      {
+        "label": "ASHP NewsCenter home (340B and compounding advocacy)",
+        "url": "https://news.ashp.org/"
+      },
+      {
+        "label": "ASHP drug shortages statistics report",
+        "url": "https://www.ashp.org/-/media/assets/drug-shortages/docs/Drug-Shortages-Report.pdf"
+      },
+      {
+        "label": "Medicaid Monitor: ASHP Q3 2026 chemotherapy shortages",
+        "url": "https://medicaidmonitor.org/articles/98cf2374-dbfe-4939-a26d-36d18cc3daf8"
+      },
+      {
+        "label": "Becker's: 8 new drugs in shortage",
+        "url": "https://www.beckershospitalreview.com/pharmacy/8-new-drugs-in-shortage-3/"
+      },
+      {
+        "label": "BD investor press release",
+        "url": "https://investors.bd.com/news-events/press-releases/detail/989/bd-showcases-next-wave-of-connected-care-innovation-at-ashp-midyear-clinical-meeting"
+      }
+    ],
+    "caveat": "I hit the research tool's usage cap, so I could not open the full Pharmacy Forecast 2027 journal article, ASHP's own Q3 2026 shortage report (the 225 figure comes from a secondary source), the full Omnicell release or the Baxter study results, and I found no stock moves or deals linked to the meeting."
+  },
+  "model": "claude-opus-5-5",
+  "searches": 10,
+  "usage": {
+    "input_tokens": 34,
+    "output_tokens": 11351,
+    "cache_read_input_tokens": 354715,
+    "cache_creation_input_tokens": 47750
+  },
+  "posted_ts": "1796973739.378159",
+  "posted_on": "2026-12-11"
+}
