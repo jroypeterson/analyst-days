@@ -125,7 +125,9 @@ def build(today: date) -> str:
         today=today.isoformat(), chips="".join(chips), sections="".join(sections))
 
 
-_PAGE = """<title>Healthcare Conference Circuit</title>
+_PAGE = """<!DOCTYPE html>
+<meta charset="utf-8">
+<title>Healthcare Conference Circuit</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
   /* Layout: a filter bar, then one band per group; each series is a five-column row

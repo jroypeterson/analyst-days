@@ -607,7 +607,9 @@ def build(rows: list[dict], uni: dict, prov: Optional[dict], today: date,
             .replace("%%FOOTER%%", footer))
 
 
-PAGE = """<title>Analyst Day Listing</title>
+PAGE = """<!DOCTYPE html>
+<meta charset="utf-8">
+<title>Analyst Day Listing</title>
 <style>
   /* Same token family as the lane's conference calendar, so the two pages read as one
      system. Layout: one column, headline count first, then the two years, then the
