@@ -7,36 +7,132 @@
   "end": "2026-12-11",
   "materials": [
     {
-      "kind": "deck",
-      "status": "not_posted",
+      "kind": "transcript",
+      "status": "filed",
       "title": "",
       "url": "",
-      "file": "",
-      "source": "",
-      "detail": "checked 2026-12-11: the event runs 2026-12-10 to 2026-12-11; Fiscal.ai lists no December event for Medtronic yet and the company's calendar entry has no files",
-      "checked": "2026-12-11"
+      "file": "MDT 2026-12-11 Investor Day transcript (Fiscal.ai).txt",
+      "source": "Fiscal.ai (Quartr)",
+      "detail": "",
+      "checked": "2026-12-13"
     },
     {
-      "kind": "transcript",
-      "status": "not_posted",
+      "kind": "deck",
+      "status": "filed",
+      "title": "",
+      "url": "",
+      "file": "MDT 2026-12-11 Investor Day presentation.pdf",
+      "source": "Company website (investorrelations.medtronic.com/events-presentations)",
+      "detail": "",
+      "checked": "2026-12-13"
+    },
+    {
+      "kind": "press_release",
+      "status": "none",
       "title": "",
       "url": "",
       "file": "",
       "source": "",
-      "detail": "checked 2026-12-11: the event runs 2026-12-10 to 2026-12-11; Fiscal.ai lists no December event for Medtronic yet and the company's calendar entry has no files",
-      "checked": "2026-12-11"
+      "detail": "checked 2026-12-13: no release on the company's events entry, no 8-K filed for the day (latest 8-K 2026-11-24), none found by web search",
+      "checked": "2026-12-13"
     },
     {
       "kind": "own_transcript",
-      "status": "not_posted",
+      "status": "filed",
       "title": "",
       "url": "",
-      "file": "",
-      "source": "",
-      "detail": "checked 2026-12-11: the event runs 2026-12-10 to 2026-12-11; Fiscal.ai lists no December event for Medtronic yet and the company's calendar entry has no files",
-      "checked": "2026-12-11"
+      "file": "MDT 2026-12-10 transcript (own, Whisper).txt",
+      "source": "own transcript (Whisper, Mac Studio)",
+      "detail": "against Fiscal.ai's: word accuracy 95.7%, numbers found 96.1%, speakers right 96.2%",
+      "checked": "2026-12-13"
     }
   ],
-  "takeaways": [],
-  "takeaways_read": null
+  "takeaways": [
+    "Long-term targets, each year of the long-range plan FY27-FY30 (fiscal years end late April): more than 5% organic revenue growth, more than 50 bps of adjusted operating margin expansion a year from 24.4% in FY26, high-single-digit EPS growth, ~80% free cash flow conversion (76% in FY26); \"normalized\" removes only the 53rd selling week, a ~150 bps revenue benefit in FY27 and a ~2-point EPS headwind in FY28; no prior-target comparison stated (deck p.129; transcript 03:17:11, 03:33:19, 03:36:52)",
+    "Growth algorithm: the bridge from ~3.5% FY26 organic growth excluding diabetes and cardiac ablation to 5%+ is 150+ bps from four high-growth businesses ($2.6B FY26 revenue: cardiac ablation, renal denervation, pelvic health, surgical robotics), up to 30 bps from the core ($17.1B) and up to 20 bps from diversified businesses ($13.4B); by portfolio Cardiovascular high-single-digit, Neuroscience and Medical Surgical mid-single-digit; future M&A is not in the 5%+ and is described as upside (deck p.116, p.118; transcript 03:09:37, 03:12:13-03:18:30)",
+    "Margin and EPS drivers: mix improves after the MiniMed diabetes separation (~40 bps of benefit in FY27, a further ~50 bps in FY28), product cost falls ~2% a year net of inflation, SG&A grows slower than revenue; FY26 operating margin by portfolio Cardiovascular 26%, Neuroscience 30%, Medical Surgical 24%; FY27 guidance restated at 7.25-7.75% organic growth and ~8% EPS growth at the midpoint; the EPS outlook already absorbs higher R&D and the lost interest on M&A spend (deck p.120-p.123, p.126; transcript 03:19:42-03:22:07, 03:31:03-03:32:13)",
+    "Capital allocation shifts toward growth: $2-3B a year on M&A and venture (tuck-ins), taking M&A from ~15% of capital deployed in FY26 to ~40% over the plan; R&D plus M&A rises from ~$3B a year historically to ~$5-6B; dividend per share to keep rising (49 consecutive years of increases), buybacks normalize from the elevated FY25 level, investment-grade rating kept (deck p.124, p.128; transcript 00:17:13, 03:27:19-03:28:32, 03:35:43)",
+    "Strategy restated by CEO Geoff Martha as \"category leadership\": concentrate where Medtronic can lead and say no elsewhere; four priority areas (electrophysiology; robotics, navigation and digital; vascular intervention; neuromodulation and neurotechnology); three ways to win (extend leadership in established categories, end-to-end platforms such as the AiBLE surgical ecosystem, create new categories); three businesses divested or exited in two years including the diabetes split-off, six acquisitions; near-term pressure named in transcatheter aortic valves, spinal cord and sacral neuromodulation, and China (transcript 00:16:11, 00:20:20, 00:24:12, 03:16:06)"
+  ],
+  "takeaways_read": "2026-12-13",
+  "reaction": {
+    "symbol": "MDT",
+    "checked": "2026-12-13",
+    "source": "Yahoo Finance daily closes",
+    "stock": {
+      "prev_day": "2026-12-09",
+      "prev_close": 93.0,
+      "day": "2026-12-11",
+      "close": 91.3,
+      "pct": -1.83
+    },
+    "benchmarks": [
+      {
+        "symbol": "^GSPC",
+        "label": "S&P 500",
+        "move": {
+          "prev_day": "2026-12-09",
+          "prev_close": 7258.0698,
+          "day": "2026-12-11",
+          "close": 7066.1699,
+          "pct": -2.64
+        }
+      },
+      {
+        "symbol": "XLV",
+        "label": "healthcare (XLV)",
+        "move": {
+          "prev_day": "2026-12-09",
+          "prev_close": 183.81,
+          "day": "2026-12-11",
+          "close": 179.46,
+          "pct": -2.37
+        }
+      }
+    ],
+    "comps": [
+      {
+        "symbol": "ABT",
+        "move": {
+          "prev_day": "2026-12-09",
+          "prev_close": 105.08,
+          "day": "2026-12-11",
+          "close": 104.1,
+          "pct": -0.93
+        }
+      }
+    ]
+  },
+  "folder": "Dropbox\\Companies_Stocks_Sectors_Ratings_Coverage\\MDT_Medtronic\\Company Docs",
+  "site_check": {
+    "checked": "2026-12-13",
+    "url": "https://investorrelations.medtronic.com/events-presentations",
+    "found": "deck (145 pages, filed; Fiscal.ai had none) and two YouTube replays: product demonstrations 2026-12-10 and the main session 2026-12-11; no press release or other documents"
+  },
+  "transcript_quality": {
+    "scored": "2026-12-13",
+    "ticker": "MDT",
+    "event_date": "2026-12-10",
+    "reference": "Fiscal.ai (Quartr)",
+    "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 2.1 min for 4.5 hours of audio",
+    "speakers": "sherpa-onnx (sherpa-onnx-pyannote-segmentation-3-0 + nemo_en_titanet_large.onnx, threshold 0.85); 27 voices; 14 named by Claude from the introductions",
+    "corrections": "Qualey -> Kweli (18); ERCAD -> IRCAD (1); ERCAT -> IRCAD (1); Maranero -> Marinaro (1); AltaViva -> Altaviva (23)",
+    "ref_words": 31001,
+    "own_words": 31582,
+    "word_accuracy": 0.9565,
+    "raw_word_accuracy": 0.9205,
+    "words_found": 0.98,
+    "substituted": 474,
+    "missed": 146,
+    "extra": 727,
+    "ref_numbers": 710,
+    "numbers_found": 0.9606,
+    "ref_speakers": 20,
+    "own_speakers": 27,
+    "speaker_accuracy": 0.9619,
+    "speaker_ceiling": 0.9978,
+    "own_file": "MDT 2026-12-10 transcript (own, Whisper).txt",
+    "ref_file": "MDT 2026-12-11 Investor Day transcript (Fiscal.ai).txt",
+    "note": ""
+  }
 }
