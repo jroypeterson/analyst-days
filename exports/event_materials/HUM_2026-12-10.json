@@ -23,7 +23,7 @@
       "url": "",
       "file": "HUM 2026 Investor Update transcript (Fiscal.ai).txt",
       "source": "Fiscal.ai (Quartr)",
-      "detail": "",
+      "detail": "against the company's own transcript: word accuracy 93.0%, numbers found 95.2%",
       "checked": "2026-12-11"
     },
     {
@@ -33,7 +33,7 @@
       "url": "",
       "file": "HUM 2026-12-10 transcript (own, Whisper).txt",
       "source": "own transcript (Whisper, Mac Studio)",
-      "detail": "against Fiscal.ai's: word accuracy 96.5%, numbers found 96.0%, speakers right 44.4%",
+      "detail": "against Fiscal.ai's: word accuracy 96.5%, numbers found 96.0%, speakers right 44.4%; against the company's own transcript: word accuracy 93.6%, numbers found 95.8%",
       "checked": "2026-12-11"
     },
     {
@@ -67,14 +67,16 @@
   "takeaways_read": "2026-12-11",
   "reaction": {
     "symbol": "HUM",
-    "checked": "2026-12-11",
+    "checked": "2026-12-14",
     "source": "Yahoo Finance daily closes",
     "stock": {
       "prev_day": "2026-12-09",
       "prev_close": 424.0,
       "day": "2026-12-10",
       "close": 425.25,
-      "pct": 0.29
+      "pct": 0.29,
+      "next_day": "2026-12-11",
+      "next_pct": -2.46
     },
     "benchmarks": [
       {
@@ -85,7 +87,9 @@
           "prev_close": 7258.0698,
           "day": "2026-12-10",
           "close": 7046.5698,
-          "pct": -2.91
+          "pct": -2.91,
+          "next_day": "2026-12-11",
+          "next_pct": 0.28
         }
       },
       {
@@ -96,7 +100,9 @@
           "prev_close": 183.81,
           "day": "2026-12-10",
           "close": 179.64,
-          "pct": -2.27
+          "pct": -2.27,
+          "next_day": "2026-12-11",
+          "next_pct": -0.1
         }
       }
     ],
@@ -108,7 +114,9 @@
           "prev_close": 359.68,
           "day": "2026-12-10",
           "close": 346.02,
-          "pct": -3.8
+          "pct": -3.8,
+          "next_day": "2026-12-11",
+          "next_pct": -1.25
         }
       }
     ]
@@ -144,5 +152,63 @@
     "checked": "2026-12-11",
     "url": "https://humana.gcs-web.com/events-and-presentations",
     "found": "1 more document filed: Humana's own transcript of the day; the deck is the same file already filed"
+  },
+  "transcript_quality_company": {
+    "own": {
+      "scored": "2026-12-14",
+      "ticker": "HUM",
+      "event_date": "2026-12-10",
+      "reference": "company transcript",
+      "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 0.9 min for 1.6 hours of audio",
+      "speakers": "sherpa-onnx (sherpa-onnx-pyannote-segmentation-3-0 + nemo_en_titanet_large.onnx, threshold 0.85); 15 voices; 15 named by Claude from the introductions",
+      "corrections": "Centerwell -> CenterWell (9)",
+      "ref_words": 14107,
+      "own_words": 13561,
+      "word_accuracy": 0.9359,
+      "raw_word_accuracy": 0.9252,
+      "words_found": 0.9439,
+      "substituted": 132,
+      "missed": 659,
+      "extra": 113,
+      "ref_numbers": 332,
+      "numbers_found": 0.9578,
+      "ref_speakers": 0,
+      "own_speakers": 13,
+      "speaker_accuracy": null,
+      "speaker_ceiling": null,
+      "missing_stretch_words": 415,
+      "longest_missing_stretch": 415,
+      "longest_missing_starts": "disclaimer the information herein is based on sources we believe",
+      "own_file": "HUM 2026-12-10 transcript (own, Whisper).txt",
+      "ref_file": "HUM 2026-12-10 Investor Update transcript (Humana).pdf",
+      "note": "company"
+    },
+    "fiscal": {
+      "scored": "2026-12-14",
+      "ticker": "HUM",
+      "event_date": "2026-12-10",
+      "reference": "company transcript",
+      "made_by": "Fiscal.ai (Quartr) transcript",
+      "ref_words": 14107,
+      "own_words": 13289,
+      "word_accuracy": 0.9305,
+      "raw_word_accuracy": 0.9069,
+      "words_found": 0.9336,
+      "substituted": 76,
+      "missed": 861,
+      "extra": 43,
+      "ref_numbers": 332,
+      "numbers_found": 0.9518,
+      "ref_speakers": 0,
+      "own_speakers": 13,
+      "speaker_accuracy": null,
+      "speaker_ceiling": null,
+      "missing_stretch_words": 415,
+      "longest_missing_stretch": 415,
+      "longest_missing_starts": "disclaimer the information herein is based on sources we believe",
+      "own_file": "HUM 2026 Investor Update transcript (Fiscal.ai).txt",
+      "ref_file": "HUM 2026-12-10 Investor Update transcript (Humana).pdf",
+      "note": "company"
+    }
   }
 }

@@ -23,7 +23,7 @@
       "url": "",
       "file": "ATRC 2025-03-26 Investor Day transcript (Fiscal.ai).txt",
       "source": "Fiscal.ai (Quartr)",
-      "detail": "",
+      "detail": "against the company's own transcript: word accuracy 93.7%, numbers found 91.9%",
       "checked": "2026-12-09"
     },
     {
@@ -43,7 +43,7 @@
       "url": "",
       "file": "ATRC 2025-03-26 transcript (own, Whisper).txt",
       "source": "own transcript (Whisper, Mac Studio)",
-      "detail": "against Fiscal.ai's: word accuracy 96.3%, numbers found 95.1%",
+      "detail": "against Fiscal.ai's: word accuracy 96.3%, numbers found 95.1%; against the company's own transcript: word accuracy 94.0%, numbers found 93.5%",
       "checked": "2026-12-09"
     },
     {
@@ -138,5 +138,63 @@
     "checked": "2026-12-11",
     "url": "https://ir.atricure.com/events/event-details/atricure-analyst-and-investor-day",
     "found": "1 more document filed (the company's own transcript, 55 pages); deck identical to the one already filed; webcast replay link noted"
+  },
+  "transcript_quality_company": {
+    "own": {
+      "scored": "2026-12-14",
+      "ticker": "ATRC",
+      "event_date": "2025-03-26",
+      "reference": "company transcript",
+      "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 1.6 min for 3.1 hours of audio",
+      "speakers": "none",
+      "corrections": "none",
+      "ref_words": 29665,
+      "own_words": 29467,
+      "word_accuracy": 0.9404,
+      "raw_word_accuracy": 0.9272,
+      "words_found": 0.9511,
+      "substituted": 936,
+      "missed": 515,
+      "extra": 317,
+      "ref_numbers": 566,
+      "numbers_found": 0.9346,
+      "ref_speakers": 0,
+      "own_speakers": 0,
+      "speaker_accuracy": null,
+      "speaker_ceiling": null,
+      "missing_stretch_words": 0,
+      "longest_missing_stretch": 0,
+      "longest_missing_starts": "",
+      "own_file": "ATRC 2025-03-26 transcript (own, Whisper).txt",
+      "ref_file": "ATRC 2025 Investor Day transcript (company-issued).pdf",
+      "note": "company"
+    },
+    "fiscal": {
+      "scored": "2026-12-14",
+      "ticker": "ATRC",
+      "event_date": "2025-03-26",
+      "reference": "company transcript",
+      "made_by": "Fiscal.ai (Quartr) transcript",
+      "ref_words": 29665,
+      "own_words": 29440,
+      "word_accuracy": 0.9366,
+      "raw_word_accuracy": 0.9018,
+      "words_found": 0.9496,
+      "substituted": 881,
+      "missed": 613,
+      "extra": 388,
+      "ref_numbers": 566,
+      "numbers_found": 0.9187,
+      "ref_speakers": 0,
+      "own_speakers": 20,
+      "speaker_accuracy": null,
+      "speaker_ceiling": null,
+      "missing_stretch_words": 0,
+      "longest_missing_stretch": 0,
+      "longest_missing_starts": "",
+      "own_file": "ATRC 2025-03-26 Investor Day transcript (Fiscal.ai).txt",
+      "ref_file": "ATRC 2025 Investor Day transcript (company-issued).pdf",
+      "note": "company"
+    }
   }
 }

@@ -88,6 +88,96 @@ def parse_article(text: str) -> list[dict]:
     return out
 
 
+# --- a transcript the COMPANY posts (JP 2026-12-11/14) --------------------------------
+# Seven companies post one for their own day (FactSet, LSEG or their own typist), as a PDF
+# with no time stamps. People edited it, so it is a second reference beside Fiscal.ai's
+# machine transcript, for words and numbers only. No layout is assumed: a short line that
+# recurs is a running header, footer or speaker label and is dropped; what is left is speech.
+COMPANY_REFERENCE = "company transcript"
+_RECUR_MIN, _RECUR_MAX_WORDS = 3, 12
+# ... and a line of ANY length that sits on four pages in ten is a footer: LSEG prints a
+# 38-word copyright notice on every page (Cigna 2026: 1,860 words read as "speech" before).
+_FOOTER_PAGE_SHARE = 0.4
+# FactSet and Boston Scientific print a clock time between turns ("[01:55:33]"); left in,
+# each was three "numbers" we could never find (McKesson: numbers found 69% before, 2026-12-14).
+_PDF_STAMP = re.compile(r"\[?\b\d{1,2}:\d\d:\d\d\b\]?")
+MISSING_STRETCH = 150        # reference words in a row with nothing of ours beside them
+
+
+def _line_key(line: str) -> str:
+    return re.sub(r"\d+", "#", " ".join(line.split()).lower())
+
+
+def company_blocks(pages: list[list[str]]) -> tuple[list[dict], Counter]:
+    """Lines of each PDF page -> speech blocks (one per page) and the dropped lines."""
+    seen = Counter(_line_key(ln) for page in pages for ln in page if ln.strip())
+    exact = lambda ln: " ".join(ln.split()).lower()      # digits kept: two spoken lines differ by a number
+    on_pages = Counter(key for page in pages for key in {exact(ln) for ln in page if ln.strip()})
+    footer = max(_RECUR_MIN, _FOOTER_PAGE_SHARE * len(pages))
+    dropped, out = Counter(), []
+    for page in pages:
+        keep = []
+        for ln in page:
+            key = _line_key(ln)
+            if not key:
+                continue
+            if key.replace("#", "").strip(" -|/.") == "" or \
+                    (seen[key] >= _RECUR_MIN and len(key.split()) <= _RECUR_MAX_WORDS) or \
+                    on_pages[exact(ln)] >= footer:
+                dropped[key] += 1
+                continue
+            keep.append(" ".join(_PDF_STAMP.sub(" ", ln).split()))
+        if keep:
+            out.append({"t": 0, "speaker": "", "text": " ".join(keep)})
+    return out, dropped
+
+
+def read_pdf_pages(path: Path) -> list[list[str]]:
+    import pypdf
+    return [(page.extract_text() or "").splitlines() for page in pypdf.PdfReader(str(path)).pages]
+
+
+def read_reference(path: Path) -> list[dict]:
+    """A reference transcript of either kind: Fiscal.ai's text file or a company's PDF."""
+    if path.suffix.lower() == ".pdf":
+        return company_blocks(read_pdf_pages(path))[0]
+    return parse(path.read_text(encoding="utf-8"))
+
+
+def missing_stretches(own_blocks: list[dict], ref_blocks: list[dict]) -> dict:
+    """Long runs of the reference with no counterpart in ours: a session the recording
+    does not hold, which no model can be blamed for (Boston Scientific 2025: 5,877 words)."""
+    from rapidfuzz.distance import Levenshtein
+    hyp, ref = words(own_blocks)[0], words(ref_blocks)[0]
+    vocab = {w: n for n, w in enumerate(set(ref) | set(hyp))}
+    runs = []
+    for op in Levenshtein.opcodes([vocab[w] for w in ref], [vocab[w] for w in hyp]):
+        gap = (op.src_end - op.src_start) - (op.dest_end - op.dest_start if op.tag == "replace" else 0)
+        if op.tag in ("delete", "replace") and gap >= MISSING_STRETCH:
+            runs.append((gap, " ".join(ref[op.src_start:op.src_start + 10])))
+    longest = max(runs, default=(0, ""))
+    return {"missing_stretch_words": sum(n for n, _ in runs), "longest_missing_stretch": longest[0],
+            "longest_missing_starts": longest[1]}
+
+
+def company_rows(ticker: str, day: str, company: Path, own: Path | None, fiscal: Path | None,
+                 today: date | None = None) -> dict:
+    """Our transcript and Fiscal.ai's, each scored against the company's own: {"own": row, "fiscal": row}."""
+    ref = read_reference(company)
+    base = {"scored": (today or date.today()).isoformat(), "ticker": ticker, "event_date": day,
+            "reference": COMPANY_REFERENCE}
+    out = {}
+    for key, path in (("own", own), ("fiscal", fiscal)):
+        if path is None:
+            continue
+        text = path.read_text(encoding="utf-8")
+        blocks = [b for b in parse(text) if b["speaker"] != "(no speech)"]
+        head = header(text) if key == "own" else {"made_by": "Fiscal.ai (Quartr) transcript"}
+        out[key] = {**base, **head, **score(blocks, ref), **missing_stretches(blocks, ref),
+                    "own_file": path.name, "ref_file": company.name, "note": "company"}
+    return out
+
+
 def header(text: str) -> dict:
     """`Made by:` and `Speakers:` lines from the top of one of our own transcripts."""
     out = {}
@@ -293,8 +383,11 @@ def _minutes_per_hour(row: dict) -> float | None:
 def summary(rows: list[dict]) -> list[str]:
     """Per model, filed transcripts and model tests apart: events and the word-weighted
     mean of each measure. Speaker accuracy counts only transcripts whose voices were named."""
-    groups = defaultdict(dict)
+    groups, company = defaultdict(dict), defaultdict(dict)
     for r in rows:                                      # one row per event: the newest scoring
+        if r.get("reference") == COMPANY_REFERENCE:
+            company[(r["ticker"], r["event_date"])]["fiscal" if model_of(r).startswith("Fiscal.ai") else "own"] = r
+            continue
         groups[(r.get("note") == "bench", model_of(r))][(r["ticker"], r["event_date"])] = r
     out = []
     for (bench, model), latest in sorted(groups.items()):
@@ -315,6 +408,18 @@ def summary(rows: list[dict]) -> list[str]:
         worst = min(rs, key=lambda r: r["word_accuracy"])
         line += f"\n  lowest: {worst['ticker']} {worst['event_date']} at {worst['word_accuracy']:.1%}"
         out.append(line)
+    both = {k: v for k, v in sorted(company.items()) if "own" in v and "fiscal" in v}
+    if both:
+        out.append("Against the transcript the COMPANY posted (words / numbers found): ours, then Fiscal.ai's")
+        for (ticker, day), v in both.items():
+            o, f = v["own"], v["fiscal"]
+            gap = (f"; {f['longest_missing_stretch']:,} company words in a row absent from the recording"
+                   if f.get("longest_missing_stretch", 0) >= 500 else "")
+            out.append(f"  {ticker} {day}: ours {o['word_accuracy']:.1%} / {o['numbers_found']:.1%}, "
+                       f"Fiscal.ai's {f['word_accuracy']:.1%} / {f['numbers_found']:.1%}{gap}")
+        tot = lambda k, key: sum(v[k][key] * v[k]["ref_words"] for v in both.values()) / sum(v[k]["ref_words"] for v in both.values())
+        out.append(f"  all {len(both)} events: ours {tot('own', 'word_accuracy'):.1%} / {tot('own', 'numbers_found'):.1%}, "
+                   f"Fiscal.ai's {tot('fiscal', 'word_accuracy'):.1%} / {tot('fiscal', 'numbers_found'):.1%}")
     return out
 
 

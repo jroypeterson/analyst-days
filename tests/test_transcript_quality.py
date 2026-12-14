@@ -137,3 +137,72 @@ def test_the_mlx_audio_command_asks_cohere_for_a_clean_transcript_and_removes_it
     assert "--output-path run.cohere-transcribe-2.0-bf16 --format json" in cmd
     assert "'{\"transcript_mode\": \"clean\"}'" in cmd and "rm -f bench16k.wav" in cmd
     assert "transcript_mode" not in tb.engine_command("mlxaudio", "mlx-community/Qwen3-ASR-1.7B-bf16", "run.q.json")
+
+
+# --- a transcript the company posts (JP 2026-12-14) -------------------------------------
+def _speech(i, n=30):
+    return " ".join(f"p{i}w{k}" for k in range(n)) + f" grew {i + 3}% to ${i + 1}.5 billion."
+
+
+def _company_pages(n=12):
+    return [["Humana Inc. (HUM)", "Corrected Transcript", f"{i + 1}", "Ann Lee", "Chief Executive Officer, Humana",
+             "[00:%02d:15]" % i, " ".join(_speech(i).split()[:15]), " ".join(_speech(i).split()[15:]),
+             "Copyright 2001-2026 FactSet"] for i in range(n)]
+
+
+def test_a_company_pdf_keeps_the_speech_and_drops_headers_labels_page_numbers_and_clock_times():
+    blocks, dropped = tq.company_blocks(_company_pages())
+    assert [b["text"] for b in blocks] == [_speech(i) for i in range(12)]
+    assert all(b["speaker"] == "" for b in blocks)
+    assert dropped["ann lee"] == 12 and dropped["#"] == 12 and dropped["humana inc. (hum)"] == 12
+    assert dropped["[#:#:#]"] == 12 and dropped["chief executive officer, humana"] == 12
+
+
+def test_a_line_said_twice_or_a_long_line_that_recurs_is_speech_not_a_header():
+    long_line = "we will keep saying this long sentence because it matters to every one of our many stakeholders"
+    pages = [["Thank you.", long_line, _speech(i)] for i in range(2)] + [[long_line, _speech(2)]] + \
+        [[" ".join(f"q{i}w{k}x" for k in range(20))] for i in range(7)]
+    blocks, dropped = tq.company_blocks(pages)
+    assert blocks[0]["text"].startswith("Thank you. " + long_line) and not dropped      # on 3 pages of 10: said, not printed
+
+
+def test_a_long_notice_printed_on_most_pages_is_a_footer_whatever_its_length():
+    notice = "2026 LSEG. All rights reserved. Republication or redistribution of LSEG content, including by framing, is prohibited without consent"
+    pages = [[" ".join(f"s{i}w{k}x" for k in range(20)), notice] for i in range(10)]
+    blocks, dropped = tq.company_blocks(pages)
+    assert len(blocks) == 10 and not any("LSEG" in b["text"] for b in blocks) and sum(dropped.values()) == 10
+    few = [[" ".join(f"s{i}w{k}x" for k in range(20))] + ([notice] if i < 3 else []) for i in range(10)]
+    assert sum("LSEG" in b["text"] for b in tq.company_blocks(few)[0]) == 3              # on 3 pages of 10: kept
+
+
+def test_a_clock_time_inside_a_kept_line_is_not_left_as_three_numbers():
+    blocks, _ = tq.company_blocks([["Break [01:25:24] and then we resume at 2 pm with 14 people"]])
+    assert blocks[0]["text"] == "Break and then we resume at 2 pm with 14 people"
+    blocks, dropped = tq.company_blocks([["7", "Page 7 of 98 is said aloud here", "- 12 -"]])
+    assert blocks[0]["text"] == "Page 7 of 98 is said aloud here" and sum(dropped.values()) == 2    # a bare page number, once
+
+
+def test_a_session_the_recording_does_not_hold_is_measured_as_a_missing_stretch():
+    ref = [{"t": 0, "speaker": "", "text": _speech(i, 60)} for i in range(12)]
+    own = ref[:4] + ref[8:]                                   # four blocks, about 260 words, absent
+    got = tq.missing_stretches(own, ref)
+    assert 230 <= got["longest_missing_stretch"] <= 280 and got["missing_stretch_words"] == got["longest_missing_stretch"]
+    assert got["longest_missing_starts"].startswith("p4w0 p4w1")
+    assert tq.missing_stretches(ref, ref) == {"missing_stretch_words": 0, "longest_missing_stretch": 0, "longest_missing_starts": ""}
+    one_word_off = [dict(b, text=b["text"].replace("w7 ", "x7 ")) for b in ref]
+    assert tq.missing_stretches(one_word_off, ref)["longest_missing_stretch"] == 0
+    a_sentence_short = [dict(ref[0], text=" ".join(ref[0]["text"].split()[40:]))] + ref[1:]
+    assert tq.missing_stretches(a_sentence_short, ref)["missing_stretch_words"] == 0       # 40 words: not a session
+
+
+def test_company_rows_are_reported_apart_and_never_mixed_into_a_models_average(tmp_path):
+    log = tmp_path / "q.jsonl"
+    base = {"ticker": "HUM", "event_date": "2026-12-10", "ref_words": 1000, "numbers_found": 0.9,
+            "speakers": "none", "speaker_accuracy": None}
+    tq.append_log(dict(base, reference="Fiscal.ai (Quartr)", made_by="Whisper (m) on Mac; 1.0 min for 2.0 hours of audio", word_accuracy=0.96, note=""), log)
+    tq.append_log(dict(base, reference=tq.COMPANY_REFERENCE, made_by="Whisper (m) on Mac; 1.0 min for 2.0 hours of audio", word_accuracy=0.50, note="company", longest_missing_stretch=0), log)
+    tq.append_log(dict(base, reference=tq.COMPANY_REFERENCE, made_by="Fiscal.ai (Quartr) transcript", word_accuracy=0.40, note="company", longest_missing_stretch=5877), log)
+    out = "\n".join(tq.summary(tq.read_log(log)))
+    assert "1 events, 1,000 reference words: word accuracy 96.0%" in out and "Fiscal.ai (Quartr) transcript -" not in out
+    assert "HUM 2026-12-10: ours 50.0% / 90.0%, Fiscal.ai's 40.0% / 90.0%; 5,877 company words in a row absent from the recording" in out
+    assert "all 1 events: ours 50.0% / 90.0%, Fiscal.ai's 40.0% / 90.0%" in out

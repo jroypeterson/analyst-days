@@ -23,7 +23,7 @@
       "url": "",
       "file": "SOLV 2025-03-20 Investor Day transcript (Fiscal.ai).txt",
       "source": "Fiscal.ai (Quartr)",
-      "detail": "",
+      "detail": "against the company's own transcript: word accuracy 94.3%, numbers found 92.2%",
       "checked": "2026-12-09"
     },
     {
@@ -43,7 +43,7 @@
       "url": "",
       "file": "SOLV 2025-03-20 transcript (own, Whisper).txt",
       "source": "own transcript (Whisper, Mac Studio)",
-      "detail": "against Fiscal.ai's: word accuracy 96.8%, numbers found 96.5%",
+      "detail": "against Fiscal.ai's: word accuracy 96.8%, numbers found 96.5%; against the company's own transcript: word accuracy 94.7%, numbers found 97.1%",
       "checked": "2026-12-09"
     },
     {
@@ -158,5 +158,63 @@
     "checked": "2026-12-11",
     "url": "https://investors.solventum.com/news-events/events-presentations/detail/20250320-solventum-investor-day-2025",
     "found": "3 more documents filed (press release with 2028 targets, presenter biographies, the company's own 58-page transcript); deck identical to the filed one; no replay link on the page"
+  },
+  "transcript_quality_company": {
+    "own": {
+      "scored": "2026-12-14",
+      "ticker": "SOLV",
+      "event_date": "2025-03-20",
+      "reference": "company transcript",
+      "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 1.9 min for 3.2 hours of audio",
+      "speakers": "none",
+      "corrections": "none",
+      "ref_words": 32547,
+      "own_words": 32511,
+      "word_accuracy": 0.9472,
+      "raw_word_accuracy": 0.938,
+      "words_found": 0.9659,
+      "substituted": 465,
+      "missed": 644,
+      "extra": 608,
+      "ref_numbers": 592,
+      "numbers_found": 0.9713,
+      "ref_speakers": 0,
+      "own_speakers": 0,
+      "speaker_accuracy": null,
+      "speaker_ceiling": null,
+      "missing_stretch_words": 0,
+      "longest_missing_stretch": 0,
+      "longest_missing_starts": "",
+      "own_file": "SOLV 2025-03-20 transcript (own, Whisper).txt",
+      "ref_file": "SOLV 2025 Investor Day transcript (company-issued).pdf",
+      "note": "company"
+    },
+    "fiscal": {
+      "scored": "2026-12-14",
+      "ticker": "SOLV",
+      "event_date": "2025-03-20",
+      "reference": "company transcript",
+      "made_by": "Fiscal.ai (Quartr) transcript",
+      "ref_words": 32547,
+      "own_words": 32293,
+      "word_accuracy": 0.9435,
+      "raw_word_accuracy": 0.9116,
+      "words_found": 0.9619,
+      "substituted": 389,
+      "missed": 852,
+      "extra": 598,
+      "ref_numbers": 592,
+      "numbers_found": 0.9223,
+      "ref_speakers": 0,
+      "own_speakers": 21,
+      "speaker_accuracy": null,
+      "speaker_ceiling": null,
+      "missing_stretch_words": 0,
+      "longest_missing_stretch": 0,
+      "longest_missing_starts": "",
+      "own_file": "SOLV 2025-03-20 Investor Day transcript (Fiscal.ai).txt",
+      "ref_file": "SOLV 2025 Investor Day transcript (company-issued).pdf",
+      "note": "company"
+    }
   }
 }

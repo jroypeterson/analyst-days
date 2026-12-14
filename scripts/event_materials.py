@@ -450,6 +450,68 @@ def score_transcripts(m: dict, docs: Path, today: date, log: Path | None = None)
     return row
 
 
+def company_transcript(m: dict) -> dict | None:
+    """The transcript the company itself posted for the day, when one is filed (a PDF, kind `other`)."""
+    got = [o for o in m["materials"] if o["kind"] == "other" and o["status"] == "filed"
+           and o["file"].lower().endswith(".pdf") and "transcript" in (o["file"] + " " + o["title"]).lower()]
+    return got[-1] if got else None
+
+
+def score_company(m: dict, docs: Path, today: date, log: Path | None = None) -> dict | None:
+    """JP 2026-12-14: keep Fiscal.ai as the reference, add the company's own transcript as a
+    second score, and "see if fiscal.ai and the company provided one are different". So ours
+    AND Fiscal.ai's are each scored against the company's; both lines of the task say so."""
+    import transcript_quality as tq
+    co = company_transcript(m)
+    filed = lambda kind: [o for o in m["materials"] if o["kind"] == kind and o["status"] == "filed"
+                          and o["file"].lower().endswith(".txt")]
+    own = filed("own_transcript")
+    fis = [o for o in filed("transcript") if REFERENCE_SOURCE in o["source"].lower()]
+    if not co or not (own or fis) or not (docs / co["file"]).is_file():
+        return None
+    path = lambda got: docs / got[-1]["file"] if got and (docs / got[-1]["file"]).is_file() else None
+    try:
+        rows = tq.company_rows(m["ticker"], m["start"], docs / co["file"], path(own), path(fis), today)
+    except SystemExit as exc:
+        print(f"not scored against the company's transcript: {exc}", file=sys.stderr)
+        return None
+    same = lambda r: {k: v for k, v in (r or {}).items() if k != "scored"}
+    before = m.get("transcript_quality_company") or {}
+    for key, row in rows.items():
+        if same(before.get(key)) != same(row):
+            tq.append_log(row, log)
+    m["transcript_quality_company"] = {k: rows[k] if same(before.get(k)) != same(rows[k]) else before[k] for k in rows}
+    for key, got in (("own", own), ("fiscal", fis)):
+        row = m["transcript_quality_company"].get(key)
+        if not row or not got:
+            continue
+        note = f"against the company's own transcript: {quality_line(row)}"
+        if key == "fiscal" and row.get("longest_missing_stretch", 0) >= 500:
+            note += (f"; {row['longest_missing_stretch']:,} words in a row of the company's transcript "
+                     "are not in this recording")
+        base = got[-1]["detail"].split("; against the company's own transcript:")[0]
+        got[-1]["detail"] = note if key == "fiscal" else (f"{base}; {note}" if base else note)
+    return m["transcript_quality_company"]
+
+
+def cmd_company_scores(args) -> int:
+    """Score every event that has a company-posted transcript, and refresh its task."""
+    for path in sorted(MANIFEST_DIR.glob("*_20*.json")):
+        m = json.loads(path.read_text(encoding="utf-8"))
+        if not company_transcript(m) or not m.get("folder"):
+            continue
+        got = score_company(m, Path.home() / m["folder"], date.today())
+        if not got:
+            continue
+        save_manifest(m)
+        print(f"{m['ticker']} {m['start']}: " + "; ".join(f"{k} {quality_line(r)}" for k, r in got.items()))
+        try:
+            refresh(_find(m["ticker"], m["start"]), m)
+        except SystemExit as exc:
+            print(f"  task not refreshed: {exc}", file=sys.stderr)
+    return 0
+
+
 def file_into(docs: Path, got: Path, replace: bool = False) -> str:
     """Copy into Company Docs; never overwrite a different file of the same name
     (`replace` is for a file we made ourselves)."""
@@ -481,6 +543,8 @@ def cmd_add(args) -> int:
     row = score_transcripts(manifest, docs, date.today())
     if row:
         print(f"scored against Fiscal.ai: {quality_line(row)}")
+    for key, r in (score_company(manifest, docs, date.today()) or {}).items():
+        print(f"against the company's own transcript, {key}: {quality_line(r)}")
     save_manifest(manifest)
     refresh(ev, manifest)
     return 0
@@ -836,6 +900,7 @@ def main(argv=None) -> int:
         else:
             a.add_argument("--status", required=True, choices=["link", "not_posted", "none"])
             a.add_argument("--detail", default="")
+    sub.add_parser("company-scores", help="score ours and Fiscal.ai's against every company-posted transcript")
     w = sub.add_parser("site", help="record that the company's own investor site was read")
     w.add_argument("ticker"); w.add_argument("date")
     w.add_argument("--url", required=True, help="the company page that was read")
@@ -849,7 +914,8 @@ def main(argv=None) -> int:
         print(f"{len(rows)} held event(s) still owe takeaways, a transcript or a company-website check")
         return WORK_WAITING if (args.cmd == "check" and work_waiting(rows)) else 0
     return {"fetch": cmd_fetch, "takeaways": cmd_takeaways, "refresh": cmd_refresh,
-            "add": cmd_add, "mark": cmd_mark, "site": cmd_site}[args.cmd](args)
+            "add": cmd_add, "mark": cmd_mark, "site": cmd_site,
+            "company-scores": cmd_company_scores}[args.cmd](args)
 
 
 if __name__ == "__main__":

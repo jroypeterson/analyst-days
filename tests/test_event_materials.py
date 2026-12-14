@@ -432,3 +432,41 @@ def test_a_site_check_needs_the_page_and_what_was_found_and_old_events_are_not_a
     assert "site_check" not in m
     assert em.pending([_task(DONE)], D8 + timedelta(days=em.WINDOW_DAYS), tmp_path) != []
     assert em.pending([_task(DONE)], D8 + timedelta(days=em.WINDOW_DAYS + 1), tmp_path) == []
+
+
+# --- the company's own transcript as a second reference (JP 2026-12-14) -----------------
+def test_ours_and_fiscals_are_each_scored_against_the_companys_transcript(tmp_path, monkeypatch):
+    import transcript_quality as tq
+    spoken = [" ".join(f"p{i}w{k}" for k in range(60)) + f" grew {i + 3}% to ${i + 1}.5 billion." for i in range(24)]
+    monkeypatch.setattr(tq, "read_pdf_pages", lambda path: [[f"{i + 1}", "Ann Lee", s] for i, s in enumerate(spoken)])
+    stamp = lambda rows: "\n".join(f"[00:{i:02d}:00] Ann Lee\n{s}\n" for i, s in rows)
+    (tmp_path / "co.pdf").write_bytes(b"%PDF")
+    (tmp_path / "fis.txt").write_text(stamp([(i, s) for i, s in enumerate(spoken) if not 6 <= i < 16]), encoding="utf-8")
+    (tmp_path / "own.txt").write_text("T D - x\nMade by: Whisper (m) on Mac\nSpeakers: test\n\n"
+                                      + stamp(list(enumerate(spoken))).replace("p3w5 ", "wrong "), encoding="utf-8")
+    m = _manifest(tmp_path)
+    log = tmp_path / "q.jsonl"
+    assert em.score_company(m, tmp_path, D8, log) is None                              # no company transcript filed
+    em.record(m, "other", "filed", D8, file="co.pdf", title="Avantor's own transcript of the day (company-issued)")
+    em.record(m, "other", "filed", D8, file="bios.pdf", title="Presenter biographies")
+    assert em.company_transcript(m)["file"] == "co.pdf"
+    assert em.score_company(m, tmp_path, D8, log) is None and not log.exists()         # nothing of ours or Fiscal's yet
+    em.record(m, "own_transcript", "filed", D8, file="own.txt", source="own transcript (Whisper, Mac Studio)")
+    em.record(m, "transcript", "filed", D8, file="fis.txt", source="Fiscal.ai (Quartr)")
+    em.score_transcripts(m, tmp_path, D8, tmp_path / "main.jsonl")
+    got = em.score_company(m, tmp_path, D8, log)
+    assert got["own"]["substituted"] == 1 and got["own"]["longest_missing_stretch"] == 0
+    assert got["own"]["reference"] == "company transcript" and got["own"]["made_by"] == "Whisper (m) on Mac"
+    assert got["fiscal"]["made_by"] == "Fiscal.ai (Quartr) transcript" and 640 <= got["fiscal"]["longest_missing_stretch"] <= 680
+    item = lambda kind: [o for o in m["materials"] if o["kind"] == kind][0]["detail"]
+    assert item("own_transcript").startswith("against Fiscal.ai's: word accuracy ")
+    assert "; against the company's own transcript: word accuracy 99.9%, numbers found 99.9%" in item("own_transcript")
+    assert item("transcript").startswith("against the company's own transcript: word accuracy ")
+    assert item("transcript").endswith("words in a row of the company's transcript are not in this recording")
+    assert len(log.read_text(encoding="utf-8").splitlines()) == 2
+    before = item("own_transcript")
+    em.score_transcripts(m, tmp_path, date(2026, 12, 9), tmp_path / "main.jsonl")
+    em.score_company(m, tmp_path, date(2026, 12, 9), log)
+    assert len(log.read_text(encoding="utf-8").splitlines()) == 2 and item("own_transcript") == before   # unchanged: once
+    em.score_company(m, tmp_path, date(2026, 12, 10), log)          # run on its own, as `company-scores` does
+    assert item("own_transcript") == before and item("own_transcript").count("against the company's") == 1

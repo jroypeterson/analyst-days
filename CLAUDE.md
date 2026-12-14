@@ -205,6 +205,26 @@ strategic changes or updates or reiteration of what the strategy is."*
     5.83 min per hour; on three of the five long recordings its output filled with repeated
     text (Waystar scored below zero). That is a verdict on the mlx-audio port on multi-hour
     audio, not on the model; Revvity and Veeva, where it did not loop, gave 91-94%.
+  - **The company's own transcript is a second score, and Fiscal.ai's is scored against it
+    too** (JP 2026-12-14: keep Fiscal.ai as the reference, *"it would be good to see if
+    fiscal.ai and the company provided one are different"*). Where a company posts a
+    transcript (filed as kind `other`, a PDF), `add` and `python scripts/event_materials.py
+    company-scores` score OURS and FISCAL.AI'S each against it, log both rows with
+    `reference: company transcript`, and print them on the task's two transcript lines.
+    `transcript_quality.py report` lists them apart; they never enter a model's average.
+    The PDF reader (`company_blocks`) assumes no layout: a line of up to 12 words that
+    recurs 3 times, a bare page number, a clock time, or any line printed on 40% of the
+    pages is a header, speaker label or footer and is dropped; the rest is speech. Words
+    and numbers only, no speakers. Measured 2026-12-14 on eight events: against the
+    company's transcript ours scores 90.6% words / 92.2% numbers and Fiscal.ai's 90.3% /
+    90.9% (the seven without Boston Scientific: 93.3% / 95.6% and 93.1% / 94.3%). The two machine
+    transcripts agree with each other (96-97%) more than either agrees with the edited
+    one, so about four points of our "error" against Fiscal.ai is a ceiling set by how
+    much any verbatim transcript differs from an edited one, and Fiscal.ai is no closer to
+    the company's text than we are. `missing_stretches` reports runs of 150+ reference
+    words with nothing beside them: **Boston Scientific 2025's recording lacks about 7,500
+    of the company transcript's 39,600 words (one stretch of 5,874)**, which is why both
+    score 77% there; that is the recording, not the model.
   - A transcript saved from Fiscal.ai's reading view on 2026-12-08 (AVTR, IQV, ARE, LLY) has
     names and paragraphs but no time stamps; `parse_article` reads it as a reference.
     IQVIA's 90.3% is against that form.

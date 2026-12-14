@@ -23,7 +23,7 @@
       "url": "https://fiscal.ai/company/NYSE_CI/investor-relations/749380/",
       "file": "CI 2026-09-30 Investor Day transcript (Fiscal.ai).txt",
       "source": "Fiscal.ai (Quartr)",
-      "detail": "",
+      "detail": "against the company's own transcript: word accuracy 91.7%, numbers found 93.7%",
       "checked": "2026-12-09"
     },
     {
@@ -43,7 +43,7 @@
       "url": "",
       "file": "CI 2026-09-30 transcript (own, Whisper).txt",
       "source": "own transcript (Whisper, Mac Studio)",
-      "detail": "against Fiscal.ai's: word accuracy 97.4%, numbers found 98.9%, speakers right 79.4%",
+      "detail": "against Fiscal.ai's: word accuracy 97.4%, numbers found 98.9%, speakers right 79.4%; against the company's own transcript: word accuracy 92.1%, numbers found 96.9%",
       "checked": "2026-12-09"
     },
     {
@@ -152,5 +152,63 @@
     "checked": "2026-12-11",
     "url": "https://investors.thecignagroup.com/events-and-presentations/events/event-details/2026/The-Cigna-Group-Investor-Day-2026-nySVBBziOL/default.aspx",
     "found": "1 more document filed (the transcript the company posts, an LSEG StreetEvents edited transcript, 49 pages); deck identical to the one already filed; webcast replay link noted"
+  },
+  "transcript_quality_company": {
+    "own": {
+      "scored": "2026-12-14",
+      "ticker": "CI",
+      "event_date": "2026-09-30",
+      "reference": "company transcript",
+      "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 1.9 min for 4.0 hours of audio",
+      "speakers": "sherpa-onnx (sherpa-onnx-pyannote-segmentation-3-0 + nemo_en_titanet_large.onnx, threshold 0.85); 28 voices; 10 named by Claude from the introductions",
+      "corrections": "none",
+      "ref_words": 31489,
+      "own_words": 30800,
+      "word_accuracy": 0.9206,
+      "raw_word_accuracy": 0.915,
+      "words_found": 0.9419,
+      "substituted": 468,
+      "missed": 1360,
+      "extra": 671,
+      "ref_numbers": 650,
+      "numbers_found": 0.9692,
+      "ref_speakers": 0,
+      "own_speakers": 27,
+      "speaker_accuracy": null,
+      "speaker_ceiling": null,
+      "missing_stretch_words": 508,
+      "longest_missing_stretch": 260,
+      "longest_missing_starts": "lseg streetevents edited transcript ci.n the cigna group investor day",
+      "own_file": "CI 2026-09-30 transcript (own, Whisper).txt",
+      "ref_file": "CI 2026 Investor Day transcript (company-issued).pdf",
+      "note": "company"
+    },
+    "fiscal": {
+      "scored": "2026-12-14",
+      "ticker": "CI",
+      "event_date": "2026-09-30",
+      "reference": "company transcript",
+      "made_by": "Fiscal.ai (Quartr) transcript",
+      "ref_words": 31489,
+      "own_words": 30561,
+      "word_accuracy": 0.9174,
+      "raw_word_accuracy": 0.8735,
+      "words_found": 0.9377,
+      "substituted": 393,
+      "missed": 1568,
+      "extra": 640,
+      "ref_numbers": 650,
+      "numbers_found": 0.9369,
+      "ref_speakers": 0,
+      "own_speakers": 29,
+      "speaker_accuracy": null,
+      "speaker_ceiling": null,
+      "missing_stretch_words": 508,
+      "longest_missing_stretch": 260,
+      "longest_missing_starts": "lseg streetevents edited transcript ci.n the cigna group investor day",
+      "own_file": "CI 2026-09-30 Investor Day transcript (Fiscal.ai).txt",
+      "ref_file": "CI 2026 Investor Day transcript (company-issued).pdf",
+      "note": "company"
+    }
   }
 }

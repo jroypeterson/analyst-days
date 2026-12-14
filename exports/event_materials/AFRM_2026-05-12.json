@@ -23,7 +23,7 @@
       "url": "https://fiscal.ai/company/NASDAQ_AFRM/investor-relations/642603/",
       "file": "AFRM 2026-05-12 Investor Day transcript (Fiscal.ai).txt",
       "source": "Fiscal.ai (Quartr)",
-      "detail": "",
+      "detail": "against the company's own transcript: word accuracy 94.5%, numbers found 96.4%",
       "checked": "2026-12-09"
     },
     {
@@ -43,7 +43,7 @@
       "url": "",
       "file": "AFRM 2026-05-12 transcript (own, Whisper).txt",
       "source": "own transcript (Whisper, Mac Studio)",
-      "detail": "against Fiscal.ai's: word accuracy 96.3%, numbers found 96.7%",
+      "detail": "against Fiscal.ai's: word accuracy 96.3%, numbers found 96.7%; against the company's own transcript: word accuracy 94.5%, numbers found 95.1%",
       "checked": "2026-12-09"
     },
     {
@@ -149,5 +149,63 @@
     "checked": "2026-12-11",
     "url": "https://investors.affirm.com/events/event-details/affirm-investor-forum-2026",
     "found": "2 more documents filed (the company's own transcript, 50 pages; the site's copy of the deck, 130 pages, same slides as the filed Fiscal.ai copy in a sharper 34 MB export); webcast replay link noted; no press release on the day"
+  },
+  "transcript_quality_company": {
+    "own": {
+      "scored": "2026-12-14",
+      "ticker": "AFRM",
+      "event_date": "2026-05-12",
+      "reference": "company transcript",
+      "made_by": "Whisper (mlx-community/whisper-large-v3-turbo) on Jasons-Mac-Studio; 2.0 min for 3.2 hours of audio",
+      "speakers": "none",
+      "corrections": "none",
+      "ref_words": 31962,
+      "own_words": 32181,
+      "word_accuracy": 0.9454,
+      "raw_word_accuracy": 0.9372,
+      "words_found": 0.9666,
+      "substituted": 608,
+      "missed": 459,
+      "extra": 678,
+      "ref_numbers": 506,
+      "numbers_found": 0.9506,
+      "ref_speakers": 0,
+      "own_speakers": 0,
+      "speaker_accuracy": null,
+      "speaker_ceiling": null,
+      "missing_stretch_words": 158,
+      "longest_missing_stretch": 158,
+      "longest_missing_starts": "investor forum may 12 2026 participants affirm zane keller head",
+      "own_file": "AFRM 2026-05-12 transcript (own, Whisper).txt",
+      "ref_file": "AFRM 2026 Investor Forum transcript (company-issued).pdf",
+      "note": "company"
+    },
+    "fiscal": {
+      "scored": "2026-12-14",
+      "ticker": "AFRM",
+      "event_date": "2026-05-12",
+      "reference": "company transcript",
+      "made_by": "Fiscal.ai (Quartr) transcript",
+      "ref_words": 31962,
+      "own_words": 32050,
+      "word_accuracy": 0.9448,
+      "raw_word_accuracy": 0.9129,
+      "words_found": 0.9671,
+      "substituted": 425,
+      "missed": 625,
+      "extra": 713,
+      "ref_numbers": 506,
+      "numbers_found": 0.9644,
+      "ref_speakers": 0,
+      "own_speakers": 33,
+      "speaker_accuracy": null,
+      "speaker_ceiling": null,
+      "missing_stretch_words": 157,
+      "longest_missing_stretch": 157,
+      "longest_missing_starts": "forum may 12 2026 participants affirm zane keller head of",
+      "own_file": "AFRM 2026-05-12 Investor Day transcript (Fiscal.ai).txt",
+      "ref_file": "AFRM 2026 Investor Forum transcript (company-issued).pdf",
+      "note": "company"
+    }
   }
 }
