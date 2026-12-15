@@ -1,78 +1,15 @@
 {
   "schema_version": 1,
   "source": "analyst-days",
-  "generated_at": "2026-12-09T01:04:17Z",
+  "generated_at": "2026-12-15T10:02:16Z",
   "window": {
-    "start": "2026-12-09",
-    "end": "2027-02-07"
+    "start": "2026-12-15",
+    "end": "2027-02-13"
   },
   "counts": {
-    "events": 12
+    "events": 6
   },
   "events": [
-    {
-      "ticker": "ROIV",
-      "company_name": "Roivant Sciences Ltd",
-      "event_type": "investor_day",
-      "start_date": "2026-12-09",
-      "end_date": null,
-      "multi_day": false,
-      "status": "day_of"
-    },
-    {
-      "ticker": "BDX",
-      "company_name": "Becton Dickinson and Co",
-      "event_type": "investor_day",
-      "start_date": "2026-12-10",
-      "end_date": null,
-      "multi_day": false,
-      "status": "day_of"
-    },
-    {
-      "ticker": "HUM",
-      "company_name": "Humana Inc",
-      "event_type": "investor_day",
-      "start_date": "2026-12-10",
-      "end_date": null,
-      "multi_day": false,
-      "status": "day_of"
-    },
-    {
-      "ticker": "MDT",
-      "company_name": "Medtronic plc",
-      "event_type": "investor_day",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-11",
-      "multi_day": true,
-      "status": "day_of"
-    },
-    {
-      "ticker": "TAK",
-      "company_name": "Takeda Pharmaceutical Co Ltd",
-      "event_type": "capital_markets_day",
-      "start_date": "2026-12-10",
-      "end_date": null,
-      "multi_day": false,
-      "status": "day_of"
-    },
-    {
-      "ticker": "NSIS-B.CO",
-      "company_name": "Novonesis A/S (fka Novozymes)",
-      "event_type": "conference",
-      "start_date": "2026-12-11",
-      "end_date": null,
-      "multi_day": false,
-      "status": "confirmed"
-    },
-    {
-      "ticker": "INCY",
-      "company_name": "Incyte Corp",
-      "event_type": "conference",
-      "start_date": "2026-12-12",
-      "end_date": null,
-      "multi_day": false,
-      "status": "confirmed"
-    },
     {
       "ticker": "SOON",
       "company_name": "Sonova Holding AG",
@@ -114,6 +51,15 @@
       "company_name": "Sonova Holding AG",
       "event_type": "conference",
       "start_date": "2027-01-15",
+      "end_date": null,
+      "multi_day": false,
+      "status": "confirmed"
+    },
+    {
+      "ticker": "MMSI",
+      "company_name": "Merit Medical Systems, Inc.",
+      "event_type": "investor_day",
+      "start_date": "2027-02-11",
       "end_date": null,
       "multi_day": false,
       "status": "confirmed"
