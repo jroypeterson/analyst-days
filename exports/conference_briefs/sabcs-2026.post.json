@@ -1,0 +1,194 @@
+{
+  "conference": "SABCS 2026",
+  "series": "sabcs",
+  "phase": "post",
+  "generated_on": "2026-12-15",
+  "brief": {
+    "summary": [
+      "A Merck/Kelun antibody-drug conjugate roughly doubled progression-free survival as first treatment for metastatic triple-negative breast cancer, but only in Chinese patients.",
+      "AstraZeneca's camizestrant failed as a first treatment in SERENA-4, with progression-free survival hazard ratio 0.90, while Lilly's imlunestrant showed longer survival in ESR1-mutated patients.",
+      "Adding Keytruda only after surgery failed in early triple-negative breast cancer, while giving it before surgery kept a 7-year survival advantage.",
+      "Doing less treatment dominated: stopping HER2 drugs, skipping surgery or radiation, and dropping chemotherapy were all tested, which is a volume risk for HER2 franchises."
+    ],
+    "items": [
+      {
+        "title": "OptiTROP-Breast03, sacituzumab tirumotecan (sac-TMT, an antibody-drug conjugate targeting the TROP2 protein) (Kelun-Biotech; Merck as MK-2870)",
+        "tickers": [
+          "6990.HK",
+          "MRK"
+        ],
+        "when": "",
+        "lines": [
+          "Phase 3, first-line metastatic triple-negative breast cancer (TNBC), n=537, all treated in China; median follow-up 13.2 months.",
+          "Median progression-free survival (PFS) 12.1 vs 6.0 months vs chemotherapy, hazard ratio (HR) 0.41; confidence interval (CI) and p-value not reported in sources seen.",
+          "Overall survival (OS) immature: HR 0.66, 95% CI 0.44-1.00.",
+          "Experts flagged mouth sores (stomatitis) and eye toxicity; the global TroFuse-011 trial is still running, so results outside China are not yet confirmed (figures not reported)."
+        ],
+        "url": "https://www.biospace.com/press-releases/results-from-the-phase-iii-optitrop-breast03-study-of-sacituzumab-tirumotecan-sac-tmt-in-first-line-tnbc-presented-at-the-2026-sabcs"
+      },
+      {
+        "title": "EMBER-3 final overall survival, imlunestrant (an oral SERD, selective estrogen receptor degrader) (Eli Lilly)",
+        "tickers": [
+          "LLY"
+        ],
+        "when": "",
+        "lines": [
+          "874 patients randomized: imlunestrant n=331, standard of care n=330, imlunestrant plus abemaciclib n=213.",
+          "ESR1-mutated patients: median OS 34.4 vs 23.2 months, HR 0.65, 95% CI 0.47-0.90.",
+          "Only 2 of 3 PFS endpoints were met, so the OS comparison was tested at a limited significance level, weakening its statistical standing.",
+          "Imlunestrant plus abemaciclib: PFS 10.9 vs 5.5 months vs imlunestrant alone, HR 0.59."
+        ],
+        "url": "https://sabcs.org/events/2026/general-session-3-2/"
+      },
+      {
+        "title": "SERENA-4 negative, camizestrant plus palbociclib as first treatment (AstraZeneca; palbociclib from Pfizer)",
+        "tickers": [
+          "AZN",
+          "PFE"
+        ],
+        "when": "",
+        "lines": [
+          "Phase 3, first-line advanced hormone-receptor-positive disease, n=1,371 (686 camizestrant vs 685 anastrozole, each with palbociclib).",
+          "Median PFS 30.9 vs 27.6 months, HR 0.90, 95% CI 0.79-1.03, p=0.123; primary endpoint missed.",
+          "ESR1 mutations found in the blood at progression: 3% with camizestrant vs 40% with anastrozole.",
+          "Light flashes (photopsia) 21% vs 5% and slow heart rate (bradycardia) 17% vs 1%, all grade 1-2."
+        ],
+        "url": "https://wisevoter.com/world/2026/12/14/oral-serd-trials-san-antonio-symposium"
+      },
+      {
+        "title": "SWOG S1418/NRG BR006 and KEYNOTE-522 in early TNBC, pembrolizumab (Keytruda) (Merck)",
+        "tickers": [
+          "MRK"
+        ],
+        "when": "",
+        "lines": [
+          "S1418: 1 year of pembrolizumab after surgery for leftover cancer, n=1,108; invasive disease-free survival HR 0.92, not significant; 442 recurrence events.",
+          "S1418: numerically better only in PD-L1-positive tumors, not significant; grade 3 or worse side effects 19%.",
+          "KEYNOTE-522, smaller node-negative (T2N0) tumors: 7-year event-free survival 85.2% vs 72.2%, HRs about 0.5 at about 94 months.",
+          "KEYNOTE-522 same group: 7-year OS 92.3% vs 84.0%; CI not reported in sources seen."
+        ],
+        "url": "https://www.targetedonc.com/view/sabcs-2026-general-session-1-tnbc-highlights"
+      },
+      {
+        "title": "lidERA follow-up data, Wilserdly (giredestrant) (Roche)",
+        "tickers": [
+          "RHHBY"
+        ],
+        "when": "",
+        "lines": [
+          "FDA approved the drug for use after surgery on November 23, 2026; lidERA n=4,170, 3-year invasive disease-free survival 92.4% vs 89.6%, HR 0.70.",
+          "Substudy with abemaciclib (Lilly): 5% stopped treatment due to side effects; no new safety signals; too few recurrence events to judge efficacy.",
+          "Fewer stops due to side effects vs standard hormone therapy (figures not reported); overall survival immature, positive trend."
+        ],
+        "url": "https://www.biospace.com/press-releases/roche-sabcs-2026-data-reinforce-the-role-of-wilserdly-as-a-potential-new-standard-of-care-in-early-stage-er-positive-breast-cancer"
+      },
+      {
+        "title": "HER2-positive de-escalation: STOP-HER2 (Roche's trastuzumab/pertuzumab), ADAPT-HER2-IV (Enhertu, AstraZeneca/Daiichi Sankyo), AMATERAS-BC",
+        "tickers": [
+          "RHHBY",
+          "AZN",
+          "4568.T"
+        ],
+        "when": "",
+        "lines": [
+          "STOP-HER2 Phase 2: more than 88% alive without progression 1 year after stopping HER2 drugs following at least 3 years of disease control.",
+          "STOP-HER2: 19 of 21 blood-test (ctDNA) negative patients had no progression; both ctDNA-positive patients progressed.",
+          "ADAPT-HER2-IV: 18 weeks of Enhertu alone before surgery gave complete-response rates similar to chemotherapy-based treatment in stage 2 (figures not reported).",
+          "AMATERAS-BC, n=353: patients who skipped surgery had 98.5% free of distant spread and 99% alive at about 4 years."
+        ],
+        "url": "https://ecancer.org/en/news/29375-sabcs-2026-patients-with-metastatic-her2-positive-breast-cancer-who-experienced-durable-responses-to-her2-targeted-therapy-may-stop-treatment-after-three-years"
+      },
+      {
+        "title": "LEONARDA-2, lerociclib, an oral CDK4/6 inhibitor, plus letrozole (Genor Biopharma)",
+        "tickers": [
+          "6998.HK"
+        ],
+        "when": "",
+        "lines": [
+          "Phase 3, double-blind, China, first-line advanced hormone-receptor-positive disease; patient number not reported.",
+          "Median PFS 40.57 vs 16.56 months vs placebo plus letrozole, HR 0.404, p<0.0001.",
+          "Most common severe side effects were blood-related; no new safety signals."
+        ],
+        "url": "https://www.tipranks.com/news/company-announcements/updated-phase-iii-lerociclib-results-presented-at-sabcs-2026"
+      }
+    ],
+    "expert_minds": [
+      "Treating less without losing outcomes: stopping HER2 drugs, skipping chemotherapy, radiation and surgery (Breast Cancer Research Foundation wrap-up, Priya Malhotra PhD).",
+      "Triple-negative disease dominated the main stage, the timing of immunotherapy became clearer, and AI reached the general sessions (Dr. Maria Hafez, OncoDaily).",
+      "HER2 treatment is moving from always intensifying to adjusting by response, guided by early response, ctDNA blood tests and tumor biology (Dr. Armando Orlandi, OncoDaily).",
+      "Co-directors Kaklamani and Arteaga highlighted a record of more than 2,400 abstracts and AMATERAS-BC's question of skipping surgery (SABCS Meeting News)."
+    ],
+    "new_topics": [
+      "TROP2 antibody-drug conjugates moving to first treatment for metastatic triple-negative disease (OptiTROP-Breast03)",
+      "Skipping breast surgery or radiation as a main-session topic (AMATERAS-BC, PROSPECT)",
+      "Stopping HER2 drugs in metastatic disease after durable control (STOP-HER2)",
+      "Negative readouts for using an oral SERD as first treatment (SERENA-4)",
+      "Immunotherapy given only after surgery failing in early triple-negative disease (S1418/BR006)"
+    ],
+    "fading_topics": [
+      "Menopause and hormone replacement therapy care for survivors, prominent in 2025 coverage",
+      "Risk-based screening from the WISDOM study, highlighted in 2025",
+      "Alcohol and breast cancer risk, a 2025 coverage item"
+    ],
+    "topics": [
+      "oral SERDs",
+      "TROP2 antibody-drug conjugates",
+      "triple-negative first-line",
+      "immunotherapy timing",
+      "HER2 de-escalation",
+      "surgery omission",
+      "radiotherapy omission",
+      "ctDNA liquid biopsy",
+      "AI pathology models",
+      "CDK4/6 inhibitors",
+      "GLP-1 drugs",
+      "vaccines",
+      "lifestyle medicine"
+    ],
+    "sources": [
+      {
+        "label": "SABCS General Session 3 abstracts (EMBER-3, SERENA-4)",
+        "url": "https://sabcs.org/events/2026/general-session-3-2/"
+      },
+      {
+        "label": "SABCS General Session 1 abstract (S1418)",
+        "url": "https://sabcs.org/events/2026/general-session-1-2/"
+      },
+      {
+        "label": "SABCS Meeting News, co-directors welcome",
+        "url": "https://www.sabcsmeetingnews.org/welcome-to-sabcs-2026/"
+      },
+      {
+        "label": "Kelun-Biotech OptiTROP-Breast03 release",
+        "url": "https://www.biospace.com/press-releases/results-from-the-phase-iii-optitrop-breast03-study-of-sacituzumab-tirumotecan-sac-tmt-in-first-line-tnbc-presented-at-the-2026-sabcs"
+      },
+      {
+        "label": "Roche Wilserdly SABCS release",
+        "url": "https://www.biospace.com/press-releases/roche-sabcs-2026-data-reinforce-the-role-of-wilserdly-as-a-potential-new-standard-of-care-in-early-stage-er-positive-breast-cancer"
+      },
+      {
+        "label": "Targeted Oncology General Session 1",
+        "url": "https://www.targetedonc.com/view/sabcs-2026-general-session-1-tnbc-highlights"
+      },
+      {
+        "label": "Targeted Oncology ADC and immunotherapy",
+        "url": "https://www.targetedonc.com/view/sabcs-2026-new-adc-and-immunotherapy-data-in-breast-cancer"
+      },
+      {
+        "label": "Oral SERD trials summary (aggregator)",
+        "url": "https://wisevoter.com/world/2026/12/14/oral-serd-trials-san-antonio-symposium"
+      }
+    ],
+    "caveat": "Tool limits stopped full-text checks: SERENA-4 and EMBER-3 hazard ratios came from an aggregator, while HORIZON-Breast07, ADAPT-HER2-IV, gedatolisib-versus-giredestrant figures and share-price moves went unverified."
+  },
+  "model": "claude-opus-5-5",
+  "searches": 8,
+  "usage": {
+    "input_tokens": 40,
+    "output_tokens": 13386,
+    "cache_read_input_tokens": 500838,
+    "cache_creation_input_tokens": 71135
+  },
+  "posted_ts": "1797335169.282759",
+  "posted_on": "2026-12-15"
+}
