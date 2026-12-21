@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "source": "analyst-days",
-  "generated_at": "2026-12-15T10:02:16Z",
+  "generated_at": "2026-12-21T21:04:19Z",
   "window": {
-    "start": "2026-12-15",
-    "end": "2027-02-13"
+    "start": "2026-12-21",
+    "end": "2027-02-19"
   },
   "counts": {
-    "events": 6
+    "events": 8
   },
   "events": [
     {
@@ -22,6 +22,15 @@
     {
       "ticker": "OSSFF",
       "company_name": "Embla Medical hf.",
+      "event_type": "conference",
+      "start_date": "2027-01-11",
+      "end_date": null,
+      "multi_day": false,
+      "status": "confirmed"
+    },
+    {
+      "ticker": "ROIV",
+      "company_name": "Roivant Sciences Ltd",
       "event_type": "conference",
       "start_date": "2027-01-11",
       "end_date": null,
@@ -54,6 +63,15 @@
       "end_date": null,
       "multi_day": false,
       "status": "confirmed"
+    },
+    {
+      "ticker": "IDXX",
+      "company_name": "IDEXX Laboratories Inc",
+      "event_type": "analyst_day",
+      "start_date": "2027-01-18",
+      "end_date": null,
+      "multi_day": false,
+      "status": "reminded_30"
     },
     {
       "ticker": "MMSI",
