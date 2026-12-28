@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "source": "analyst-days",
-  "generated_at": "2026-12-21T21:04:19Z",
+  "generated_at": "2026-12-28T22:23:59Z",
   "window": {
-    "start": "2026-12-21",
-    "end": "2027-02-19"
+    "start": "2026-12-28",
+    "end": "2027-02-26"
   },
   "counts": {
-    "events": 8
+    "events": 13
   },
   "events": [
     {
@@ -47,6 +47,15 @@
       "status": "confirmed"
     },
     {
+      "ticker": "TAK",
+      "company_name": "Takeda Pharmaceutical Co Ltd",
+      "event_type": "conference",
+      "start_date": "2027-01-13",
+      "end_date": null,
+      "multi_day": false,
+      "status": "confirmed"
+    },
+    {
       "ticker": "SOON",
       "company_name": "Sonova Holding AG",
       "event_type": "conference",
@@ -74,10 +83,46 @@
       "status": "reminded_30"
     },
     {
+      "ticker": "IDXX",
+      "company_name": "IDEXX Laboratories Inc",
+      "event_type": "conference",
+      "start_date": "2027-01-18",
+      "end_date": null,
+      "multi_day": false,
+      "status": "confirmed"
+    },
+    {
       "ticker": "MMSI",
       "company_name": "Merit Medical Systems, Inc.",
       "event_type": "investor_day",
       "start_date": "2027-02-11",
+      "end_date": null,
+      "multi_day": false,
+      "status": "confirmed"
+    },
+    {
+      "ticker": "JPM",
+      "company_name": "JPMorgan Chase & Co",
+      "event_type": "investor_day",
+      "start_date": "2027-02-22",
+      "end_date": null,
+      "multi_day": false,
+      "status": "confirmed"
+    },
+    {
+      "ticker": "GN DC",
+      "company_name": "GN Store Nord A/S",
+      "event_type": "capital_markets_day",
+      "start_date": "2027-02-24",
+      "end_date": null,
+      "multi_day": false,
+      "status": "confirmed"
+    },
+    {
+      "ticker": "SHL GY",
+      "company_name": "Siemens Healthineers AG",
+      "event_type": "investor_day",
+      "start_date": "2027-02-25",
       "end_date": null,
       "multi_day": false,
       "status": "confirmed"
