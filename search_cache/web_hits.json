@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
  "provider": "codex",
- "generated_at": "2026-12-24T09:40:43Z",
+ "generated_at": "2026-12-31T09:40:33Z",
  "host": "Jasons-Mac-Studio.local",
  "scan_set_count": 368,
  "searched_count": 368,
  "failed": {},
  "quota_stop": "",
  "usage": {
-  "input_tokens": 4846810,
-  "cached_input_tokens": 3884528,
-  "output_tokens": 17452,
+  "input_tokens": 5158266,
+  "cached_input_tokens": 4163029,
+  "output_tokens": 16608,
   "calls": 31
  },
  "results": {
@@ -18,7 +18,20 @@
    "hit": null
   },
   "1SXP.DE": {
-   "hit": null
+   "hit": {
+    "claimed_date": "2027-05-20",
+    "claimed_type": "capital_markets_day",
+    "ticker": "1SXP.DE",
+    "title": "SCHOTT Pharma AG & Co. KGaA capital markets day",
+    "url": "https://ir.schott-pharma.com/investor-relations/media/document/42f6a783-8345-478e-9a3d-223cf280bb30/assets/20261210_FY_Analyst_Call_Presentation_final.pdf?disposition=inline#page=17",
+    "snippet": "th@schott.com Jasko.Terzic@schott.com Corporate Communications Claudia1.Mueller@schott.com Katrin.Schreyer@schott.com Upcoming Investor Events Jan 18, 2027 Kepler Cheuvreux German Corporate Conference, Frankfurt Mar 16, 2027 Jefferies Pan-European Mid-Cap Conference, London Mar 17, 2027 Bank of America MedTech Bus Tour, Frankfurt Mar 24, 2027 BNP Healthcare Conference, London Capital Markets Update (CMU) Mainz, May 20, 2027 ... nd percentages may not precisely reflect the absolute figures to which they refer. For technical reasons, there may be differences in formatting between the accounting records appearing in this document and those published pursuant to legal requirements. Disclaimer 16,22 cm 17,92 cm 1,13 cm 4,83 cm 4,26 cm 1,13 cm 32,73 cm 16,79 cm 32,73 cm1,13 cm Business Update Christian Mias, CEO \u00a9 SCHOTT Pharma3 16,22 cm 17,92 cm 1,13 cm 4,83 cm 4,26 cm 1,13 cm 32,73 cm 16,79 cm 32,73 cm1,13 cm \u00a9 SCHOTT Pharma4 FY 2026: Revenue tops EUR 1 billion for the first time \u25aa EUR 289m EBITDA (margin of 27.4 %) 58% HVS revenue share (+1 percentage point year-over-year) EUR 1,054m Revenue (+6.2 % at constant currencies) 16,22 cm",
+    "score": 1.0,
+    "source_text": " th@schott.com Jasko.Terzic@schott.com Corporate Communications Claudia1.Mueller@schott.com Katrin.Schreyer@schott.com Upcoming Investor Events Jan 18, 2027 Kepler Cheuvreux German Corporate Conference, Frankfurt Mar 16, 2027 Jefferies Pan-European Mid-Cap Conference, London Mar 17, 2027 Bank of America MedTech Bus Tour, Frankfurt Mar 24, 2027 BNP Healthcare Conference, London Capital Markets Update (CMU) Mainz, May 20, 2027 ... nd percentages may not precisely reflect the absolute figures to which they refer. For technical reasons, there may be differences in formatting between the accounting records appearing in this document and those published pursuant to legal requirements. Disclaimer 16,22 cm 17,92 cm 1,13 cm 4,83 cm 4,26 cm 1,13 cm 32,73 cm 16,79 cm 32,73 cm1,13 cm Business Update Christian Mias, CEO \u00a9 SCHOTT Pharma3 16,22 cm 17,92 cm 1,13 cm 4,83 cm 4,26 cm 1,13 cm 32,73 cm 16,79 cm 32,73 cm1,13 cm \u00a9 SCHOTT Pharma4 FY 2026: Revenue tops EUR 1 billion for the first time \u25aa EUR 289m EBITDA (margin of 27.4 %) 58% HVS revenue share (+1 percentage point year-over-year) EUR 1,054m Revenue (+6.2 % at constant currencies) 16,22 cm",
+    "verified": true,
+    "date_on_page": true
+   },
+   "claimed_date": "2027-05-20",
+   "claimed_type": "capital_markets_day"
   },
   "207940": {
    "hit": null
@@ -106,11 +119,11 @@
     "claimed_date": null,
     "claimed_type": "capital_markets_day",
     "ticker": "AFX DE",
-    "title": "Carl Zeiss Meditec AG capital markets day",
-    "url": "https://www.zeiss.com/content/dam/med-ag/investor-relations/financial-calendar/conference-calls/afx_transcript_12m_202526.pdf/_jcr_content/renditions/original./afx_transcript_12m_202526.pdf",
-    "snippet": "about the mid to long term. Of course we\u2019ve given it some consideration. Bronwyn and I discussed some of that even before she started, of course only on weekends and late-night calls. That\u2019s something I would want to leave to Bronwyn to talk about because it\u2019s a question of mid- to long-term strategy that\u2019s being evaluated. We do plan on having a Capital Markets Day sometime next year. I would expect there will be more to come. As you can imagine, ZEISS in general is a very innovation-driven company, since 1846. We\u2019re always driven by innovations. 1:05:44 Jon (Barclays) Great, thank you very much. 1:05:46 Sebastian Frericks Okay, then the last one from the digital Zoom call is Oliver from ODDO. Oliver, please",
+    "title": "Carl Zeiss Meditec AG (ETR:AFX) Q4 2026 Earnings Call Transcript & Audio",
+    "url": "https://stockanalysis.com/quote/etr/AFX/transcripts/692341-q4-2026/",
+    "snippet": "ctually Bronwyn and I discussed some of that even before she started, of course, only on weekends, right? And late-night calls. That is something that I would want to actually leave to Bronwyn to talk about, because that's a question about mid- to long-term strategy that's being evaluated. W e do plan of having, or not we, but you plan of having a Capital Markets Day sometime next year. I would expect that there will be more to come. Y ou can imagine, Zeiss in general, well, I mean, we're an innovation-driven company since 1846, so we're always driven by innovations. Jonathan Unwin Analyst, Barclays Thank you very much. Sebastian Frericks Head of Finance, Investor Relations, Carl Zeiss Meditec Okay, then the l",
     "score": 1.0,
-    "source_text": " about the mid to long term. Of course we\u2019ve given it some consideration. Bronwyn and I discussed some of that even before she started, of course only on weekends and late-night calls. That\u2019s something I would want to leave to Bronwyn to talk about because it\u2019s a question of mid- to long-term strategy that\u2019s being evaluated. We do plan on having a Capital Markets Day sometime next year. I would expect there will be more to come. As you can imagine, ZEISS in general is a very innovation-driven company, since 1846. We\u2019re always driven by innovations. 1:05:44 Jon (Barclays) Great, thank you very much. 1:05:46 Sebastian Frericks Okay, then the last one from the digital Zoom call is Oliver from ODDO. Oliver, please",
+    "source_text": "Carl Zeiss Meditec AG (ETR:AFX) Q4 2026 Earnings Call Transcript & Audio ctually Bronwyn and I discussed some of that even before she started, of course, only on weekends, right? And late-night calls. That is something that I would want to actually leave to Bronwyn to talk about, because that's a question about mid- to long-term strategy that's being evaluated. W e do plan of having, or not we, but you plan of having a Capital Markets Day sometime next year. I would expect that there will be more to come. Y ou can imagine, Zeiss in general, well, I mean, we're an innovation-driven company since 1846, so we're always driven by innovations. Jonathan Unwin Analyst, Barclays Thank you very much. Sebastian Frericks Head of Finance, Investor Relations, Carl Zeiss Meditec Okay, then the l",
     "verified": true,
     "date_on_page": false
    },
@@ -155,11 +168,11 @@
     "claimed_date": null,
     "claimed_type": "capital_markets_day",
     "ticker": "AMP IM",
-    "title": "Amplifon completa l\u2019acquisizione di GN Hearing e diventa un leader globale integrato nell\u2019hearing care | Amplifon Corporate",
-    "url": "https://corporate.amplifon.com/it/investors/comunicati-stampa/f-cs-closing-acquisizione-gn-hearing-30-11-2026.html",
-    "snippet": "ra, facendo leva sui due hub strategici, uno a Ballerup (Danimarca) e l\u2019altro a Milano (Italia). GN Hearing continuer\u00e0 a operare come attivit\u00e0 wholesale dedicata, al servizio di audioprotesisti, retailer indipendenti e altri clienti wholesale del settore, come parte della Divisione Hearing Technology & Wholesale. Amplifon prevede di organizzare un Capital Markets Day dedicato a investitori e analisti nel primo semestre del 2027 per fornire al mercato finanziario un aggiornamento sulle proprie priorit\u00e0 strategiche e ambizioni finanziarie, inclusi ulteriori dettagli sul processo di integrazione di GN Hearing. La documentazione presentata sar\u00e0 resa disponibile sul sito internet della Societ\u00e0 nei tempi congrui. AD",
+    "title": "Amplifon completes the acquisition of GN Hearing and creates a global integrated leader in hearing care | Amplifon Corporate",
+    "url": "https://corporate.amplifon.com/en/investors/press-releases/f-pr-closing-gn-hering-acquisition-30-11-2026",
+    "snippet": ", one in Ballerup (Denmark) and the other in Milan (Italy). GN Hearing will continue to operate as a dedicated wholesale business, serving hearing care professionals, independent retailers and other wholesale customers across the industry, as the Group\u2019s Hearing Technology & Wholesale Division. In the first half of 2027, Amplifon expects to hold a Capital Markets Day for investors and analysts to provide the financial market with an update on its strategic priorities and financial ambitions, including further details on GN Hearing\u2019s integration process. The documentation presented will be made available on the Company\u2019s website in due course. ADVISORS Amplifon was advised by Goldman Sachs Bank Europe SE, Succu",
     "score": 1.0,
-    "source_text": "Amplifon completa l\u2019acquisizione di GN Hearing e diventa un leader globale integrato nell\u2019hearing care | Amplifon Corporate ra, facendo leva sui due hub strategici, uno a Ballerup (Danimarca) e l\u2019altro a Milano (Italia). GN Hearing continuer\u00e0 a operare come attivit\u00e0 wholesale dedicata, al servizio di audioprotesisti, retailer indipendenti e altri clienti wholesale del settore, come parte della Divisione Hearing Technology & Wholesale. Amplifon prevede di organizzare un Capital Markets Day dedicato a investitori e analisti nel primo semestre del 2027 per fornire al mercato finanziario un aggiornamento sulle proprie priorit\u00e0 strategiche e ambizioni finanziarie, inclusi ulteriori dettagli sul processo di integrazione di GN Hearing. La documentazione presentata sar\u00e0 resa disponibile sul sito internet della Societ\u00e0 nei tempi congrui. AD",
+    "source_text": "Amplifon completes the acquisition of GN Hearing and creates a global integrated leader in hearing care | Amplifon Corporate , one in Ballerup (Denmark) and the other in Milan (Italy). GN Hearing will continue to operate as a dedicated wholesale business, serving hearing care professionals, independent retailers and other wholesale customers across the industry, as the Group\u2019s Hearing Technology & Wholesale Division. In the first half of 2027, Amplifon expects to hold a Capital Markets Day for investors and analysts to provide the financial market with an update on its strategic priorities and financial ambitions, including further details on GN Hearing\u2019s integration process. The documentation presented will be made available on the Company\u2019s website in due course. ADVISORS Amplifon was advised by Goldman Sachs Bank Europe SE, Succu",
     "verified": true,
     "date_on_page": false
    },
@@ -244,37 +257,10 @@
    "hit": null
   },
   "BDX": {
-   "hit": {
-    "claimed_date": "2026-12-10",
-    "claimed_type": "investor_day",
-    "ticker": "BDX",
-    "title": "BD to Host Investor Day on December 10, 2026 :: Becton, Dickinson and Company (BDX)",
-    "url": "https://investors.bd.com/news-events/press-releases/detail/985/bd-to-host-investor-day-on-december-10-2026",
-    "snippet": "BD to Host Investor Day on December 10, 2026 :: Becton, Dickinson and Company (BDX) Skip to main content Skip to section navigation Skip to footer Products Solutions Administrator Ambulatory Surgery Center Solutions BD Hypodermic Needle and Syringe Solutions Diagnostic Accuracy and Efficiency Hazardous Drug Safety Integrated Diagnostic Solutions Medication Management Sol ... s Quarterly Reports Section 16 Filings Corporate Sustainability Governance Overview Board of Directors Governance Documents Contact the Board Reporting Accounting, Internal Accounting Controls or Auditing Matters News & Events Overview Press Releases IR Calendar BD Innovates Email Alerts Other Notices 2027 Annual Meeting of Shareholders BD to Host Investor Day on December 10, 2026 November 10, 2026 4:15 pm EST Download as PDF FRANKLIN LAKES, N.J. , Nov. 10, 2026 /PRNewswire/ -- BD (Becton, Dickinson and Company) (NYSE: BDX), a leading global medical technology company, today announced that it will host an Investor Day for institutional investors and financial analysts on Thursday, December 10, 2026, in New York, NY. Registration will open at 7:30 a.m. ET, and the program will begin at 8:30 a.m. ET. Tom Polen, chairman, chief executive officer and president, Vitor Roque, executive vice president and chief financial officer, and other members of BD's leadership t",
-    "score": 1.0,
-    "source_text": "BD to Host Investor Day on December 10, 2026 :: Becton, Dickinson and Company (BDX) BD to Host Investor Day on December 10, 2026 :: Becton, Dickinson and Company (BDX) Skip to main content Skip to section navigation Skip to footer Products Solutions Administrator Ambulatory Surgery Center Solutions BD Hypodermic Needle and Syringe Solutions Diagnostic Accuracy and Efficiency Hazardous Drug Safety Integrated Diagnostic Solutions Medication Management Sol ... s Quarterly Reports Section 16 Filings Corporate Sustainability Governance Overview Board of Directors Governance Documents Contact the Board Reporting Accounting, Internal Accounting Controls or Auditing Matters News & Events Overview Press Releases IR Calendar BD Innovates Email Alerts Other Notices 2027 Annual Meeting of Shareholders BD to Host Investor Day on December 10, 2026 November 10, 2026 4:15 pm EST Download as PDF FRANKLIN LAKES, N.J. , Nov. 10, 2026 /PRNewswire/ -- BD (Becton, Dickinson and Company) (NYSE: BDX), a leading global medical technology company, today announced that it will host an Investor Day for institutional investors and financial analysts on Thursday, December 10, 2026, in New York, NY. Registration will open at 7:30 a.m. ET, and the program will begin at 8:30 a.m. ET. Tom Polen, chairman, chief executive officer and president, Vitor Roque, executive vice president and chief financial officer, and other members of BD's leadership t",
-    "verified": true,
-    "date_on_page": true
-   },
-   "claimed_date": "2026-12-10",
-   "claimed_type": "investor_day"
+   "hit": null
   },
   "BE": {
-   "hit": {
-    "claimed_date": null,
-    "claimed_type": "analyst_day",
-    "ticker": "BE",
-    "title": "Bloom Energy Corporation analyst day - source page could not be read",
-    "url": "https://www.xxquant.com/en/institution/institutional-research/b7889690df41ac5004746acce1948a6f",
-    "snippet": "",
-    "score": 0.0,
-    "source_text": "",
-    "verified": false,
-    "date_on_page": false,
-    "fetch_error": "Timeout: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
-   },
-   "claimed_date": null,
-   "claimed_type": "analyst_day"
+   "hit": null
   },
   "BFLY": {
    "hit": null
@@ -286,20 +272,7 @@
    "hit": null
   },
   "BIO": {
-   "hit": {
-    "claimed_date": null,
-    "claimed_type": "investor_day",
-    "ticker": "BIO",
-    "title": "Bio-Rad (BIO) Q4 2025 Earnings Call Transcript | The Motley Fool",
-    "url": "https://www.fool.com/earnings/call-transcripts/2026/02/12/bio-rad-bio-q4-2025-earnings-call-transcript/",
-    "snippet": "net cash from operations at $532 million, both improved versus the previous year. Management confirmed that savings from completed 2025 restructuring are \"reflected in our 2026 outlook.\" No shares were repurchased during the fourth quarter, but total buybacks since Q1 2024 amount to $494 million, reducing share count by 6.6%. Bio-Rad deferred its Investor Day while continuing a business transformation focused on product portfolio assessment and cost structure improvement. Free cash flow guidance for 2026 was given at $375 million to $395 million. The Stilla acquisition is expected to be accretive by mid-2026, approximately 6\u201312 months ahead of initial expectations. INDUSTRY GLOSSARY ddPCR (Droplet Digi ... full year tax rate to be approximately 23%. We anticipate full year free cash flow of approximately $375 million to $395 million for 2026. Regarding share repurchases, we will continue to be opportunistic and have approximately $285 million available for additional buybacks under the current Board authorized program. Finally, we are deferring our Investor Day to a later time. We continue to make progress on our business transformation, including an assessment of our product portfolios to reinvigorate our top line growth rate and to define an improved cost structure, but more remains to be done. With that, I'll turn the call over to Norman. Norman Schwartz: Okay. Thanks, Roop.",
-    "score": 1.0,
-    "source_text": "Bio-Rad (BIO) Q4 2025 Earnings Call Transcript | The Motley Fool net cash from operations at $532 million, both improved versus the previous year. Management confirmed that savings from completed 2025 restructuring are \"reflected in our 2026 outlook.\" No shares were repurchased during the fourth quarter, but total buybacks since Q1 2024 amount to $494 million, reducing share count by 6.6%. Bio-Rad deferred its Investor Day while continuing a business transformation focused on product portfolio assessment and cost structure improvement. Free cash flow guidance for 2026 was given at $375 million to $395 million. The Stilla acquisition is expected to be accretive by mid-2026, approximately 6\u201312 months ahead of initial expectations. INDUSTRY GLOSSARY ddPCR (Droplet Digi ... full year tax rate to be approximately 23%. We anticipate full year free cash flow of approximately $375 million to $395 million for 2026. Regarding share repurchases, we will continue to be opportunistic and have approximately $285 million available for additional buybacks under the current Board authorized program. Finally, we are deferring our Investor Day to a later time. We continue to make progress on our business transformation, including an assessment of our product portfolios to reinvigorate our top line growth rate and to define an improved cost structure, but more remains to be done. With that, I'll turn the call over to Norman. Norman Schwartz: Okay. Thanks, Roop.",
-    "verified": true,
-    "date_on_page": false
-   },
-   "claimed_date": null,
-   "claimed_type": "investor_day"
+   "hit": null
   },
   "BKD": {
    "hit": null
@@ -447,11 +420,11 @@
     "claimed_date": "2027-03-25",
     "claimed_type": "investor_day",
     "ticker": "DGX",
-    "title": "Quest Diagnostics - Quest Diagnostics Reports Third Quarter 2026 Financial Results; Raises Revenue and EPS Guidance for Full Year 2026",
-    "url": "https://ir.questdiagnostics.com/press-releases/press-release-details/2026/Quest-Diagnostics-Reports-Third-Quarter-2026-Financial-Results-Raises-Revenue-and-EPS-Guidance-for-Full-Year-2026/",
-    "snippet": "blood test and launched a new AD-Detect test panel with pTau217, amyloid beta and APOE to help guide diagnosis and treatment decisions for Alzheimer's disease. Advanced Project Nova from the design phase to the solutions-build phase and continue to expect to deploy Epic solutions in our first lab in the fall of 2027. The company will hold its 2027 Investor Day on March 25, 2027, at the New York Stock Exchange. Additional information will be provided closer to the event. Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 Change 2026 2025 Change (dollars in millions, except per share data) Reported: Net revenues $ 3,097 $ 2,816 10.0 % $ 9,035 $ 8,229 9.8 % Diagnostic Information Se",
+    "title": "Document",
+    "url": "https://www.sec.gov/Archives/edgar/data/1022079/000102207926000097/dgx093020268-kex991.htm",
+    "snippet": "ood test and launched a new AD-Detect test panel with pTau217, amyloid beta and APOE to help guide diagnosis and treatment decisions for Alzheimer\u2019s disease. \u2022 Advanced Project Nova from the design phase to the solutions-build phase and continue to expect to deploy Epic solutions in our first lab in the fall of 2027. The company will hold its 2027 Investor Day on March 25, 2027, at the New York Stock Exchange. Additional information will be provided closer to the event. 1 Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 Change 2026 2025 Change (dollars in millions, except per share data) Reported: Net revenues $ 3,097 $ 2,816 10.0 % $ 9,035 $ 8,229 9.8 % Diagnostic Information",
     "score": 1.0,
-    "source_text": "Quest Diagnostics - Quest Diagnostics Reports Third Quarter 2026 Financial Results; Raises Revenue and EPS Guidance for Full Year 2026 blood test and launched a new AD-Detect test panel with pTau217, amyloid beta and APOE to help guide diagnosis and treatment decisions for Alzheimer's disease. Advanced Project Nova from the design phase to the solutions-build phase and continue to expect to deploy Epic solutions in our first lab in the fall of 2027. The company will hold its 2027 Investor Day on March 25, 2027, at the New York Stock Exchange. Additional information will be provided closer to the event. Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 Change 2026 2025 Change (dollars in millions, except per share data) Reported: Net revenues $ 3,097 $ 2,816 10.0 % $ 9,035 $ 8,229 9.8 % Diagnostic Information Se",
+    "source_text": "Document ood test and launched a new AD-Detect test panel with pTau217, amyloid beta and APOE to help guide diagnosis and treatment decisions for Alzheimer\u2019s disease. \u2022 Advanced Project Nova from the design phase to the solutions-build phase and continue to expect to deploy Epic solutions in our first lab in the fall of 2027. The company will hold its 2027 Investor Day on March 25, 2027, at the New York Stock Exchange. Additional information will be provided closer to the event. 1 Three Months Ended September 30, Nine Months Ended September 30, 2026 2025 Change 2026 2025 Change (dollars in millions, except per share data) Reported: Net revenues $ 3,097 $ 2,816 10.0 % $ 9,035 $ 8,229 9.8 % Diagnostic Information",
     "verified": true,
     "date_on_page": true
    },
@@ -631,20 +604,7 @@
    "hit": null
   },
   "HUM": {
-   "hit": {
-    "claimed_date": "2026-12-10",
-    "claimed_type": "investor_day",
-    "ticker": "HUM",
-    "title": "Humana issues rosy earnings outlook despite Medicare Advantage risks | Healthcare Dive",
-    "url": "https://www.healthcaredive.com/news/humana-issues-rosy-earnings-outlook-despite-medicare-advantage-risks/877009/",
-    "snippet": "echTarget Publication Deep Dive Opinion Library Events Press Releases Topics Sign up Search Sign up Search Searching our publications\u2026 People also ask Loading questions... Hospitals Payer Health IT Government Finances Medical Groups Telehealth An article from Dive Brief Humana issues rosy earnings outlook despite Medicare Advantage risks During an investor day Thursday, Humana sketched its path towards profit growth in 2027, 2028 and beyond, fresh off of member growth in open enrollment. Published Dec. 10, 2026 Rebecca Pifer Parduhn Senior Reporter Share Copy link Email LinkedIn X/Twitter Facebook Print License Add us on Google The headquarters of health insurance company Humana in Louisville, Ky., on O ... dding hundreds of thousands more seniors to its Medicare Advantage plans. Wall Street had expected a boost, as insurers continue to restore margins that eroded over the past few years from Americans using more healthcare and that care getting more expensive to cover. But the earnings recovery sketched out by Humana\u2019s management during the Thursday investor day is even more robust than investors had predicted \u2014 and comes despite negative attention from Washington on the privatized Medicare program. Humana is targeting adjusted earnings per share of at least $20 in 2027 and $42 in 2028, well above analyst expectations. And 2028 earnings are likely to come in even higher, as th",
-    "score": 1.0,
-    "source_text": "Humana issues rosy earnings outlook despite Medicare Advantage risks | Healthcare Dive echTarget Publication Deep Dive Opinion Library Events Press Releases Topics Sign up Search Sign up Search Searching our publications\u2026 People also ask Loading questions... Hospitals Payer Health IT Government Finances Medical Groups Telehealth An article from Dive Brief Humana issues rosy earnings outlook despite Medicare Advantage risks During an investor day Thursday, Humana sketched its path towards profit growth in 2027, 2028 and beyond, fresh off of member growth in open enrollment. Published Dec. 10, 2026 Rebecca Pifer Parduhn Senior Reporter Share Copy link Email LinkedIn X/Twitter Facebook Print License Add us on Google The headquarters of health insurance company Humana in Louisville, Ky., on O ... dding hundreds of thousands more seniors to its Medicare Advantage plans. Wall Street had expected a boost, as insurers continue to restore margins that eroded over the past few years from Americans using more healthcare and that care getting more expensive to cover. But the earnings recovery sketched out by Humana\u2019s management during the Thursday investor day is even more robust than investors had predicted \u2014 and comes despite negative attention from Washington on the privatized Medicare program. Humana is targeting adjusted earnings per share of at least $20 in 2027 and $42 in 2028, well above analyst expectations. And 2028 earnings are likely to come in even higher, as th",
-    "verified": true,
-    "date_on_page": true
-   },
-   "claimed_date": "2026-12-10",
-   "claimed_type": "investor_day"
+   "hit": null
   },
   "HYPR": {
    "hit": null
@@ -672,20 +632,7 @@
    "hit": null
   },
   "IDXX": {
-   "hit": {
-    "claimed_date": "2027-01-18",
-    "claimed_type": "analyst_day",
-    "ticker": "IDXX",
-    "title": "IR calendar :: IDEXX Laboratories, Inc. (IDXX)",
-    "url": "https://ir.idexx.com/news-events/ir-calendar",
-    "snippet": "ews & events Press releases IR calendar Presentations Email alerts Upcoming events Jan 18, 2027 1:00 pm EST Investor & Analyst Session at VMX Past events Nov 2, 2026 8:30 am EST Third Quarter 2026 Earnings Conference Call Sep 14, 2026 10:45 am EST \u2013 11:20 am EST Morgan Stanley 24th Annual Global Healthcare Conference Aug 13, 2026 8:00 am EST IDEXX Investor Day 2026 Aug 4, 2026 8:30 am EST Second Quarter 2026 Earnings Conference Call View all past events email Email alerts location_city Company profile contact_page Contacts rss_feed RSS news feed account_tree Sitemap \u00a9 2026 IDEXX Laboratories, Inc. All Rights Reserved. Privacy policy Cookie Statement Cookie List Disclaimer Sitemap Accessibility statement",
-    "score": 1.0,
-    "source_text": "IR calendar :: IDEXX Laboratories, Inc. (IDXX) ews & events Press releases IR calendar Presentations Email alerts Upcoming events Jan 18, 2027 1:00 pm EST Investor & Analyst Session at VMX Past events Nov 2, 2026 8:30 am EST Third Quarter 2026 Earnings Conference Call Sep 14, 2026 10:45 am EST \u2013 11:20 am EST Morgan Stanley 24th Annual Global Healthcare Conference Aug 13, 2026 8:00 am EST IDEXX Investor Day 2026 Aug 4, 2026 8:30 am EST Second Quarter 2026 Earnings Conference Call View all past events email Email alerts location_city Company profile contact_page Contacts rss_feed RSS news feed account_tree Sitemap \u00a9 2026 IDEXX Laboratories, Inc. All Rights Reserved. Privacy policy Cookie Statement Cookie List Disclaimer Sitemap Accessibility statement",
-    "verified": true,
-    "date_on_page": true
-   },
-   "claimed_date": "2027-01-18",
-   "claimed_type": "analyst_day"
+   "hit": null
   },
   "ILMN": {
    "hit": null
@@ -694,20 +641,7 @@
    "hit": null
   },
   "INCY": {
-   "hit": {
-    "claimed_date": "2026-12-12",
-    "claimed_type": "investor_day",
-    "ticker": "INCY",
-    "title": "Incyte Investor Event - ASH 2026 | Incyte",
-    "url": "https://investor.incyte.com/events/event-details/incyte-investor-event-ash-2026",
-    "snippet": "& Presentations Financials Stock Information Governance Resources Responsibility Compliance & Transparency Contact Us Our Locations Medical Information United States Home > Investors > events > event details > Incyte Investor Event - ASH 2026 Event Details Incyte International Locations NORTH AMERICA\u2014 HEADQUARTERS DENMARK ITALY SPAIN UNITED KINGDOM EUROPE\u2014 HEADQUARTERS FINLAND JAPAN SWEDEN AUSTRIA FRANCE THE NETHERLANDS SWITZERLAND CANADA GERMANY NORWAY PORTUGAL Close Events Corporate Presentations Scientific Presentations Incyte Investor Event - ASH 2026 Dec 12, 2026 at 8:30 PM EST Click here for Webcast Supporting Materials Incyte Investor Event - ASH 2026 Presentation 3.9 MB Investor Rel",
-    "score": 1.0,
-    "source_text": "Incyte Investor Event - ASH 2026 | Incyte & Presentations Financials Stock Information Governance Resources Responsibility Compliance & Transparency Contact Us Our Locations Medical Information United States Home > Investors > events > event details > Incyte Investor Event - ASH 2026 Event Details Incyte International Locations NORTH AMERICA\u2014 HEADQUARTERS DENMARK ITALY SPAIN UNITED KINGDOM EUROPE\u2014 HEADQUARTERS FINLAND JAPAN SWEDEN AUSTRIA FRANCE THE NETHERLANDS SWITZERLAND CANADA GERMANY NORWAY PORTUGAL Close Events Corporate Presentations Scientific Presentations Incyte Investor Event - ASH 2026 Dec 12, 2026 at 8:30 PM EST Click here for Webcast Supporting Materials Incyte Investor Event - ASH 2026 Presentation 3.9 MB Investor Rel",
-    "verified": true,
-    "date_on_page": true
-   },
-   "claimed_date": "2026-12-12",
-   "claimed_type": "investor_day"
+   "hit": null
   },
   "INMD": {
    "hit": null
@@ -841,20 +775,7 @@
    "hit": null
   },
   "MDT": {
-   "hit": {
-    "claimed_date": "2026-12-10",
-    "claimed_type": "investor_day",
-    "ticker": "MDT",
-    "title": "Investor Relations | Medtronic - Events & Presentations",
-    "url": "https://investorrelations.medtronic.com/events-presentations",
-    "snippet": "",
-    "score": 1.0,
-    "source_text": "Investor Relations | Medtronic - Events & Presentations ",
-    "verified": true,
-    "date_on_page": false
-   },
-   "claimed_date": "2026-12-10",
-   "claimed_type": "investor_day"
+   "hit": null
   },
   "MED": {
    "hit": null
@@ -1012,20 +933,7 @@
    "hit": null
   },
   "OSSFF": {
-   "hit": {
-    "claimed_date": "2026-12-10",
-    "claimed_type": "analyst_day",
-    "ticker": "OSSFF",
-    "title": "Investor Presentations | Embla Medical",
-    "url": "https://www.emblamedical.com/investor-relations/presentations",
-    "snippet": "",
-    "score": 1.0,
-    "source_text": "Investor Presentations | Embla Medical ",
-    "verified": true,
-    "date_on_page": false
-   },
-   "claimed_date": "2026-12-10",
-   "claimed_type": "analyst_day"
+   "hit": null
   },
   "PACB": {
    "hit": null
@@ -1154,20 +1062,7 @@
    "hit": null
   },
   "SHL GY": {
-   "hit": {
-    "claimed_date": "2027-03-01",
-    "claimed_type": "investor_day",
-    "ticker": "SHL GY",
-    "title": "Financial calendar",
-    "url": "https://www.siemens-healthineers.com/investor-relations/financial-calendar",
-    "snippet": "London (virtual) Feb 9, 2026 44th J.P. Morgan Healthcare Conference, San Francisco Jan 13, 2026 28th German Investment Seminar with Commerzbank & Oddo BHF, New York Jan 12, 2026 Events in 2027 Results & General Roadshows & Conferences Event Date Q3 results and analyst call August 3, 2027 Q2 results and analyst call May 5, 2027 Siemens Healthineers Investor Day 2027 in Charlotte, United States Mar 1, 2027 Siemens Healthineers Investor Day 2027 in Forchheim, Germany Feb 25, 2027 Annual Shareholders\u2019 Meeting Feb 18, 2027 Q1 results and analyst call Feb 4, 2027 Event Date Roadshow, Frankfurt May 12, 2027 Roadshow, US (virtual) May 12, 2027 Roadshow, Paris May 11, 2027 Bank of America Global Healthcare Conference, Las Vegas May 11, 2027 Roadshow, London May 10, 2027 Roadshow, West Coas",
-    "score": 1.0,
-    "source_text": "Financial calendar London (virtual) Feb 9, 2026 44th J.P. Morgan Healthcare Conference, San Francisco Jan 13, 2026 28th German Investment Seminar with Commerzbank & Oddo BHF, New York Jan 12, 2026 Events in 2027 Results & General Roadshows & Conferences Event Date Q3 results and analyst call August 3, 2027 Q2 results and analyst call May 5, 2027 Siemens Healthineers Investor Day 2027 in Charlotte, United States Mar 1, 2027 Siemens Healthineers Investor Day 2027 in Forchheim, Germany Feb 25, 2027 Annual Shareholders\u2019 Meeting Feb 18, 2027 Q1 results and analyst call Feb 4, 2027 Event Date Roadshow, Frankfurt May 12, 2027 Roadshow, US (virtual) May 12, 2027 Roadshow, Paris May 11, 2027 Bank of America Global Healthcare Conference, Las Vegas May 11, 2027 Roadshow, London May 10, 2027 Roadshow, West Coas",
-    "verified": true,
-    "date_on_page": true
-   },
-   "claimed_date": "2027-03-01",
-   "claimed_type": "investor_day"
+   "hit": null
   },
   "SIBN": {
    "hit": null
@@ -1186,13 +1081,14 @@
     "claimed_date": null,
     "claimed_type": "investor_day",
     "ticker": "SOLV",
-    "title": "Solventum Corporation investor day",
-    "url": "https://investors.solventum.com/_assets/_8c6511ba91d44ff0229e7c9146450e80/solventum/db/3734/35382/webcast_transcript/SOLV_3Q26_Earnings_Transcript_11052026_vF.pdf",
-    "snippet": "I can say that this team has stayed completely focused through the separation announcement, and I can't tell you how much I appreciate that. Stepping back on innovation, beyond the products I've already discussed, we still have a strong pipeline of new products across each of our businesses, and many of those will be discussed during our upcoming Investor Day in March of next year. The key message, I think, is pretty simple. We see significant opportunity for growth by leveraging our newly optimized sales channel to drive three key areas. First, the underpenetration of clinically differentiated brands like the V.A.C. \u00ae System that are already in the market, two is newly launched innovation and our pend ... last quarter and this quarter again with negative pressure wound therapy, the penetration opportunity for us far outweighs any market shifts. Solventum Q3 FY26 earnings call transcript \u2013 November 5, 2026 11 Bryan Hanson \u2014 Solventum Corporation; Chief Executive Officer Yeah. One thing that I want to make sure that we spend a lot more time on in the Investor Day, and I want to make sure it's not lost. I had it in my prepared remarks, but we've already, through Solventum Way, restructured the global sales channel to be specialized inside of the growth driver areas. I just don't want people to miss that we've got three really strong levers to drive growth now with that optimized ",
-    "score": 1.0,
-    "source_text": " I can say that this team has stayed completely focused through the separation announcement, and I can't tell you how much I appreciate that. Stepping back on innovation, beyond the products I've already discussed, we still have a strong pipeline of new products across each of our businesses, and many of those will be discussed during our upcoming Investor Day in March of next year. The key message, I think, is pretty simple. We see significant opportunity for growth by leveraging our newly optimized sales channel to drive three key areas. First, the underpenetration of clinically differentiated brands like the V.A.C. \u00ae System that are already in the market, two is newly launched innovation and our pend ... last quarter and this quarter again with negative pressure wound therapy, the penetration opportunity for us far outweighs any market shifts. Solventum Q3 FY26 earnings call transcript \u2013 November 5, 2026 11 Bryan Hanson \u2014 Solventum Corporation; Chief Executive Officer Yeah. One thing that I want to make sure that we spend a lot more time on in the Investor Day, and I want to make sure it's not lost. I had it in my prepared remarks, but we've already, through Solventum Way, restructured the global sales channel to be specialized inside of the growth driver areas. I just don't want people to miss that we've got three really strong levers to drive growth now with that optimized ",
-    "verified": true,
-    "date_on_page": false
+    "title": "Solventum Corporation investor day - source page could not be read",
+    "url": "https://docs.publicnow.com/viewDoc?filename=242074%5CEXT%5C12009BA34B8EB2D7DF9076BB6835B83714DEECC2_D3A444E06324A2BD2AC228AF891717DF67727E71.PDF#page=2",
+    "snippet": "",
+    "score": 0.0,
+    "source_text": "",
+    "verified": false,
+    "date_on_page": false,
+    "fetch_error": "HTTP 403"
    },
    "claimed_date": null,
    "claimed_type": "investor_day"
@@ -1243,20 +1139,7 @@
    "hit": null
   },
   "TAK": {
-   "hit": {
-    "claimed_date": "2026-12-11",
-    "claimed_type": "capital_markets_day",
-    "ticker": "TAK",
-    "title": "IR\u30a4\u30d9\u30f3\u30c8 | \u6b66\u7530\u85ac\u54c1",
-    "url": "https://www.takeda.com/jp/investors/events/",
-    "snippet": "ngs-announcement-meetings--ir-events--broker-conferences\">## \u6c7a\u7b97\u8aac\u660e\u4f1a\u30fbIR\u30a4\u30d9\u30f3\u30c8\u30fb\u8a3c\u5238\u4f1a\u793e\u30ab\u30f3\u30d5\u30a1\u30ec\u30f3\u30b9 \u4eca\u5f8c\u306e\u30a4\u30d9\u30f3\u30c8 \u904e\u53bb\u306e\u30a4\u30d9\u30f3\u30c8\uff082026\u5e74\u5ea6\uff09 \u7b2c45\u56deJ.P.\u30e2\u30eb\u30ac\u30f3\u30d8\u30eb\u30b9\u30b1\u30a2\u30ab\u30f3\u30d5\u30a1\u30ec\u30f3\u30b9 2027\u5e741\u670813\u65e5 \u5348\u524d7\u664215\u5206\uff5e\u5348\u524d7\u664255\u5206\uff08\u65e5\u672c\u6642\u9593\uff09 2026\u5e74\u5ea6\u7b2c3\u56db\u534a\u671f\u6c7a\u7b97 2027\u5e741\u670828\u65e5 2026\u5e74\u5ea6\u7b2c4\u56db\u534a\u671f\u6c7a\u7b97 2027\u5e745\u670813\u65e5 ### \u7b2c45\u56deJ.P.\u30e2\u30eb\u30ac\u30f3\u30d8\u30eb\u30b9\u30b1\u30a2\u30ab\u30f3\u30d5\u30a1\u30ec\u30f3\u30b9 2027\u5e741\u670813\u65e5 \u5348\u524d7\u664215\u5206\uff5e\u5348\u524d7\u664255\u5206\uff08\u65e5\u672c\u6642\u9593\uff09 *** ### 2026\u5e74\u5ea6\u7b2c3\u56db\u534a\u671f\u6c7a\u7b97 2027\u5e741\u670828\u65e5 *** ### 2026\u5e74\u5ea6\u7b2c4\u56db\u534a\u671f\u6c7a\u7b97 2027\u5e745\u670813\u65e5 *** Capital Markets Day 2026\u5e7412\u670811\u65e5 \u5348\u524d8\u664230\u5206\uff5e (\u65e5\u672c\u6642\u9593) \u30a6\u30a7\u30d6\u30ad\u30e3\u30b9\u30c8 Go to https://www.irwebcasting.com/20261211/1/index.html \u5168\u30b9\u30e9\u30a4\u30c9 \u30a4\u30f3\u30c8\u30ed\u30c0\u30af\u30b7\u30e7\u30f3\uff06\u6226\u7565\u6982\u8981 \u30b8\u30e5\u30ea\u30fc\u30fb\u30ad\u30e0 \u4ee3\u8868\u53d6\u7de0\u5f79\u793e\u9577CEO \u30cb\u30e5\u30fc\u30ed\u30b5\u30a4\u30a8\u30f3\u30b9\uff08\u795e\u7d4c\u7cbe\u795e\u75be\u60a3\uff09\uff1a\u30aa\u30ec\u30ad\u30b7\u30f3\u30d5\u30e9\u30f3\u30c1\u30e3\u30a4\u30ba\u3092\u57fa\u76e4\u3068\u3057\u305f\u30ea\u30fc\u30c0\u30fc\u30b7\u30c3\u30d7\u30dd\u30b8\u30b7\u30e7\u30f3\u306e\u78ba\u7acb \u30b8\u30e5\u30ea\u30fc\u30fb\u30ad\u30e0 \u4ee3\u8868\u53d6\u7de0\u5f79\u793e\u9577CEO | \u30ed\u30f3\u30c0\u30fb\u30d1\u30c1\u30fc\u30b3 U.S.\u30d3\u30b8\u30cd\u30b9\u30e6\u30cb\u30c3\u30c8 \u30d7\u30ec\u30b8\u30c7\u30f3\u30c8 | \u30a2\u30f3\u30c7\u30a3\u30fc\u30fb\u30d7\u30e9\u30f3\u30d7 \u30ea\u30b5\u30fc\u30c1\uff06\u30c7\u30d9\u30ed\u30c3\u30d7\u30e1\u30f3\u30c8 \u30d7\u30ec\u30b8\u30c7\u30f3\u30c8 \u30aa\u30f3\u30b3\u30ed\u30b8\u30fc\uff1a\u91cd\u70b9\u75be\u60a3\u9818\u57df\u306b\u304a\u3051\u308b\u4e8b\u696d\u57fa\u76e4\u3092\u3055\u3089\u306b\u5f37\u5316 \u30c6\u30ec\u30b5\u30fb\u30d3\u30c6\u30c3\u30c6\u30a3 \u30b0\u30ed\u30fc\u30d0\u30eb \u30aa\u30f3\u30b3\u30ed\u30b8\u30fc \u30d3\u30b8\u30cd\u30b9\u30e6\u30cb\u30c3\u30c8 \u30d7\u30ec\u30b8\u30c7\u30f3\u30c8 | P.K.\u30fb\u30e2\u30ed\u30fc \u30aa\u30f3 ... O6RXHJ__;!!KDurfCY!8Ri6zyZZFEVx3YCV920yxFgr4wzF_MAOExvEmSPZKYwvNjM17ZajbfDH2M40rzsKEmgd-pYpSAcMXzTqslDNAkxWRw0J$ \u203b\u82f1\u8a9e\u306e\u307f 2026\u5e74\u5ea6\u7b2c1\u56db\u534a\u671f\u6c7a\u7b97 2026\u5e747\u670830\u65e5 \u8a73\u7d30 Jefferies Global Healthcare Conference 2026\u5e746\u67084\u65e5 \u5348\u524d1\u664245\u5206\uff5e\u5348\u524d2\u664215\u5206\uff08\u65e5\u672c\u6642\u9593\uff09 \u30a6\u30a7\u30d6\u30ad\u30e3\u30b9\u30c8 Go to https://event.summitcast.com/view/NgCqua4VVQjq9ibVWHVWca/VCtwWGsEfwZGREbdeQob2L \u203b\u82f1\u8a9e\u306e\u307f 2025\u5e74\u5ea6\u7b2c4\u56db\u534a\u671f\u6c7a\u7b97 2026\u5e745\u670813\u65e5 \u8a73\u7d30 ### Capital Markets Day 2026\u5e7412\u670811\u65e5 \u5348\u524d8\u664230\u5206\uff5e (\u65e5\u672c\u6642\u9593) * [\u30a6\u30a7\u30d6\u30ad\u30e3\u30b9\u30c8](https://www.irwebcasting.com/20261211/1/index.html) * [\u5168\u30b9\u30e9\u30a4\u30c9](https://assets-dam.takeda.com/image/upload/v1796905218/Global/Investor/events/2026/capital-markets-day/documents/cmd-2026-all-slides-jp.pdf) * [\u30a4\u30f3\u30c8\u30ed\u30c0\u30af\u30b7\u30e7\u30f3\uff06\u6226\u7565\u6982\u8981](https://assets-dam.takeda.com/image/upload/v",
-    "score": 1.0,
-    "source_text": "IR\u30a4\u30d9\u30f3\u30c8 | \u6b66\u7530\u85ac\u54c1 ngs-announcement-meetings--ir-events--broker-conferences\">## \u6c7a\u7b97\u8aac\u660e\u4f1a\u30fbIR\u30a4\u30d9\u30f3\u30c8\u30fb\u8a3c\u5238\u4f1a\u793e\u30ab\u30f3\u30d5\u30a1\u30ec\u30f3\u30b9 \u4eca\u5f8c\u306e\u30a4\u30d9\u30f3\u30c8 \u904e\u53bb\u306e\u30a4\u30d9\u30f3\u30c8\uff082026\u5e74\u5ea6\uff09 \u7b2c45\u56deJ.P.\u30e2\u30eb\u30ac\u30f3\u30d8\u30eb\u30b9\u30b1\u30a2\u30ab\u30f3\u30d5\u30a1\u30ec\u30f3\u30b9 2027\u5e741\u670813\u65e5 \u5348\u524d7\u664215\u5206\uff5e\u5348\u524d7\u664255\u5206\uff08\u65e5\u672c\u6642\u9593\uff09 2026\u5e74\u5ea6\u7b2c3\u56db\u534a\u671f\u6c7a\u7b97 2027\u5e741\u670828\u65e5 2026\u5e74\u5ea6\u7b2c4\u56db\u534a\u671f\u6c7a\u7b97 2027\u5e745\u670813\u65e5 ### \u7b2c45\u56deJ.P.\u30e2\u30eb\u30ac\u30f3\u30d8\u30eb\u30b9\u30b1\u30a2\u30ab\u30f3\u30d5\u30a1\u30ec\u30f3\u30b9 2027\u5e741\u670813\u65e5 \u5348\u524d7\u664215\u5206\uff5e\u5348\u524d7\u664255\u5206\uff08\u65e5\u672c\u6642\u9593\uff09 *** ### 2026\u5e74\u5ea6\u7b2c3\u56db\u534a\u671f\u6c7a\u7b97 2027\u5e741\u670828\u65e5 *** ### 2026\u5e74\u5ea6\u7b2c4\u56db\u534a\u671f\u6c7a\u7b97 2027\u5e745\u670813\u65e5 *** Capital Markets Day 2026\u5e7412\u670811\u65e5 \u5348\u524d8\u664230\u5206\uff5e (\u65e5\u672c\u6642\u9593) \u30a6\u30a7\u30d6\u30ad\u30e3\u30b9\u30c8 Go to https://www.irwebcasting.com/20261211/1/index.html \u5168\u30b9\u30e9\u30a4\u30c9 \u30a4\u30f3\u30c8\u30ed\u30c0\u30af\u30b7\u30e7\u30f3\uff06\u6226\u7565\u6982\u8981 \u30b8\u30e5\u30ea\u30fc\u30fb\u30ad\u30e0 \u4ee3\u8868\u53d6\u7de0\u5f79\u793e\u9577CEO \u30cb\u30e5\u30fc\u30ed\u30b5\u30a4\u30a8\u30f3\u30b9\uff08\u795e\u7d4c\u7cbe\u795e\u75be\u60a3\uff09\uff1a\u30aa\u30ec\u30ad\u30b7\u30f3\u30d5\u30e9\u30f3\u30c1\u30e3\u30a4\u30ba\u3092\u57fa\u76e4\u3068\u3057\u305f\u30ea\u30fc\u30c0\u30fc\u30b7\u30c3\u30d7\u30dd\u30b8\u30b7\u30e7\u30f3\u306e\u78ba\u7acb \u30b8\u30e5\u30ea\u30fc\u30fb\u30ad\u30e0 \u4ee3\u8868\u53d6\u7de0\u5f79\u793e\u9577CEO | \u30ed\u30f3\u30c0\u30fb\u30d1\u30c1\u30fc\u30b3 U.S.\u30d3\u30b8\u30cd\u30b9\u30e6\u30cb\u30c3\u30c8 \u30d7\u30ec\u30b8\u30c7\u30f3\u30c8 | \u30a2\u30f3\u30c7\u30a3\u30fc\u30fb\u30d7\u30e9\u30f3\u30d7 \u30ea\u30b5\u30fc\u30c1\uff06\u30c7\u30d9\u30ed\u30c3\u30d7\u30e1\u30f3\u30c8 \u30d7\u30ec\u30b8\u30c7\u30f3\u30c8 \u30aa\u30f3\u30b3\u30ed\u30b8\u30fc\uff1a\u91cd\u70b9\u75be\u60a3\u9818\u57df\u306b\u304a\u3051\u308b\u4e8b\u696d\u57fa\u76e4\u3092\u3055\u3089\u306b\u5f37\u5316 \u30c6\u30ec\u30b5\u30fb\u30d3\u30c6\u30c3\u30c6\u30a3 \u30b0\u30ed\u30fc\u30d0\u30eb \u30aa\u30f3\u30b3\u30ed\u30b8\u30fc \u30d3\u30b8\u30cd\u30b9\u30e6\u30cb\u30c3\u30c8 \u30d7\u30ec\u30b8\u30c7\u30f3\u30c8 | P.K.\u30fb\u30e2\u30ed\u30fc \u30aa\u30f3 ... O6RXHJ__;!!KDurfCY!8Ri6zyZZFEVx3YCV920yxFgr4wzF_MAOExvEmSPZKYwvNjM17ZajbfDH2M40rzsKEmgd-pYpSAcMXzTqslDNAkxWRw0J$ \u203b\u82f1\u8a9e\u306e\u307f 2026\u5e74\u5ea6\u7b2c1\u56db\u534a\u671f\u6c7a\u7b97 2026\u5e747\u670830\u65e5 \u8a73\u7d30 Jefferies Global Healthcare Conference 2026\u5e746\u67084\u65e5 \u5348\u524d1\u664245\u5206\uff5e\u5348\u524d2\u664215\u5206\uff08\u65e5\u672c\u6642\u9593\uff09 \u30a6\u30a7\u30d6\u30ad\u30e3\u30b9\u30c8 Go to https://event.summitcast.com/view/NgCqua4VVQjq9ibVWHVWca/VCtwWGsEfwZGREbdeQob2L \u203b\u82f1\u8a9e\u306e\u307f 2025\u5e74\u5ea6\u7b2c4\u56db\u534a\u671f\u6c7a\u7b97 2026\u5e745\u670813\u65e5 \u8a73\u7d30 ### Capital Markets Day 2026\u5e7412\u670811\u65e5 \u5348\u524d8\u664230\u5206\uff5e (\u65e5\u672c\u6642\u9593) * [\u30a6\u30a7\u30d6\u30ad\u30e3\u30b9\u30c8](https://www.irwebcasting.com/20261211/1/index.html) * [\u5168\u30b9\u30e9\u30a4\u30c9](https://assets-dam.takeda.com/image/upload/v1796905218/Global/Investor/events/2026/capital-markets-day/documents/cmd-2026-all-slides-jp.pdf) * [\u30a4\u30f3\u30c8\u30ed\u30c0\u30af\u30b7\u30e7\u30f3\uff06\u6226\u7565\u6982\u8981](https://assets-dam.takeda.com/image/upload/v",
-    "verified": true,
-    "date_on_page": true
-   },
-   "claimed_date": "2026-12-11",
-   "claimed_type": "capital_markets_day"
+   "hit": null
   },
   "TCMD": {
    "hit": null
@@ -1296,11 +1179,11 @@
     "claimed_date": "2027-03-01",
     "claimed_type": "investor_day",
     "ticker": "TRUP",
-    "title": "Trupanion, Inc. investor day",
-    "url": "https://s29.q4cdn.com/621138337/files/doc_financials/2026/q3/Trupanion-3Q-2026-earnings-transcript.pdf",
-    "snippet": "o returning capital to Shareholders through share repurchases. We're carrying real momentum into the fourth quarter, and we'll continue to invest with discipline in the opportunities that compound adjusted operating income, drive free cash flow, and create lasting and durable Shareholder value. Ahead of questions, I'd like to confirm that our next Investor Day will take place on March 1 in New York. The team and I look forward to sharing more on our progress and plans for the future. We'll post further details on our Investor Relations website shortly, and we hope to see many of you there. With that, let's open it up for questions. Operator We will now begin the question -and-answer session. To ask a qu ... member component to this, but where we start is with the vet, where we always start. Making sure that we have something that's meaningful for them and something they can articulate to their members and their clients in the process. We'll provide a lot more information. We'll give updates. We just announced that the New York venue will be doing our Investor Day this time on the East Coast. We hope that we can have you there and answer any questions on Landspath and other initiatives that we've got rolling out. Joshua Shanker All right. Thank you. Operator Thank you. The next question comes from Wilma Burdis with Raymond James. Please go ahead. Wilma Burdis Hey, hey, good even",
+    "title": "Trupanion (TRUP) Q3 2026 Earnings Call Transcript | Eulerpool",
+    "url": "https://eulerpool.com/stock/Trupanion-Stock-US8982021060/earning-calls/23303-q3-2026-earnings-call-transcript",
+    "snippet": "rning capital to shareholders through share repurchases. We are carrying real momentum into the fourth quarter, and we will continue to invest with discipline in the opportunities that compound adjusted operating income drive free cash flow, and create lasting and durable shareholder value. Ahead of questions, I would like to confirm that our next Investor Day will take place on March 1st in New York. The team and I look forward to sharing more on our progress and plans for the future. We will post further details on our investor relations website shortly, and we hope to see many of you there. With that, let's open it up for questions. Operator: We will now begin the question and answer session. To ask ... ere we are where we start is with the vet, where we always start. So making sure that we have something that is meaningful for them and something they can articulate to their members and their clients in the process. So we will we will provide a lot more information. We will give updates. We just announced that the New York venue will be doing our Investor Day this time on the East Coast. We hope that we can have you there and answer any questions on Landspath and other initiatives that we have got rolling out. Thank you. Operator: Thank you. And the next question comes from Wilma Burdis with Raymond James. Please go ahead. Wilma Burdis: Just wanted to ask a little bit about ",
     "score": 1.0,
-    "source_text": " o returning capital to Shareholders through share repurchases. We're carrying real momentum into the fourth quarter, and we'll continue to invest with discipline in the opportunities that compound adjusted operating income, drive free cash flow, and create lasting and durable Shareholder value. Ahead of questions, I'd like to confirm that our next Investor Day will take place on March 1 in New York. The team and I look forward to sharing more on our progress and plans for the future. We'll post further details on our Investor Relations website shortly, and we hope to see many of you there. With that, let's open it up for questions. Operator We will now begin the question -and-answer session. To ask a qu ... member component to this, but where we start is with the vet, where we always start. Making sure that we have something that's meaningful for them and something they can articulate to their members and their clients in the process. We'll provide a lot more information. We'll give updates. We just announced that the New York venue will be doing our Investor Day this time on the East Coast. We hope that we can have you there and answer any questions on Landspath and other initiatives that we've got rolling out. Joshua Shanker All right. Thank you. Operator Thank you. The next question comes from Wilma Burdis with Raymond James. Please go ahead. Wilma Burdis Hey, hey, good even",
+    "source_text": "Trupanion (TRUP) Q3 2026 Earnings Call Transcript | Eulerpool rning capital to shareholders through share repurchases. We are carrying real momentum into the fourth quarter, and we will continue to invest with discipline in the opportunities that compound adjusted operating income drive free cash flow, and create lasting and durable shareholder value. Ahead of questions, I would like to confirm that our next Investor Day will take place on March 1st in New York. The team and I look forward to sharing more on our progress and plans for the future. We will post further details on our investor relations website shortly, and we hope to see many of you there. With that, let's open it up for questions. Operator: We will now begin the question and answer session. To ask ... ere we are where we start is with the vet, where we always start. So making sure that we have something that is meaningful for them and something they can articulate to their members and their clients in the process. So we will we will provide a lot more information. We will give updates. We just announced that the New York venue will be doing our Investor Day this time on the East Coast. We hope that we can have you there and answer any questions on Landspath and other initiatives that we have got rolling out. Thank you. Operator: Thank you. And the next question comes from Wilma Burdis with Raymond James. Please go ahead. Wilma Burdis: Just wanted to ask a little bit about ",
     "verified": true,
     "date_on_page": false
    },
@@ -1338,20 +1221,7 @@
    "hit": null
   },
   "UNH": {
-   "hit": {
-    "claimed_date": "2026-12-16",
-    "claimed_type": "investor_day",
-    "ticker": "UNH",
-    "title": "unh-20261215",
-    "url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm",
-    "snippet": "ny as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter). \u2610 Emerging growth company If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 7.01 Regulation FD Disclosure. As previously announced, UnitedHealth Group Incorporated (the \u201cCompany\u201d) will host its 2026 Enterprise Summit on Wednesday, December 16, 2026. The Company will discuss its projected 2026 results at the summit and now ex",
-    "score": 1.0,
-    "source_text": "unh-20261215 ny as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter). \u2610 Emerging growth company If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 7.01 Regulation FD Disclosure. As previously announced, UnitedHealth Group Incorporated (the \u201cCompany\u201d) will host its 2026 Enterprise Summit on Wednesday, December 16, 2026. The Company will discuss its projected 2026 results at the summit and now ex",
-    "verified": true,
-    "date_on_page": true
-   },
-   "claimed_date": "2026-12-16",
-   "claimed_type": "investor_day"
+   "hit": null
   },
   "UPS": {
    "hit": null
@@ -1424,11 +1294,11 @@
     "claimed_date": null,
     "claimed_type": "investor_day",
     "ticker": "XRAY",
-    "title": "Q1 2026 Dentsply Sirona Inc Earnings Call | AllMind Earnings",
-    "url": "https://allmind.ai/earnings/event/2896288",
-    "snippet": "Kevin Caliendo : Like, what are you most excited about, or where do you think you can return to the sort of market growth or presumably better than market growth, in what segment is fastest? Daniel Scavilla : Yeah, again, I'll refrain from giving segment by segment growth expectations. Something we have been working on, you know, there will be an investor day somewhere probably coming up towards the end of this year, beginning of next year. We'll do that along with the STRAT plan. I believe that this organization with the right structure and the right focus can grow at or above market over time. , you know, we need to work our way through that in 2026 and into 2027. That is certainly the target. You sa ... d about, or where do you think you can return to the sort of market growth or presumably better than market growth, in what segment is fastest? Daniel Scavilla ( President and CEO ) : 00:58:07 ( 37 s) Enhanced Yeah, again, I'll refrain from giving segment by segment growth expectations. Something we have been working on, you know, there will be an investor day somewhere probably coming up towards the end of this year, beginning of next year. We'll do that along with the STRAT plan. I believe that this organization with the right structure and the right focus can grow at or above market over time. , you know, we need to work our way through that in 2026 and into 2027. That is ",
+    "title": "DENTSPLY SIRONA (XRAY) Q1 2026 Earnings Call Transcript | Eulerpool",
+    "url": "https://eulerpool.com/stock/DENTSPLY-SIRONA-Stock-US24906P1093/earning-calls/17254-q1-2026-earnings-call-transcript",
+    "snippet": "in certain product lines? Like what are you most excited about or where do you think you can return to the sort of market growth or presumably better than market growth in what segments fastest? Daniel Scavilla: Yes. And again, I'll refrain from giving segment-by-segment growth expectations, something we have been working on. And there will be an Investor Day somewhere probably coming up towards the end of this year, beginning of next. And we'll do that along with the strat plan. I believe that this organization with the right structure and the right focus can grow at or above market over time. And we need to work our way through that in '26 and into '27, but that is certainly the target. And you say,",
     "score": 1.0,
-    "source_text": "Q1 2026 Dentsply Sirona Inc Earnings Call | AllMind Earnings Kevin Caliendo : Like, what are you most excited about, or where do you think you can return to the sort of market growth or presumably better than market growth, in what segment is fastest? Daniel Scavilla : Yeah, again, I'll refrain from giving segment by segment growth expectations. Something we have been working on, you know, there will be an investor day somewhere probably coming up towards the end of this year, beginning of next year. We'll do that along with the STRAT plan. I believe that this organization with the right structure and the right focus can grow at or above market over time. , you know, we need to work our way through that in 2026 and into 2027. That is certainly the target. You sa ... d about, or where do you think you can return to the sort of market growth or presumably better than market growth, in what segment is fastest? Daniel Scavilla ( President and CEO ) : 00:58:07 ( 37 s) Enhanced Yeah, again, I'll refrain from giving segment by segment growth expectations. Something we have been working on, you know, there will be an investor day somewhere probably coming up towards the end of this year, beginning of next year. We'll do that along with the STRAT plan. I believe that this organization with the right structure and the right focus can grow at or above market over time. , you know, we need to work our way through that in 2026 and into 2027. That is ",
+    "source_text": "DENTSPLY SIRONA (XRAY) Q1 2026 Earnings Call Transcript | Eulerpool in certain product lines? Like what are you most excited about or where do you think you can return to the sort of market growth or presumably better than market growth in what segments fastest? Daniel Scavilla: Yes. And again, I'll refrain from giving segment-by-segment growth expectations, something we have been working on. And there will be an Investor Day somewhere probably coming up towards the end of this year, beginning of next. And we'll do that along with the strat plan. I believe that this organization with the right structure and the right focus can grow at or above market over time. And we need to work our way through that in '26 and into '27, but that is certainly the target. And you say,",
     "verified": true,
     "date_on_page": false
    },
